@@ -13,7 +13,6 @@ const grades = [
     <h1>Written by people, about working with machines.</h1>
     <p data-ink>Unsurrendered collects research on how AI changes the way we think, and turns it into habits for using it well.</p>
     <h2 id="method" class="mono label">how evidence is shown</h2>
-    <p data-ink>Type wears down as evidence gets weaker. The typeface is <a href="https://www.redaction.us/">Redaction</a>, drawn from degraded legal documents.</p>
     <dl>
       {grades.map(([k, font, d]) => (
         <><dt><span class={`stamp ${k}`}>{k}</span></dt><dd style={`font-family:'${font}'`}>{d}</dd></>
