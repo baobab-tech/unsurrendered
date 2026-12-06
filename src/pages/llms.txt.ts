@@ -65,7 +65,7 @@ ${timeline.map((n) => `- ${n.data.date} (${n.data.kind}): ${n.data.text} Source:
 - [MIT AI Incident Tracker](https://airisk.mit.edu/ai-incident-tracker): 1,856 reported AI incidents, sorted by risk and harm (sorting done by an AI model), from the [AI Incident Database](https://incidentdatabase.ai/)
 - [Manifesto](${base}/manifesto): Slow Intelligence
 - [How this site was made](${base}/about#made): a person and an AI, with examples
-- [Source](https://github.com/oliviermills/unsurrendered)
+- [Source](https://github.com/baobab-tech/unsurrendered)
 `;
   return new Response(body, { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
 };
