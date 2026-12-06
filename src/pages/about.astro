@@ -9,17 +9,16 @@ const grades = [
 ---
 <Base title="about">
   <article class="sheet">
-    <p class="mono kicker">about</p>
     <h1>Written by people, about working with machines.</h1>
     <p data-ink>Unsurrendered collects research on how AI changes the way we think, and turns it into habits for using it well.</p>
-    <h2 id="method" class="mono label">how evidence is shown</h2>
+    <h2 id="method" class="sec">How evidence is shown</h2>
     <dl>
       {grades.map(([k, font, d]) => (
         <><dt><span class={`stamp ${k}`}>{k}</span></dt><dd style={`font-family:'${font}'`}>{d}</dd></>
       ))}
       <dt><span class="stamp draft">draft</span></dt><dd>not yet checked against the source by a person</dd>
     </dl>
-    <h2 class="mono label">contribute</h2>
+    <h2 class="sec">Contribute</h2>
     <p data-ink>Each study is a Markdown file. <a href="https://github.com/oliviermills/unsurrendered">Send a pull request</a>.</p>
     <p class="mono small">for machines: <a href="/llms.txt">/llms.txt</a></p>
   </article>
@@ -27,8 +26,8 @@ const grades = [
 <style>
   article { margin-top: 10vh; font-size: 1.3rem; }
   h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); margin: 0.5rem 0 2rem; }
-  .kicker, .label, .small { color: var(--faded); }
-  .label { font-size: 0.85rem; margin: 3rem 0 1rem; }
+  .small { color: var(--faded); }
+  h2.sec { font-size: clamp(1.7rem, 4vw, 2.2rem); margin: 3rem 0 1rem; }
   dl { display: grid; grid-template-columns: 9rem 1fr; gap: 1.1rem 1rem; align-items: center; }
   dd { margin: 0; }
 </style>

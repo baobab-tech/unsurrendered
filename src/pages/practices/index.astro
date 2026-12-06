@@ -5,14 +5,12 @@ const practices = (await getCollection('practices')).sort((a, b) => a.data.order
 ---
 <Base title="practices">
   <div class="sheet head">
-    <p class="mono kicker">habits for working with AI</p>
     <h1>You think. It helps.</h1>
   </div>
   <ol class="sheet notes">
     {practices.map((p, i) => (
       <li style={`--tilt:${[-1.2, 0.8, -0.4, 1.1, -0.9, 0.5][i % 6]}deg`}>
         <a href={`/practices/${p.id}`}>
-          <span class="mono n">{String(p.data.order).padStart(2, '0')}</span>
           <strong data-ink>{p.data.title}</strong>
           <span class="sum">{p.data.summary}</span>
         </a>
@@ -22,7 +20,6 @@ const practices = (await getCollection('practices')).sort((a, b) => a.data.order
 </Base>
 <style>
   .head { margin-top: 10vh; margin-bottom: 3rem; }
-  .kicker { color: var(--faded); }
   h1 { font-size: clamp(2.6rem, 8vw, 4.8rem); margin-top: 0.4rem; }
   .notes { list-style: none; padding-left: 1.4rem; display: grid; gap: 2.2rem; }
   .notes li { transform: rotate(var(--tilt)); }
@@ -34,7 +31,6 @@ const practices = (await getCollection('practices')).sort((a, b) => a.data.order
   .notes a::before { content: ''; position: absolute; top: -10px; left: 42%; width: 5rem; height: 1.3rem; background: rgba(230, 220, 190, 0.7); transform: rotate(-3deg); }
   .notes a:hover { color: inherit; }
   .notes a:hover strong { text-decoration: line-through; text-decoration-color: var(--red); }
-  .n { color: var(--red); display: block; }
-  strong { display: block; font-weight: 400; font-size: 1.7rem; line-height: 1.15; margin: 0.3rem 0 0.6rem; }
+  strong { display: block; font-weight: 400; font-size: 1.7rem; line-height: 1.15; margin: 0 0 0.6rem; }
   .sum { font: 0.95rem/1.45 var(--mono); }
 </style>
