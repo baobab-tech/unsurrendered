@@ -1,0 +1,20 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="About">
+  <article class="prose">
+    <h1>About</h1>
+    <p>Unsurrendered collects research on how AI use changes human thinking, and turns it into practical habits.</p>
+    <h2 id="method">How evidence is rated</h2>
+    <dl class="facts">
+      <dt><span class="badge strong">Strong</span></dt><dd>Peer-reviewed randomised trial or a replicated result with an adequate sample.</dd>
+      <dt><span class="badge moderate">Moderate</span></dt><dd>Peer-reviewed single study, or observational work with controls.</dd>
+      <dt><span class="badge preliminary">Preliminary</span></dt><dd>Preprint, small sample, self-report only, or not yet replicated.</dd>
+      <dt><span class="badge contested">Contested</span></dt><dd>Later work failed to replicate it or points the other way.</dd>
+      <dt><span class="badge draft">Draft</span></dt><dd>Entry not yet checked against the original source by a person.</dd>
+    </dl>
+    <p>Each entry lists conflicts of interest, such as an AI company studying its own product.</p>
+    <h2>Contributing</h2>
+    <p>Every study is a Markdown file in a public repository. Corrections and new studies are welcome as pull requests.</p>
+  </article>
+</Base>

@@ -1,0 +1,34 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection, getEntries, render } from 'astro:content';
+export async function getStaticPaths() {
+  const practices = await getCollection('practices');
+  return practices.map((p) => ({ params: { slug: p.id }, props: { practice: p } }));
+}
+const { practice } = Astro.props;
+const { Content } = await render(practice);
+const studies = await getEntries(practice.data.evidence);
+---
+<Base title={practice.data.title} description={practice.data.summary}>
+  <article class="prose">
+    <p class="eyebrow"><a href="/practices">Practices</a> · {practice.data.contexts.join(' · ')}</p>
+    <h1>{practice.data.title}</h1>
+    <p class="lede">{practice.data.summary}</p>
+    <Content />
+    {studies.length > 0 && (
+      <aside>
+        <h2>Evidence</h2>
+        <ul>
+          {studies.map((s) => (
+            <li><a href={`/evidence/${s.id}`}>{s.data.shortTitle}</a> <span class={`badge ${s.data.strength}`}>{s.data.strength}</span><br /><span class="meta">{s.data.finding}</span></li>
+          ))}
+        </ul>
+      </aside>
+    )}
+  </article>
+</Base>
+<style>
+  .lede { font-size: 1.3rem; }
+  aside { margin-top: 3rem; border-top: 2px solid var(--ink); }
+  aside li { margin-bottom: 1rem; }
+</style>

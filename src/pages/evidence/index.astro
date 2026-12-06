@@ -1,0 +1,30 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+const studies = (await getCollection('studies')).sort((a, b) => b.data.year - a.data.year);
+---
+<Base title="Evidence">
+  <div class="prose">
+    <p class="eyebrow">Evidence</p>
+    <h1>The knowledge base</h1>
+    <p>What studies have found about AI use and human thinking. Ratings follow the <a href="/about#method">published method</a>. Weak and contested results stay listed.</p>
+  </div>
+  <table>
+    <thead><tr><th>Study</th><th>Year</th><th>Design</th><th>Finding</th><th>Rating</th></tr></thead>
+    <tbody>
+      {studies.map((s) => (
+        <tr>
+          <td><a href={`/evidence/${s.id}`}>{s.data.shortTitle}</a><br /><span class="meta">{s.data.institution}</span></td>
+          <td>{s.data.year}</td>
+          <td>{s.data.design}<br /><span class="meta">{s.data.sample}</span></td>
+          <td>{s.data.finding}</td>
+          <td><span class={`badge ${s.data.strength}`}>{s.data.strength}</span>{!s.data.reviewed && <><br /><span class="badge draft">draft</span></>}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</Base>
+<style>
+  .prose { margin-bottom: 2rem; }
+  td .badge { margin-bottom: 0.3rem; }
+</style>

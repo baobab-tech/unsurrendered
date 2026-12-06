@@ -1,0 +1,45 @@
+---
+import '../styles/global.css';
+interface Props { title?: string; description?: string }
+const { title, description = 'Use AI without handing over your judgement. Practices and evidence on cognitive surrender.' } = Astro.props;
+const fullTitle = title ? `${title} · Unsurrendered` : 'Unsurrendered · Keep your mind in the loop';
+const path = Astro.url.pathname;
+const nav = [
+  ['/manifesto', 'Manifesto'],
+  ['/practices', 'Practices'],
+  ['/evidence', 'Evidence'],
+  ['/about', 'About'],
+];
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+  </head>
+  <body>
+    <header class="site wrap">
+      <a class="brand" href="/">Unsurrendered</a>
+      <nav>
+        {nav.map(([href, label]) => (
+          <a href={href} aria-current={path.startsWith(href) ? 'page' : undefined}>{label}</a>
+        ))}
+      </nav>
+    </header>
+    <main class="wrap"><slot /></main>
+    <footer class="site wrap meta">
+      <p>Unsurrendered. No tracking, no affiliate links. Evidence entries are rated openly; <a href="/about#method">see the method</a>.</p>
+    </footer>
+  </body>
+</html>
+<style>
+  header.site { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; align-items: baseline; padding-top: 1.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--rule); margin-bottom: 3rem; }
+  .brand { font: 700 1.1rem/1 var(--sans); letter-spacing: 0.02em; color: var(--ink); text-decoration: none; }
+  nav { display: flex; gap: 1.25rem; font: 0.95rem/1 var(--sans); }
+  nav a { color: var(--muted); text-decoration: none; }
+  nav a:hover, nav a[aria-current] { color: var(--ink); }
+  footer.site { margin-top: 5rem; padding-top: 1.5rem; padding-bottom: 3rem; border-top: 1px solid var(--rule); }
+</style>

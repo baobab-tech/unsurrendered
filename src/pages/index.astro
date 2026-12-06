@@ -1,0 +1,46 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+const practices = (await getCollection('practices')).sort((a, b) => a.data.order - b.data.order).slice(0, 3);
+const studies = (await getCollection('studies')).sort((a, b) => b.data.year - a.data.year).slice(0, 4);
+---
+<Base>
+  <section class="hero prose">
+    <p class="eyebrow">Slow Intelligence, a counter to Super Intelligence</p>
+    <h1>Keep your mind in the loop.</h1>
+    <p class="lede">More of our small decisions now go to AI: what to write, what to check, what to think next. Researchers call the moment we stop noticing the handover <em>cognitive surrender</em>. This site collects what the evidence says, and simple habits for using AI without giving up your own judgement.</p>
+  </section>
+
+  <section class="pillars grid">
+    <div class="card"><p class="eyebrow">Acknowledge</p><h3><a href="/manifesto">What is happening</a></h3><p>Why this is a design problem, not only a personal failing.</p></div>
+    <div class="card"><p class="eyebrow">Practice</p><h3><a href="/practices">Habits that keep you sharp</a></h3><p>Short, specific, tied to the studies.</p></div>
+    <div class="card"><p class="eyebrow">Evidence</p><h3><a href="/evidence">The knowledge base</a></h3><p>Every study, rated openly, including the ones that did not hold up.</p></div>
+  </section>
+
+  <section>
+    <h2>Start with three habits</h2>
+    <div class="grid">
+      {practices.map((p) => (
+        <div class="card"><h3><a href={`/practices/${p.id}`}>{p.data.title}</a></h3><p>{p.data.summary}</p></div>
+      ))}
+    </div>
+  </section>
+
+  <section>
+    <h2>Recent evidence</h2>
+    <div class="grid">
+      {studies.map((s) => (
+        <div class="card">
+          <p class="meta">{s.data.institution} · {s.data.year} <span class={`badge ${s.data.strength}`}>{s.data.strength}</span></p>
+          <h3><a href={`/evidence/${s.id}`}>{s.data.shortTitle}</a></h3>
+          <p>{s.data.finding}</p>
+        </div>
+      ))}
+    </div>
+  </section>
+</Base>
+<style>
+  section { margin-bottom: 4rem; }
+  .hero { margin-bottom: 4.5rem; }
+  .lede { font-size: 1.3rem; line-height: 1.55; }
+</style>

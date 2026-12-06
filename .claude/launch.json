@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "astro", "runtimeExecutable": "bash", "runtimeArgs": ["-lc", "source ~/.nvm/nvm.sh && nvm use >/dev/null && npx astro dev --port 4321"], "port": 4321 }
+  ]
+}

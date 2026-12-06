@@ -1,0 +1,39 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection, render } from 'astro:content';
+export async function getStaticPaths() {
+  const studies = await getCollection('studies');
+  return studies.map((s) => ({ params: { slug: s.id }, props: { study: s } }));
+}
+const { study } = Astro.props;
+const { Content } = await render(study);
+const d = study.data;
+const practices = (await getCollection('practices')).filter((p) => p.data.evidence.some((e) => e.id === study.id));
+---
+<Base title={d.shortTitle} description={d.finding}>
+  <article class="prose">
+    <p class="eyebrow"><a href="/evidence">Evidence</a></p>
+    <h1>{d.shortTitle}</h1>
+    <p><span class={`badge ${d.strength}`}>{d.strength}</span> {!d.reviewed && <span class="badge draft">draft · not yet checked against source</span>}</p>
+    <p class="lede">{d.finding}</p>
+    <dl class="facts">
+      <dt>Title</dt><dd><a href={d.url} rel="noopener">{d.title}</a></dd>
+      <dt>Authors</dt><dd>{d.authors}</dd>
+      <dt>Institution</dt><dd>{d.institution}</dd>
+      <dt>Year</dt><dd>{d.year}</dd>
+      <dt>Design</dt><dd>{d.design}</dd>
+      <dt>Sample</dt><dd>{d.sample}</dd>
+      <dt>Peer reviewed</dt><dd>{d.peerReviewed ? 'Yes' : 'No'}</dd>
+      {d.conflicts && <><dt>Conflicts</dt><dd>{d.conflicts}</dd></>}
+    </dl>
+    <Content />
+    {practices.length > 0 && (
+      <aside><h2>Practices this supports</h2><ul>{practices.map((p) => <li><a href={`/practices/${p.id}`}>{p.data.title}</a></li>)}</ul></aside>
+    )}
+  </article>
+</Base>
+<style>
+  .lede { font-size: 1.3rem; }
+  dl.facts { margin: 2rem 0; }
+  aside { margin-top: 3rem; border-top: 2px solid var(--ink); }
+</style>
