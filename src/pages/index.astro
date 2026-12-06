@@ -132,9 +132,9 @@ const groups = themes
       if (i > 0) typedEl.textContent += '\n';
       for (const ch of line) {
         typedEl.textContent += ch;
-        await wait(45 + Math.random() * 70);
+        await wait(22 + Math.random() * 30);
       }
-      await wait(450);
+      await wait(260);
     }
     typedEl.classList.remove('caret');
     // the word wears away as each line lands
