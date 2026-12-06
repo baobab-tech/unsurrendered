@@ -6,7 +6,7 @@ institution: "SBS Swiss Business School"
 year: 2025
 url: "https://doi.org/10.3390/soc15010006"
 design: "Cross-sectional survey plus interviews"
-sample: "666 adults in the UK (convenience sample via social media)"
+sample: "666 adults in the UK (convenience and purposive sample via social media); 50 interviewed"
 peerReviewed: true
 strength: preliminary
 theme: offloading
@@ -26,7 +26,7 @@ notes:
 
 ## What they did
 
-Participants answered a 23-question survey on AI tool use, cognitive offloading and critical thinking, using items drawn from the Halpern assessment and self-report scales. Some were also interviewed.
+Participants answered a 23-question survey on AI tool use, cognitive offloading and critical thinking, using items drawn from the Halpern assessment and self-report scales. 50 of them were also interviewed.
 
 ## What they found
 

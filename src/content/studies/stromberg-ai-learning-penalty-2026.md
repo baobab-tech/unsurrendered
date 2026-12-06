@@ -2,10 +2,10 @@
 title: "The Generative AI Learning Penalty: Evidence from Chinese Secondary Education"
 shortTitle: "AI learning penalty"
 authors: "Strömberg, Lei & Wu"
-institution: "Stockholm University; University of Hong Kong (affiliations not confirmed from source)"
+institution: "Stockholm University; University of Hong Kong"
 year: 2026
 url: "https://ideas.repec.org/p/cpr/ceprdp/21577.html"
-design: "Observational panel study, 30 months of school records"
+design: "Difference-in-differences on staggered AI adoption, 30 months of school records"
 sample: "26,811 students in grades 7–12"
 peerReviewed: false
 strength: preliminary
@@ -16,7 +16,7 @@ finding: "Students who adopted AI for homework got better homework scores but 20
 reviewed: false
 notes:
   - kind: limitation
-    text: "CEPR discussion paper, not yet peer reviewed. Students chose whether to use AI; it was not randomised, so the method for estimating cause was not confirmed from source."
+    text: "CEPR discussion paper (June 2026), not yet peer reviewed. Students chose whether to use AI; the authors estimate cause by comparing students who adopted at different times, not by randomisation. One county."
   - kind: limitation
     text: "The losses sat with about 80% of users who seemed to outsource homework. Users who kept spending normal time on homework had small losses."
 ---

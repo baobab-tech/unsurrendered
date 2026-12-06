@@ -1,8 +1,8 @@
 ---
-title: "The Uneven Impact of Generative AI on Entrepreneurial Performance"
+title: "The Uneven Impact of Generative Artificial Intelligence on Entrepreneurial Performance: Evidence from a Field Experiment in Kenya"
 shortTitle: "AI mentor for entrepreneurs"
 authors: "Otis, Clarke, Delecourt, Holtz & Koning"
-institution: "UC Berkeley, Harvard Business School"
+institution: "UC Berkeley, Harvard Business School, Columbia Business School"
 year: 2026
 url: "https://doi.org/10.1287/mnsc.2024.06909"
 design: "Randomized field experiment: GPT-4 business mentor on WhatsApp vs a standard business guide"

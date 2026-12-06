@@ -1,12 +1,12 @@
 ---
 title: "To Rely or Not to Rely? Evaluating Interventions for Appropriate Reliance on Large Language Models"
 shortTitle: "Reliance interventions for LLMs"
-authors: "Bo et al."
+authors: "Bo, Wan & Anderson"
 institution: "University of Toronto"
 year: 2025
 url: "https://arxiv.org/abs/2412.15584"
 design: "Randomised online experiment: 3 interventions vs control, answer-then-advice-then-revise"
-sample: "400 participants"
+sample: "400 US participants (Prolific), about 100 per condition"
 peerReviewed: true
 strength: moderate
 theme: what-helps

@@ -11,6 +11,10 @@ const grid = ['think-first', 'keep-it', 'hand-over', 'hand-over-and-check'].map(
   <div class="sheet head">
     <h1>Which tasks to hand over</h1>
     <p class="lede">Two questions sort any task. How easy is it to check what the AI gives you? Is it a skill you want to keep?</p>
+    <blockquote class="quote">
+      <p>“I want AI to do my laundry and dishes so that I can do art and writing, not for AI to do my art and writing so that I can do my laundry and dishes.”</p>
+      <footer class="mono">— <a href="https://x.com/AuthorJMac/status/1773679197631701238">Joanna Maciejewska, 2024</a></footer>
+    </blockquote>
   </div>
   <div class="map">
     <p class="axis y mono">want to keep the skill →</p>
@@ -31,6 +35,9 @@ const grid = ['think-first', 'keep-it', 'hand-over', 'hand-over-and-check'].map(
   .head { margin-top: 10vh; margin-bottom: 2.5rem; }
   h1 { font-size: clamp(2.4rem, 7vw, 4.2rem); margin: 0 0 1rem; }
   .lede { font-size: 1.35rem; }
+  .quote { margin: 2rem 0 0; padding: 0 0 0 1.2rem; border-left: 2px solid var(--red); max-width: 36rem; }
+  .quote p { font-style: italic; font-size: 1.15rem; line-height: 1.5; margin: 0 0 0.5rem; }
+  .quote footer { color: var(--faded); font-size: 0.8rem; }
   .map { max-width: 60rem; margin: 0 auto; padding: 0 1.4rem 0 3rem; position: relative; }
   .quads { display: grid; grid-template-columns: 1fr 1fr; border-left: 2px solid var(--ink); border-bottom: 2px solid var(--ink); }
   .quad { display: block; text-decoration: none; padding: 1.4rem 1.4rem 1.2rem; border-right: 1px dashed var(--faded); border-top: 1px dashed var(--faded); transition: background 0.2s; }

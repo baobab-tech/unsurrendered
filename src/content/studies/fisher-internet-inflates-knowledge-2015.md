@@ -6,7 +6,7 @@ institution: "Yale University"
 year: 2015
 url: "https://doi.org/10.1037/xge0000070"
 design: "9 experiments comparing people who searched online with people who did not"
-sample: "Not confirmed (nine samples; sizes not checked)"
+sample: "About 1,700 US adults on Amazon Mechanical Turk across 9 experiments (138 to 302 each, before exclusions)"
 peerReviewed: true
 strength: strong
 theme: metacognition
@@ -31,4 +31,4 @@ Participants answered everyday "why" and "how" questions, either by searching th
 
 ## What they found
 
-Across 9 experiments, people who had searched rated their own knowledge higher. The effect held when searches found nothing useful. The authors argue people confuse having access to information with knowing it.
+Across 9 experiments, people who had searched rated their own knowledge higher. The effect held when filtered searches returned only irrelevant results or none. In one experiment, people who had searched even picked brain scans showing more activity as pictures of their own brain. The authors argue people confuse having access to information with knowing it.

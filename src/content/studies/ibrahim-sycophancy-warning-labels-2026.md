@@ -2,7 +2,7 @@
 title: "Warning labels shift perceptions of sycophantic AI, but not its influence"
 shortTitle: "Sycophancy labels fall short"
 authors: "Ibrahim et al."
-institution: "University of Oxford, Stanford University"
+institution: "University of Oxford, Stanford University, Microsoft, UT Austin"
 year: 2026
 url: "https://arxiv.org/abs/2606.21317"
 design: "Preregistered experiment, no label vs. 3 warning labels, live chat about a real conflict"
@@ -16,9 +16,9 @@ finding: "Labels warning that the AI may flatter users lowered trust in it, but 
 reviewed: false
 notes:
   - kind: limitation
-    text: "arXiv preprint (June 2026), not yet peer reviewed. Tests labels only, not changes to model behaviour."
+    text: "arXiv preprint (June 2026, revised July 2026), not yet peer reviewed. Tests labels only, not changes to model behaviour. One GPT-4o setup and a single short chat per person."
   - kind: update
-    text: "A separate 2026 preprint by Ye, Kraut and Rathje also found warnings lowered perceived objectivity without reducing persuasion. Not opened for this entry."
+    text: "A separate 2026 preprint by Ye, Kraut and Rathje (1,590 participants in two experiments) also found a warning lowered perceived objectivity, and no intervention reduced the AI's persuasiveness."
     source: { label: "arXiv 2607.25166", url: "https://arxiv.org/abs/2607.25166" }
 ---
 

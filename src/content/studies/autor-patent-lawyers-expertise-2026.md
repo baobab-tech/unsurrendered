@@ -19,7 +19,7 @@ notes:
   - kind: limitation
     text: "NBER working paper (preprint), not yet peer reviewed. Small groups, especially juniors, and one profession."
   - kind: limitation
-    text: "No skills test before the study, so skill effects rest on random assignment. An audit flagged 15 of 91 unaided submissions for possible AI use; excluding them made the overall difference non-significant."
+    text: "No skills test before the study, so skill effects rest on random assignment. An audit flagged 15 of 91 unaided submissions for possible AI use; excluding them made the overall difference non-significant, while the senior effect stayed marginally significant."
 ---
 
 ## What they did
@@ -28,4 +28,4 @@ About two-thirds of the lawyers got a custom AI patent-drafting assistant for th
 
 ## What they found
 
-With AI, draft quality was about 0.34 to 0.38 standard deviations higher, mostly because there were fewer weak drafts. On the unaided task, the AI group scored about 0.32 standard deviations higher overall. That gain came entirely from senior lawyers. Junior lawyers who used AI did no better on average; their scores spread out, with more poor and more good results.
+With AI, draft quality was about 0.34 to 0.38 standard deviations higher, mostly because there were fewer weak drafts. On the unaided task, the AI group scored about 0.32 standard deviations higher overall. That gain came from senior lawyers (about 0.45 standard deviations). Junior lawyers who used AI did no better on average; their scores spread out, with more poor and more good results.

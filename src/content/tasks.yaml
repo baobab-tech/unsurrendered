@@ -185,7 +185,7 @@
   kind: produce
   offload: "Asking an agent to book the trip, write the report or change the code, then accepting the result."
   aiGood: "Many steps, quickly, without getting bored."
-  aiWeak: "Silent mistakes that look fine. People reviewing agent work miss many and feel sure about the rest."
+  aiWeak: "Silent mistakes that look fine. Small error rates compound over many steps. People reviewing agent work miss many and feel sure about the rest."
   check: "The plan before it runs; the one result that would hurt if wrong, after."
   evidence: [dissanayake-looks-fine-agent-oversight-2026, duma-human-review-ai-prs-2026, chen-oversight-computer-use-agents-2026]
 - id: personal-advice

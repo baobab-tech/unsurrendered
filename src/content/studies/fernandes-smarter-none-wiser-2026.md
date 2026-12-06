@@ -16,7 +16,7 @@ finding: "AI raised people's scores on reasoning problems, but they overestimate
 reviewed: false
 notes:
   - kind: limitation
-    text: "Performance gains are compared with a norm population, not a no-AI group in the same study."
+    text: "In Study 1 the performance gain is compared with a historical norm group, not a no-AI group; Study 2 added an unaided control group. LSAT logic problems only."
   - kind: challenge
     text: "A 2026 preprint argues 'a steeper Dunning-Kruger curve' is the wrong frame. It proposes that AI decouples output, understanding and self-assessment."
     source: { label: "Koch 2026, arXiv", url: "https://arxiv.org/abs/2603.29681" }
@@ -24,8 +24,8 @@ notes:
 
 ## What they did
 
-Participants solved 20 logical reasoning problems from the LSAT with AI help, then estimated how many they got right. Study 2 repeated the design with a larger sample and tested a cash incentive for accurate self-assessment.
+Participants solved 20 logical reasoning problems from the LSAT with AI help, then estimated how many they got right. Study 2 repeated the design with a larger sample, added a group working without AI, and tested a cash incentive for accurate self-assessment.
 
 ## What they found
 
-Scores were about 3 points higher than the norm population, but people overestimated their scores by about 4 points. The usual Dunning-Kruger pattern, where the weakest overrate themselves most, disappeared: everyone overrated themselves. Higher AI literacy went with less accurate self-assessment, and Study 2 replicated the results.
+Scores were about 3 points higher than the norm population, but people overestimated their scores by about 4 points. The cash incentive did not reduce the overestimation. The usual Dunning-Kruger pattern, where the weakest overrate themselves most, disappeared with AI: everyone overrated themselves. The unaided group in Study 2 still showed the usual pattern. Higher AI literacy went with less accurate self-assessment, and Study 2 replicated the results.

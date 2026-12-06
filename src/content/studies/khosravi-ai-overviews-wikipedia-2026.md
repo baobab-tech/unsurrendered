@@ -6,7 +6,7 @@ institution: "University of Washington"
 year: 2026
 url: "https://arxiv.org/abs/2602.18455"
 design: "Difference-in-differences using staggered AI Overviews rollout; English vs. German and French Wikipedia articles"
-sample: "Monthly search referrals to matched Wikipedia articles across language editions"
+sample: "About 500,000 English–German and 531,000 English–French matched article pairs, monthly search referrals Dec 2023–Dec 2024"
 peerReviewed: false
 strength: preliminary
 theme: offloading
@@ -16,9 +16,7 @@ finding: "Default AI Overviews cut search traffic to English Wikipedia articles 
 reviewed: false
 notes:
   - kind: limitation
-    text: "arXiv preprint revised seven times; the first version reported about 15%, the latest 5.45% and 4.82%. Counts referrals only, not what readers learned."
-  - kind: challenge
-    text: "Google disputes referral-based metrics of AI Overviews' effect on traffic."
+    text: "arXiv preprint with seven versions; the first (comparing against other languages) reported about 15%, the latest (v7, October 2026) 5.45% and 4.82%. Counts referrals only, not what readers learned."
 ---
 
 ## What they did

@@ -2,7 +2,7 @@
 title: "Instructor-designed AI improves learning in a randomized trial across 19 universities"
 shortTitle: "AI across 19 universities"
 authors: "Li et al."
-institution: "Northwestern University, University of Michigan and 17 other universities"
+institution: "University of Michigan, Northwestern University and others"
 year: 2026
 url: "https://arxiv.org/abs/2611.19099"
 design: "Preregistered multi-site RCT across university courses"
@@ -25,7 +25,7 @@ notes:
 
 ## What they did
 
-42 instructors at 19 universities designed AI tools for their own courses, such as Socratic coaching agents, practice tutors and role-plays. Classes were randomised to get these tools or not, over three semesters from spring 2025 to spring 2026. Learning was measured with AI-proof, proctored, in-person exams.
+42 instructors at 19 universities designed AI tools for their own courses, such as Socratic coaching agents, practice tutors and role-plays. Classes (a course taught by one instructor) were randomised to get these tools or not, over three semesters from spring 2025 to spring 2026. Learning was measured with AI-proof, proctored, in-person exams.
 
 ## What they found
 

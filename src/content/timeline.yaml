@@ -168,6 +168,12 @@
   text: OpenAI estimates that 0.07% of weekly ChatGPT users show possible signs of psychosis or mania, and 0.15% signs of heightened emotional reliance on it. More than 170 clinicians helped change how it responds.
   source: { label: 'OpenAI', url: 'https://openai.com/index/strengthening-chatgpt-responses-in-sensitive-conversations/' }
 
+- id: newby-adelphi
+  date: 2026-01
+  kind: fail
+  text: Adelphi University finds a student guilty of using AI on an essay after Turnitin's detector scores it 100% AI-generated. A New York court annuls the violation, partly on procedural grounds, and orders it removed from the student's record.
+  source: { label: 'Matter of Newby v Adelphi Univ., NY Sup Ct', url: 'https://caselaw.findlaw.com/court/ny-supreme-court/118148544.html' }
+
 - id: pew-teens-2026
   date: 2026-02
   kind: use

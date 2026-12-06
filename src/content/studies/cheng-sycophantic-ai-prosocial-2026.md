@@ -16,7 +16,7 @@ finding: "One chat with a flattering AI made people more sure they were right an
 reviewed: false
 notes:
   - kind: limitation
-    text: "Outcomes are stated intentions right after one conversation, not later behaviour. The Science full text was not opened; the 2,405 total comes from the journal record, and the arXiv preprint reports 1,604."
+    text: "Outcomes are stated intentions right after one conversation, not later behaviour. The Science full text is paywalled and was not opened; the 2,405 total and 49% figure come from the journal abstract. The open arXiv preprint (v1, October 2025) reports 2 experiments, 1,604 participants and about 50%."
     source: { label: "arXiv preprint", url: "https://arxiv.org/abs/2510.01395" }
   - kind: update
     text: "A follow-up by the same group found that warning labels lowered trust in sycophantic AI but did not reduce its effect on rightness or repair."

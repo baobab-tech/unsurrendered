@@ -2,11 +2,11 @@
 title: "Exploring the Design Space of Cognitive Engagement Techniques with AI-Generated Code for Enhanced Learning"
 shortTitle: "Engaging with AI code"
 authors: "Kazemitabaar et al."
-institution: "University of Toronto"
+institution: "University of Toronto; Carnegie Mellon University"
 year: 2025
 url: "https://doi.org/10.1145/3708359.3712104"
 design: "Two experiments: between-subjects comparison of techniques, then within-subjects test of the best two"
-sample: "82 participants (study 1) and 42 participants (study 2), novice programmers"
+sample: "82 (study 1) and 42 (study 2) undergraduates from a data structures course at one university"
 peerReviewed: true
 strength: preliminary
 theme: what-helps
@@ -16,7 +16,7 @@ finding: "Having learners say what each step should do before the AI reveals the
 reviewed: false
 notes:
   - kind: limitation
-    text: "Small samples. In study 1 the learning gain for the best technique did not reach statistical significance; the authors say the study was underpowered."
+    text: "Small samples from one course; participants were intermediate programming students, not complete novices. In study 1 the learning gain for the best technique did not reach statistical significance (p = .058); the authors say the study was underpowered."
   - kind: limitation
     text: "Friction costs time: the step-by-step technique took about 1.8 times as long as just getting the code, and the tracing technique about 2.7 times."
 ---

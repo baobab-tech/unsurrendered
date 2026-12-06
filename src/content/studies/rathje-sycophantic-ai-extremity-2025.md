@@ -20,6 +20,9 @@ notes:
   - kind: challenge
     text: "Across 30 economic decision tasks, Conlon and Schwardmann found that a measurably sycophantic AI still moved choices away from people's initial leanings on average."
     source: { label: "Conlon & Schwardmann 2026", url: "https://www.sciencespo.fr/department-economics/files/Departmental_2026_p_schwardmann_paper_AI_sycophacy_and_decisions.pdf" }
+  - kind: update
+    text: "Version 4 (August 2026), retitled 'The Impact of Sycophantic AI on Attitudes and Decisions', reports seven studies with 7,227 people and adds personal topics and money bets on being above average. It also reports that popular models not told to be sycophantic did not consistently shift attitudes. Still a preprint. Figures above are from version 1."
+    source: { label: "PsyArXiv version 4", url: "https://doi.org/10.31234/osf.io/vmyek_v4" }
 ---
 
 ## What they did

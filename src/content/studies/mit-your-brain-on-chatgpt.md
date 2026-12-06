@@ -2,11 +2,11 @@
 title: "Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task"
 shortTitle: "Your Brain on ChatGPT"
 authors: "Kosmyna et al."
-institution: "MIT Media Lab"
+institution: "MIT Media Lab and others"
 year: 2025
 url: "https://arxiv.org/abs/2506.08872"
-design: "EEG lab study, three groups (LLM, search engine, brain only)"
-sample: "54 participants"
+design: "EEG lab study over four months: three groups (LLM, search engine, brain only) for three sessions, then a fourth session in which LLM and brain-only participants swapped conditions"
+sample: "54 participants in sessions 1 to 3; 18 of them in session 4"
 peerReviewed: false
 strength: preliminary
 domain: [writing, learning]
@@ -19,9 +19,9 @@ notes:
     text: "54 people took part in sessions 1 to 3. Only 18 returned for session 4, where the key switching result comes from."
     source: { label: "arXiv:2506.08872", url: "https://arxiv.org/abs/2506.08872" }
   - kind: limitation
-    text: "Preprint, not peer reviewed. One task (essay writing), one city, ages 18 to 39."
+    text: "Preprint, not peer reviewed as of the December 2025 revision (v2); the project FAQ says peer review had only just started. One task (essay writing), participants from universities in one area, ages 18 to 39."
   - kind: challenge
-    text: "A published comment questions the EEG analysis, unclear criteria for a significant connection, reproducibility, and inconsistent reporting."
+    text: "A comment posted on arXiv questions the EEG analysis, unclear criteria for a significant connection, reproducibility, and inconsistent reporting."
     source: { label: "Stanković et al., arXiv:2601.00856", url: "https://arxiv.org/abs/2601.00856" }
   - kind: challenge
     text: "Lower connectivity does not have to mean worse thinking. The search-engine group also used a tool and showed no impairment."
@@ -33,8 +33,8 @@ notes:
 
 ## What they did
 
-Participants wrote essays over several sessions using ChatGPT, a search engine, or no tools. Brain activity was recorded with EEG.
+Participants wrote essays in three sessions using ChatGPT, a search engine, or no tools. In a fourth session, ChatGPT users wrote without tools and brain-only users switched to ChatGPT. Brain activity was recorded with EEG, and essays were scored by teachers and an AI judge.
 
 ## What they found
 
-The ChatGPT group showed the lowest connectivity and the weakest recall of their own text. Order mattered: people who wrote alone first and then revised with the AI did better than those who started with it.
+Brain connectivity was strongest in the brain-only group, moderate with search, and weakest with ChatGPT. ChatGPT users felt the least ownership of their essays and struggled to quote what they had just written. Order mattered: in session 4, people who had written alone and then used ChatGPT showed higher recall and brain activity, while former ChatGPT users writing alone showed signs of under-engagement.

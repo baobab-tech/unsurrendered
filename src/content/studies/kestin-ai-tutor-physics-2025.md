@@ -21,6 +21,8 @@ notes:
     text: "Two lessons in one Harvard course. Tests carried no grade, and long-term retention was not measured."
   - kind: challenge
     text: "Some authors and instructors overlap with earlier work promoting active learning, and the comparison lesson was run by them."
+  - kind: limitation
+    text: "Second-pass check could not open the full text (Nature and PMC blocked automated access). The 194-student sample, median scores 4.5 vs 3.5 and the 0.73 to 1.3 SD range match secondary reports; the 233 enrolment figure, the p-value and the 0.63 SD estimate were not re-checked."
 ---
 
 ## What they did

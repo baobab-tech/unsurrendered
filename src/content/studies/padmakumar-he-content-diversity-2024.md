@@ -8,7 +8,7 @@ url: "https://arxiv.org/abs/2309.05196"
 design: "Controlled writing experiment (ICLR 2024)"
 sample: "38 writers, 300 essays"
 peerReviewed: true
-strength: moderate
+strength: preliminary
 theme: creativity
 stance: harm
 domain: [writing, creativity]
@@ -16,7 +16,7 @@ finding: "Essays co-written with InstructGPT were more alike across writers; ess
 reviewed: false
 notes:
   - kind: limitation
-    text: "Uses 2022-era models. The drop came mostly from text the model contributed, not from what writers wrote themselves."
+    text: "Only 38 writers, each in a single session. Uses 2022-era models. The drop came mostly from text the model contributed, not from what writers wrote themselves."
 ---
 
 ## What they did

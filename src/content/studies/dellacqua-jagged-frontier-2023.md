@@ -1,5 +1,5 @@
 ---
-title: "Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of AI on Knowledge Worker Productivity and Quality"
+title: "Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality"
 shortTitle: "The jagged frontier"
 authors: "Dell'Acqua et al."
 institution: "Harvard Business School, Wharton, MIT Sloan, Boston Consulting Group"
@@ -19,7 +19,7 @@ notes:
   - kind: limitation
     text: "Measures output during the task, not lasting skill. It does not show whether consultants got better or worse at the work without AI."
   - kind: update
-    text: "Circulated as HBS Working Paper 24-013 in 2023. Published in Organization Science in 2026. Figures here are from the working paper."
+    text: "Circulated as HBS Working Paper 24-013 in 2023. Published in Organization Science 37(2), March 2026. Figures here are from the working paper."
     source: { label: "SSRN working paper", url: "https://ssrn.com/abstract=4573321" }
 ---
 

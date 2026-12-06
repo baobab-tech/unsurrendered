@@ -3,12 +3,12 @@ title: "AI-Powered Lawyering: AI Reasoning Models, Retrieval Augmented Generatio
 shortTitle: "AI and legal work quality"
 authors: "Schwarcz, Manning et al."
 institution: "University of Minnesota, University of Michigan, Centre for the Governance of AI"
-year: 2025
-url: "https://repository.law.umich.edu/pub_law_archive/772"
+year: 2026
+url: "https://doi.org/10.1177/2755323X261427048"
 design: "Randomized trial: six legal tasks with a legal RAG tool, OpenAI o1-preview, or no AI"
-sample: "Upper-level law students at Minnesota and Michigan (127 per secondary sources)"
-peerReviewed: false
-strength: preliminary
+sample: "127 upper-level law students at Minnesota and Michigan completed the study (153 enrolled), per the working paper"
+peerReviewed: true
+strength: strong
 theme: work
 stance: benefit
 domain: [work, writing]
@@ -16,7 +16,11 @@ finding: "Both AI tools made law students' work faster and better on most tasks;
 reviewed: false
 notes:
   - kind: limitation
-    text: "Working paper version checked; a journal version is reported (Journal of Law & Empirical Analysis, 2026) but not confirmed. Sample size of 127 not confirmed from the paper."
+    text: "Sample and hallucination counts come from the 2025 working paper; the journal full text was blocked, so its final sample could not be checked. Volunteers may have been keener on AI than other students."
+    source: { label: "Working paper (2025)", url: "https://repository.law.umich.edu/pub_law_archive/772" }
+  - kind: update
+    text: "Published in the Journal of Law & Empirical Analysis, vol. 3 (2026). The journal abstract reports productivity gains of about 50% to 130% in five of six tasks."
+    source: { label: "J. Law & Empirical Analysis", url: "https://doi.org/10.1177/2755323X261427048" }
   - kind: limitation
     text: "Participants were students, not practising lawyers. Measures output quality and speed during the task, not lasting legal skill."
 ---
@@ -27,4 +31,4 @@ Law students each did six realistic tasks, such as a client email, a legal memo 
 
 ## What they found
 
-Both tools raised productivity significantly in five of six tasks: about 38% to 115% for Vincent and 34% to 140% for o1-preview. Both improved quality, unlike earlier studies of GPT-4. o1-preview gave deeper analysis but introduced some hallucinations; Vincent users made about as many as students without AI.
+Both tools raised productivity significantly in five of six tasks: about 38% to 115% for Vincent and 34% to 140% for o1-preview in the working paper, and about 50% to 130% in the journal abstract. Both improved quality, unlike earlier studies of GPT-4. o1-preview gave deeper analysis but introduced some hallucinations (11 in total, against 3 with Vincent and 4 without AI).

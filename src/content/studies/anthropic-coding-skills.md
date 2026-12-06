@@ -12,13 +12,16 @@ strength: preliminary
 domain: [coding, learning]
 theme: learning
 stance: mixed
-finding: "Developers who learned with AI help scored 17% lower on a quiz, but three of six usage patterns preserved learning."
+finding: "Developers who learned with AI help scored about 15 percentage points lower on a quiz, but three of six usage patterns preserved learning."
 conflicts: "Conducted through the Anthropic Fellows Program, by an AI company about its own product category."
 reviewed: false
 notes:
   - kind: limitation
     text: "Preprint on arXiv. Small sample, one library and a 35-minute task. The six usage patterns come from small subgroups (2 to 7 people each), so they are descriptive."
     source: { label: "Anthropic summary", url: "https://www.anthropic.com/research/AI-assistance-coding-skills" }
+  - kind: update
+    text: "Version 3 of the preprint (November 2026) corrected numerical issues. The gap is now 4.15 of 27 points, about 15.4%; version 1 and Anthropic's summary give 17%."
+    source: { label: "arXiv:2601.20245v3", url: "https://arxiv.org/abs/2601.20245v3" }
 ---
 
 ## What they did
@@ -27,7 +30,7 @@ Developers who had used Python weekly for over a year learned Trio, an async lib
 
 ## What they found
 
-The AI group scored about 4 points lower on a 27-point quiz, a 17% gap (d = 0.74, p = 0.01). The gap was largest on debugging questions. The AI group was not significantly faster. People who asked conceptual questions, asked for explanations with code, or generated code and then worked to understand it scored as well as the no-AI group. People who delegated the code to AI scored lowest.
+The AI group scored about 4 points lower on a 27-point quiz, a gap of about 15% (d = 0.74, p = 0.01). The gap was largest on debugging questions. The AI group was not significantly faster. People who asked conceptual questions, asked for explanations with code, or generated code and then worked to understand it scored as well as the no-AI group. People who delegated the code to AI scored lowest.
 
 ## Why it matters here
 
