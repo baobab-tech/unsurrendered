@@ -18,6 +18,34 @@ const grades = [
       ))}
       <dt><span class="stamp draft">draft</span></dt><dd>not yet checked against the source by a person</dd>
     </dl>
+    <h2 id="made" class="sec">How this site was made</h2>
+    <p data-ink>With AI. A person and Claude, an AI model by Anthropic, built it together.</p>
+    <div class="ledger">
+      <div>
+        <h3 class="mono">the person</h3>
+        <ul>
+          <li>the idea</li>
+          <li>picked the name from a shared brainstorm</li>
+          <li>said the first design looked AI-made, and threw it out</li>
+          <li>asked for paper, a typewriter, simple motion</li>
+          <li>set the tone: collaboration, not anti-AI</li>
+          <li>flagged the MIT study as contested, asked for notes</li>
+          <li>makes the final call on every page</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="mono">the AI</h3>
+        <ul>
+          <li>searched for studies and critiques</li>
+          <li>wrote the code</li>
+          <li>drafted the copy and study entries</li>
+          <li>suggested worn type as a marker of weak evidence</li>
+          <li>proposed options to accept or reject</li>
+        </ul>
+      </div>
+    </div>
+    <p data-ink>A study loses its <span class="stamp draft">draft</span> stamp only after a person checks it against the source.</p>
+
     <h2 class="sec">Contribute</h2>
     <p data-ink>Each study is a Markdown file. <a href="https://github.com/oliviermills/unsurrendered">Send a pull request</a>.</p>
     <p class="mono small">for machines: <a href="/llms.txt">/llms.txt</a></p>
@@ -30,4 +58,10 @@ const grades = [
   h2.sec { font-size: clamp(1.7rem, 4vw, 2.2rem); margin: 3rem 0 1rem; }
   dl { display: grid; grid-template-columns: 9rem 1fr; gap: 1.1rem 1rem; align-items: center; }
   dd { margin: 0; }
+  .ledger { display: grid; grid-template-columns: 1fr 1fr; gap: 0 2rem; margin: 1.5rem 0; border-block: 1px dashed var(--faded); padding: 1rem 0; }
+  @media (max-width: 560px) { .ledger { grid-template-columns: 1fr; } }
+  .ledger h3 { font-size: 0.95rem; font-weight: 700; color: var(--red); margin: 0 0 0.5rem; }
+  .ledger ul { list-style: none; padding: 0; margin: 0 0 1rem; font-size: 1.1rem; }
+  .ledger li { padding: 0.25rem 0; }
+  .ledger li::before { content: '— '; color: var(--faded); }
 </style>
