@@ -58,6 +58,8 @@ const studies = (await getCollection('studies')).sort((a, b) => rank[a.data.stre
   .label::before { content: '— '; }
   .habits { font-size: 1.7rem; line-height: 1.3; padding-left: 2.2rem; margin: 0; }
   .habits li { margin-bottom: 0.4rem; }
+  /* habits ink in later: from a quarter up the screen to just past the middle */
+  .habits li[data-ink] { animation-range: cover 25% cover 55%; }
   .habits li::marker { font: 1rem var(--mono); color: var(--red); }
   .habits a { text-decoration: none; }
   .habits a:hover { text-decoration: line-through; text-decoration-color: var(--red); color: inherit; }
