@@ -9,6 +9,8 @@ export const GET: APIRoute = async ({ site }) => {
   const studies = await getCollection('studies');
   const tasks = await getCollection('tasks');
   const timeline = (await getCollection('timeline')).sort((a, b) => a.data.date.localeCompare(b.data.date));
+  const before = (await getCollection('before')).sort((a, b) => a.data.order - b.data.order);
+  const built = new Date().toISOString().slice(0, 10);
 
   const evidence = themes
     .map((t) => {
@@ -44,7 +46,7 @@ ${practices.map((p) => `- [${p.data.title}](${base}/practices/${p.id}): ${p.data
 
 ## Task map
 
-Two questions sort a task: how easy is it to check the AI's output, and is it a skill you want to keep?
+Each task sits in one of four zones, by how easy the AI's output is to check and whether it is a skill you want to keep. Full page: ${base}/map
 
 ${map}
 
@@ -56,7 +58,13 @@ ${evidence}
 
 ## Timeline
 
-What AI could do and what people used it for, by month. Full page with research by year: ${base}/timeline
+From 370 BCE to now. Kinds: capability (what AI could do), use (what people used it for), effect (an observed effect on thinking, trust or wellbeing), fail (a public failure from trusting AI output unchecked). Full page, with research findings by year: ${base}/timeline
+
+### Before 2020
+
+${before.map((b) => `- ${b.data.when}: ${b.data.text} Source: [${b.data.source.label}](${b.data.source.url})`).join('\n')}
+
+### 2020 to now
 
 ${timeline.map((n) => `- ${n.data.date} (${n.data.kind}): ${n.data.text} Source: [${n.data.source.label}](${n.data.source.url})`).join('\n')}
 
@@ -65,7 +73,13 @@ ${timeline.map((n) => `- ${n.data.date} (${n.data.kind}): ${n.data.text} Source:
 - [MIT AI Incident Tracker](https://airisk.mit.edu/ai-incident-tracker): 1,856 reported AI incidents, sorted by risk and harm (sorting done by an AI model), from the [AI Incident Database](https://incidentdatabase.ai/)
 - [Manifesto](${base}/manifesto): Slow Intelligence
 - [How this site was made](${base}/about#made): a person and an AI, with examples
-- [Source](https://github.com/baobab-tech/unsurrendered)
+- [Source](https://github.com/baobab-tech/unsurrendered): corrections and new studies welcome as pull requests
+
+## Licence
+
+Written content: CC BY 4.0 (credit unsurrendered.org). Code: MIT. Linked papers stay under their publishers' terms.
+
+Built ${built}.
 `;
   return new Response(body, { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
 };
