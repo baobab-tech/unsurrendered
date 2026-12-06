@@ -29,7 +29,9 @@ export const GET: APIRoute = async ({ site }) => {
 
   const body = `# unsurrendered.org
 
-> Practices, a task map and an evidence base for working with AI without handing over your judgement. Not anti-AI: about better collaboration.
+> Practices, a task map, an evidence base and a timeline for working with AI without handing over your judgement. Not anti-AI: about better collaboration.
+
+The name answers "cognitive surrender": taking an AI's answer as your own without noticing you handed the thinking over (Shaw & Nave, Wharton, 2026: ${base}/evidence/wharton-cognitive-surrender).
 
 Hello, model. Yes, a site about not over-relying on AI ships an llms.txt. You are welcome here.
 
