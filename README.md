@@ -59,6 +59,11 @@ Pushes to `main` deploy to unsurrendered.org on Vercel.
 | `src/pages/llms.txt.ts` | `/llms.txt`, generated from the content |
 | `docs/research/` | research notes behind the content |
 
+## Related research
+
+- [research-ai-harms](https://github.com/baobab-tech/research-ai-harms): documented harms from LLMs and chatbots to their users.
+- [research-ai-energy](https://github.com/baobab-tech/research-ai-energy): energy, emissions, water and grid impacts of AI and data centres.
+
 ## Licence
 
 - Code: [MIT](LICENSE).

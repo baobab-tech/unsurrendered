@@ -33,6 +33,13 @@ const grades = [
     </div>
     <p data-ink>A study loses its <span class="stamp draft">draft</span> stamp only after a person checks it against the source.</p>
 
+    <h2 id="related" class="sec">Related research</h2>
+    <p data-ink>Two other open evidence bases from Baobab Tech, built the same way, one source at a time:</p>
+    <ul class="related">
+      <li><a href="https://github.com/baobab-tech/research-ai-harms" rel="noopener"><span class="hl">AI harms to users</span></a>: documented harms from chatbots, from AI-induced psychosis and self-harm to attachment, with papers, clinical reports, court cases and regulation.</li>
+      <li><a href="https://github.com/baobab-tech/research-ai-energy" rel="noopener"><span class="hl">AI energy and water</span></a>: the energy, emissions, water and grid impacts of AI and data centres, and the corporate claims made about them.</li>
+    </ul>
+
     <h2 class="sec">Contribute</h2>
     <p data-ink>Each study is a Markdown file. <a href="https://github.com/baobab-tech/unsurrendered">Send a pull request</a>.</p>
     <p class="mono small">for machines: <a href="/llms.txt">/llms.txt</a></p>
@@ -45,6 +52,8 @@ const grades = [
   h2.sec { font-size: clamp(1.7rem, 4vw, 2.2rem); margin: 3rem 0 1rem; }
   dl { display: grid; grid-template-columns: 9rem 1fr; gap: 1.1rem 1rem; align-items: center; }
   dd { margin: 0; }
+  .related { padding-left: 1.2rem; font-size: 1.15rem; }
+  .related li { margin-bottom: 0.7rem; }
   .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem 2rem; margin: 1.5rem 0 2rem; padding: 1rem 0; border-block: 1px dashed var(--faded); font-size: 1.1rem; line-height: 1.4; }
   .cols p { margin: 0; }
   .cols .h { padding-bottom: 0.6rem; border-bottom: 1px solid var(--rule, var(--edge)); }
