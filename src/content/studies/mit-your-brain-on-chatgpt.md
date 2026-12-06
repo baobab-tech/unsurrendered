@@ -10,6 +10,8 @@ sample: "54 participants"
 peerReviewed: false
 strength: preliminary
 domain: [writing, learning]
+theme: offloading
+stance: harm
 finding: "People who wrote essays with ChatGPT showed the weakest brain connectivity of three groups and remembered less of what they wrote."
 reviewed: false
 notes:

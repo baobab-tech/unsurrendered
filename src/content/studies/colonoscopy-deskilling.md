@@ -10,6 +10,8 @@ sample: "Norway: 13 endoscopists, 5,013 colonoscopies"
 peerReviewed: true
 strength: contested
 domain: [medicine]
+theme: work
+stance: mixed
 finding: "A Polish study reported doctors detected fewer adenomas after AI was removed; a 2026 Norwegian prospective study found no significant change."
 reviewed: false
 notes:

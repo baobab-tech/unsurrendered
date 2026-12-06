@@ -1,0 +1,157 @@
+# The task map. Each task: which zone, which kind of thinking, what offloading
+# looks like, where AI is strong and weak, what to check, what to keep.
+- id: reformat
+  name: Reformat a table or list
+  zone: hand-over
+  kind: produce
+  offload: "Paste messy notes and ask for a clean table."
+  aiGood: "Fast and reliable at structure."
+  aiWeak: "Can silently drop or merge rows."
+  check: "Row count matches."
+- id: boilerplate
+  name: Write boilerplate code with tests
+  zone: hand-over
+  kind: produce
+  offload: "Ask for a config file, a CRUD route, a test scaffold."
+  aiGood: "Common patterns, quickly."
+  aiWeak: "Outdated APIs, invented options."
+  check: "It runs and the tests pass."
+- id: polish
+  name: Fix grammar in your own text
+  zone: hand-over
+  kind: produce
+  offload: "Paste your draft, ask for typos and grammar only."
+  aiGood: "Spotting errors."
+  aiWeak: "Rewrites your voice if you let it."
+  check: "Your meaning survived."
+- id: recall-fact
+  name: Look up a fact you used to know
+  zone: hand-over
+  kind: remember
+  offload: "Asking the year of an event instead of recalling it."
+  aiGood: "Well-known facts."
+  aiWeak: "Recent, local or niche facts."
+  check: "A source, if it matters."
+  keep: "Facts you use daily are worth remembering: they are what you think with."
+- id: summarise
+  name: Summarise a long document
+  zone: hand-over-and-check
+  kind: understand
+  offload: "Reading the summary of a report instead of the report."
+  aiGood: "Main points of clear, long text."
+  aiWeak: "Drops caveats, minority views and the one line that matters to you."
+  check: "Read the sections behind any point you will act on."
+- id: find-sources
+  name: Find sources on a topic
+  zone: hand-over-and-check
+  kind: find
+  offload: "Asking for 'studies that show X'."
+  aiGood: "Pointing to well-known work and search terms."
+  aiWeak: "Invented citations; finds what you asked for, not what is true."
+  check: "Every citation exists and says what is claimed. Ask for studies that show the opposite too."
+- id: translate-formal
+  name: Translate a formal document
+  zone: hand-over-and-check
+  kind: produce
+  offload: "Translating a contract or official letter you cannot read."
+  aiGood: "Fluent, mostly accurate translation."
+  aiWeak: "Legal terms, negations, numbers and dates."
+  check: "Numbers, dates, names, and every 'not'."
+- id: explain-domain
+  name: Get advice outside your field
+  zone: hand-over-and-check
+  kind: understand
+  offload: "Asking about a symptom, a tax rule, a legal right."
+  aiGood: "A clear general explanation and the right questions to ask."
+  aiWeak: "Your specifics, local rules, recent changes. Sounds equally sure when wrong."
+  check: "With a professional or an official source before acting."
+- id: learn-code
+  name: Code in a language you are learning
+  zone: think-first
+  kind: produce
+  offload: "Asking for the finished function instead of writing it."
+  aiGood: "Explaining concepts, reviewing your attempt."
+  aiWeak: "Nothing. The risk is that you skip the learning."
+  check: "That you can explain the code line by line."
+  keep: "The struggle is where the skill forms."
+- id: debug
+  name: Debug a problem
+  zone: think-first
+  kind: analyse
+  offload: "Pasting the error and applying the first fix offered."
+  aiGood: "Common errors, reading stack traces."
+  aiWeak: "Root causes in your specific system; fixes that hide symptoms."
+  check: "You know why the fix works."
+  keep: "Your hypothesis, written down before you ask."
+- id: analyse-data
+  name: Analyse a dataset
+  zone: think-first
+  kind: analyse
+  offload: "Asking 'what does this data show?'"
+  aiGood: "Code for charts and tests, spotting outliers."
+  aiWeak: "Choosing the right question; confounders; overclaiming."
+  check: "The numbers in the narrative match the output."
+  keep: "The question you are asking and what you expect to see."
+- id: first-draft
+  name: Write an argument or report
+  zone: think-first
+  kind: create
+  offload: "Asking for a full draft from a one-line prompt."
+  aiGood: "Structure, critique, counter-arguments."
+  aiWeak: "Your point of view. Drafts converge on the average."
+  check: "Every claim is one you would defend."
+  keep: "The first rough draft and the main point."
+- id: ideas
+  name: Generate ideas
+  zone: think-first
+  kind: create
+  offload: "Asking for ten ideas before having one."
+  aiGood: "Volume and range."
+  aiWeak: "Everyone who asks gets similar ideas."
+  check: "Which ideas you had before asking."
+  keep: "Your own list, made first."
+- id: decide-option
+  name: Choose between options
+  zone: keep-it
+  kind: decide
+  offload: "Asking which job, supplier or plan to pick."
+  aiGood: "Listing factors you missed; arguing each side."
+  aiWeak: "Your values, constraints and context. Agrees with how you framed it."
+  check: "You can state why, in your own words."
+  keep: "The decision and its reasons."
+- id: judge-people
+  name: Judge people
+  zone: keep-it
+  kind: decide
+  offload: "Asking AI to rank candidates or rate a colleague."
+  aiGood: "Checking your wording for bias."
+  aiWeak: "Fairness, context, accountability."
+  check: "Would you sign it?"
+  keep: "All of it. You are accountable."
+- id: hard-message
+  name: Write a hard message
+  zone: keep-it
+  kind: relate
+  offload: "Asking AI to write a condolence note or an apology."
+  aiGood: "Tone check on your draft."
+  aiWeak: "Sounds like everyone else. People can tell."
+  check: "It sounds like you."
+  keep: "The words. The effort is part of the message."
+- id: frame-problem
+  name: Decide what problem to work on
+  zone: keep-it
+  kind: create
+  offload: "Asking AI what you should focus on this quarter."
+  aiGood: "Questioning your assumptions."
+  aiWeak: "Your stakes, your organisation, what matters to you."
+  check: "Whose priorities these are."
+  keep: "The framing. Everything downstream depends on it."
+- id: professional-call
+  name: Make a call in your own field
+  zone: keep-it
+  kind: decide
+  offload: "Following the AI's suggestion on a diagnosis, design or legal reading."
+  aiGood: "A second read that may catch what you missed."
+  aiWeak: "Edge cases; it pulls experts toward its errors too."
+  check: "You reached a view before you saw the AI's."
+  keep: "Your expertise. It stays sharp only with use."

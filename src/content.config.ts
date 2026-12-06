@@ -1,5 +1,5 @@
 import { defineCollection, reference } from 'astro:content';
-import { glob } from 'astro/loaders';
+import { file, glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
 const studies = defineCollection({
@@ -15,8 +15,11 @@ const studies = defineCollection({
     sample: z.string(),
     peerReviewed: z.boolean(),
     strength: z.enum(['strong', 'moderate', 'preliminary', 'contested']),
-    domain: z.array(z.enum(['writing', 'coding', 'decisions', 'learning', 'medicine', 'work'])),
+    domain: z.array(z.enum(['writing', 'coding', 'decisions', 'learning', 'medicine', 'work', 'creativity', 'memory', 'education'])),
     finding: z.string(), // one sentence, plain language
+    // grouping on the evidence page
+    theme: z.enum(['offloading', 'judgement', 'learning', 'work', 'creativity', 'metacognition', 'what-helps']),
+    stance: z.enum(['harm', 'mixed', 'benefit', 'null']), // direction of the main finding for human thinking
     conflicts: z.string().optional(),
     reviewed: z.boolean().default(false), // true once a human has checked against the source
     // margin notes: limits, published challenges, author responses, later updates
@@ -39,4 +42,19 @@ const practices = defineCollection({
   }),
 });
 
-export const collections = { studies, practices };
+const tasks = defineCollection({
+  loader: file('src/content/tasks.yaml'),
+  schema: z.object({
+    name: z.string(),
+    zone: z.enum(['hand-over', 'hand-over-and-check', 'think-first', 'keep-it']),
+    kind: z.enum(['remember', 'find', 'understand', 'produce', 'analyse', 'decide', 'create', 'relate']),
+    offload: z.string(), // what handing it over looks like
+    aiGood: z.string(),
+    aiWeak: z.string(),
+    check: z.string(),
+    keep: z.string().optional(),
+    evidence: z.array(reference('studies')).default([]),
+  }),
+});
+
+export const collections = { studies, practices, tasks };
