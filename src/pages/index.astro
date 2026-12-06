@@ -177,6 +177,16 @@ const groups = themes
 
   const input = document.querySelector<HTMLInputElement>('#first')!;
   const reply = document.querySelector<HTMLElement>('.reply')!;
+  // focus the line when it scrolls into view, so you can just start typing.
+  // not on touch screens, where focus would open the keyboard unasked.
+  if (matchMedia('(pointer: fine)').matches) {
+    const line = input.closest('.line')!;
+    new IntersectionObserver(([e]) => {
+      const elsewhere = document.activeElement && document.activeElement !== document.body && document.activeElement !== input;
+      if (e.isIntersecting && !elsewhere && !document.querySelector(':popover-open')) input.focus({ preventScroll: true });
+      else if (!e.isIntersecting && document.activeElement === input && !input.value) input.blur();
+    }, { threshold: 1, rootMargin: '0px 0px -20% 0px' }).observe(line);
+  }
   input.addEventListener('keydown', (e) => {
     if (e.key !== 'Enter' || !input.value.trim()) return;
     reply.textContent = 'what would doing it differently look like next time?';
