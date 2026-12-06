@@ -61,6 +61,18 @@ h1, h2, h3 { font-weight: 400; line-height: 1.05; margin: 0; }
   *, *::after { animation: none !important; transition: none !important; }
 }
 
-/* scroll: text arrives worn and inks itself back in */
-[data-ink] { transition: opacity 0.8s, filter 0.8s; }
-.js [data-ink]:not(.inked) { opacity: 0.3; filter: blur(0.4px); }
+/* scroll: text arrives worn and inks back in as it rises; scrolling back reverses it.
+   Each element stops at its own grade, so weak evidence stays worn. */
+@keyframes ink-strong      { 0% { font-family: 'Redaction 100'; opacity: .25 } 25% { font-family: 'Redaction 50' } 50% { font-family: 'Redaction 20' } 75% { font-family: 'Redaction 10' } 100% { font-family: 'Redaction'; opacity: 1 } }
+@keyframes ink-moderate    { 0% { font-family: 'Redaction 100'; opacity: .25 } 33% { font-family: 'Redaction 50' } 66% { font-family: 'Redaction 20' } 100% { font-family: 'Redaction 10'; opacity: 1 } }
+@keyframes ink-preliminary { 0% { font-family: 'Redaction 100'; opacity: .25 } 50% { font-family: 'Redaction 50' } 100% { font-family: 'Redaction 20'; opacity: 1 } }
+@keyframes ink-contested   { 0% { font-family: 'Redaction 100'; opacity: .25 } 100% { font-family: 'Redaction 50'; opacity: 1 } }
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    [data-ink] { animation: ink-strong linear both; animation-timeline: view(); animation-range: entry 10% cover 35%; }
+    [data-ink='moderate'] { animation-name: ink-moderate; }
+    [data-ink='preliminary'] { animation-name: ink-preliminary; }
+    [data-ink='contested'] { animation-name: ink-contested; }
+  }
+}
