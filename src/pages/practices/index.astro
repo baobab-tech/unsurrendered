@@ -6,6 +6,7 @@ const practices = (await getCollection('practices')).sort((a, b) => a.data.order
 <Base title="practices">
   <div class="sheet head">
     <h1>You think. It helps.</h1>
+    <p class="tomap">Not sure what to hand over? <a href="/map">See the task map.</a></p>
   </div>
   <ol class="sheet notes">
     {practices.map((p, i) => (
@@ -21,6 +22,7 @@ const practices = (await getCollection('practices')).sort((a, b) => a.data.order
 <style>
   .head { margin-top: 10vh; margin-bottom: 3rem; }
   h1 { font-size: clamp(2.6rem, 8vw, 4.8rem); margin-top: 0.4rem; }
+  .tomap { font-size: 1.25rem; }
   .notes { list-style: none; padding-left: 1.4rem; display: grid; gap: 2.2rem; }
   .notes li { transform: rotate(var(--tilt)); }
   .notes li:nth-child(even) { margin-left: 12%; }

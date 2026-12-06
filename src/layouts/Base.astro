@@ -4,7 +4,7 @@ interface Props { title?: string; description?: string }
 const { title, description = 'Think with AI, not instead of it.' } = Astro.props;
 const fullTitle = title ? `${title} — unsurrendered` : 'unsurrendered';
 const path = Astro.url.pathname;
-const nav = [['/practices', 'practices'], ['/evidence', 'evidence'], ['/manifesto', 'manifesto'], ['/about', 'about']];
+const nav = [['/practices', 'practices'], ['/map', 'task map'], ['/evidence', 'evidence'], ['/manifesto', 'manifesto'], ['/about', 'about']];
 ---
 <!doctype html>
 <html lang="en">

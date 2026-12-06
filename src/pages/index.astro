@@ -3,7 +3,13 @@ import Base from '../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 const practices = (await getCollection('practices')).sort((a, b) => a.data.order - b.data.order);
 const rank = { strong: 0, moderate: 1, preliminary: 2, contested: 3 };
-const studies = (await getCollection('studies')).sort((a, b) => rank[a.data.strength] - rank[b.data.strength]);
+import { themes } from '../data/themes';
+const studies = (await getCollection('studies')).sort((a, b) => rank[a.data.strength] - rank[b.data.strength] || b.data.year - a.data.year);
+// one line per theme: its best-supported finding
+const groups = themes
+  .map((t) => ({ ...t, all: studies.filter((s) => s.data.theme === t.id) }))
+  .filter((g) => g.all.length)
+  .map((g) => ({ ...g, top: g.all[0] }));
 ---
 <Base>
   <section class="sheet opening">
@@ -35,11 +41,14 @@ const studies = (await getCollection('studies')).sort((a, b) => rank[a.data.stre
     <h2 class="sec">What the research says</h2>
     <p class="mono legend">the more worn the type, the weaker the evidence</p>
     <ul class="findings">
-      {studies.map((s) => (
-        <li class={`g-${s.data.strength}`} data-ink={s.data.strength}><a href={`/evidence/${s.id}`}>{s.data.finding}</a></li>
+      {groups.map((g) => (
+        <li>
+          <a class="th" href={`/evidence/on/${g.id}`}>{g.label} <span class="mono n">{g.all.length}</span></a>
+          <a class={`f g-${g.top.data.strength}`} data-ink={g.top.data.strength} href={`/evidence/${g.top.id}`}>{g.top.data.finding}</a>
+        </li>
       ))}
     </ul>
-    <p class="mono"><a href="/evidence">all evidence →</a></p>
+    <p class="mono"><a href="/evidence">all {studies.length} studies →</a></p>
   </section>
 </Base>
 
@@ -86,7 +95,11 @@ const studies = (await getCollection('studies')).sort((a, b) => rank[a.data.stre
   .legend { color: var(--faded); margin-top: -0.6rem; }
   .findings { list-style: none; padding: 0; font-size: 1.35rem; line-height: 1.4; }
   .findings li { padding: 1rem 0; border-top: 1px dashed var(--faded); }
-  .findings a { text-decoration: none; }
+  .findings a { text-decoration: none; display: block; }
+  .findings .th { font-size: 1.6rem; margin-bottom: 0.3rem; }
+  .findings .th:hover { text-decoration: line-through; text-decoration-color: var(--red); color: inherit; }
+  .findings .n { font-size: 0.8rem; color: var(--red); vertical-align: super; }
+  .findings .f { font-size: 1.15rem; color: #4a3f33; }
 </style>
 
 <script>

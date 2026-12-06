@@ -1,0 +1,51 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection, getEntries } from 'astro:content';
+import { zones, kinds } from '../../data/zones';
+export async function getStaticPaths() {
+  const tasks = await getCollection('tasks');
+  return zones.map((z) => ({ params: { zone: z.id }, props: { z, tasks: tasks.filter((t) => t.data.zone === z.id) } }));
+}
+const { z, tasks } = Astro.props;
+const withEvidence = await Promise.all(tasks.map(async (t) => ({ t, ev: await getEntries(t.data.evidence) })));
+const others = zones.filter((o) => o.id !== z.id);
+---
+<Base title={z.label} description={z.line}>
+  <div class="sheet head">
+    <h1>{z.label}</h1>
+    <p class="lede">{z.line}</p>
+    <p class="habit mono">{z.habit}</p>
+  </div>
+  <div class="sheet">
+    {withEvidence.map(({ t, ev }) => (
+      <section class="task" id={t.id}>
+        <h2>{t.data.name}</h2>
+        <p class="off"><span class="mono k">{kinds[t.data.kind]}</span> {t.data.offload}</p>
+        <dl class="mono">
+          <dt>AI is good at</dt><dd>{t.data.aiGood}</dd>
+          <dt>AI is weak at</dt><dd>{t.data.aiWeak}</dd>
+          <dt>check</dt><dd>{t.data.check}</dd>
+          {t.data.keep && <><dt>keep</dt><dd>{t.data.keep}</dd></>}
+        </dl>
+        {ev.length > 0 && <p class="mono ev">evidence: {ev.map((s, i) => <>{i > 0 && ' · '}<a href={`/evidence/${s.id}`}>{s.data.shortTitle}</a></>)}</p>}
+      </section>
+    ))}
+  </div>
+  <p class="sheet mono other">other zones: {others.map((o, i) => <>{i > 0 && ' · '}<a href={`/map/${o.id}`}>{o.label.toLowerCase()}</a></>)} · <a href="/map">the map</a></p>
+</Base>
+<style>
+  .head { margin-top: 10vh; margin-bottom: 2rem; }
+  h1 { font-size: clamp(2.4rem, 7vw, 4.2rem); margin: 0 0 1rem; }
+  .lede { font-size: 1.4rem; }
+  .habit { display: inline-block; background: #f7e9a8; padding: 0.3rem 0.6rem; font-size: 0.95rem; }
+  .task { padding: 1.6rem 0; border-top: 1px dashed var(--faded); }
+  h2 { font-size: 1.7rem; margin-bottom: 0.5rem; }
+  .off { font-style: italic; margin: 0 0 1rem; }
+  .k { font-style: normal; font-size: 0.75rem; color: var(--red); margin-right: 0.4rem; }
+  dl { display: grid; grid-template-columns: 8.5rem 1fr; gap: 0.35rem 1rem; font-size: 0.9rem; margin: 0; }
+  dt { color: var(--faded); }
+  dd { margin: 0; }
+  .ev { font-size: 0.8rem; color: var(--faded); margin: 0.8rem 0 0; }
+  .other { margin-top: 3rem; color: var(--faded); }
+  @media (max-width: 560px) { dl { grid-template-columns: 1fr; } dd { margin-bottom: 0.5rem; } }
+</style>
