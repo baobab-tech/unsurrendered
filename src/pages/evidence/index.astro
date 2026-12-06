@@ -25,6 +25,13 @@ const groups = themes
       <p class="mono more"><a href={`/evidence/on/${g.id}`}>{g.studies.length > 3 ? `all ${g.studies.length} studies →` : `the ${g.studies.length === 1 ? 'study' : 'studies'} in detail →`}</a></p>
     </section>
   ))}
+  <aside class="sheet related">
+    <p>Two related evidence bases from Baobab Tech, built the same way:</p>
+    <ul>
+      <li><a href="https://github.com/baobab-tech/research-ai-harms" rel="noopener"><span class="hl">AI harms to users</span></a>: psychosis, self-harm, attachment and more, from papers, clinical reports, court cases and regulation.</li>
+      <li><a href="https://github.com/baobab-tech/research-ai-energy" rel="noopener"><span class="hl">AI energy and water</span></a>: emissions, water and grid impacts of AI and data centres, and the claims made about them.</li>
+    </ul>
+  </aside>
 </Base>
 <style>
   .head { margin-top: 10vh; margin-bottom: 1rem; }
@@ -38,4 +45,8 @@ const groups = themes
   .findings li { padding: 0.8rem 0; border-top: 1px dashed var(--faded); }
   .findings a { text-decoration: none; }
   .more { margin-top: 0.6rem; }
+  .related { margin-top: 5rem; padding-top: 1rem; border-top: 3px solid var(--red); font-size: 1.15rem; }
+  .related p { margin: 0 0 0.6rem; }
+  .related ul { margin: 0; padding-left: 1.2rem; }
+  .related li { margin-bottom: 0.6rem; }
 </style>
