@@ -74,10 +74,10 @@ const groups = themes
   .origin p:first-child { margin-top: 0; }
   .origin {
     max-width: 24rem; margin: auto; padding: 1.4rem 1.6rem; border: 0; color: var(--ink);
-    background: #fbf6e9; box-shadow: 0 14px 30px -14px rgba(60, 40, 10, 0.6); border-top: 3px solid var(--red);
+    background: var(--card); box-shadow: 0 14px 30px -14px rgba(var(--shadow), 0.6); border-top: 3px solid var(--red);
     font-size: 1.15rem; line-height: 1.45;
   }
-  .origin::backdrop { background: rgba(42, 33, 24, 0.15); }
+  .origin::backdrop { background: rgba(var(--shadow), 0.2); }
   .origin .src { color: var(--faded); margin-bottom: 0; }
   .reveal { opacity: 0; transition: opacity 1.2s; }
   :global(.ready) .reveal { opacity: 1; }
@@ -106,7 +106,7 @@ const groups = themes
   .findings .th { font-size: 1.6rem; margin-bottom: 0.3rem; }
   .findings .th:hover { color: inherit; }
   .findings .n { font-size: 0.8rem; color: var(--red); vertical-align: super; }
-  .findings .f { font-size: 1.15rem; color: #4a3f33; }
+  .findings .f { font-size: 1.15rem; color: var(--soft-ink); }
 </style>
 
 <script>

@@ -20,11 +20,11 @@ const d = s.data;
 <style>
   .card {
     display: block; text-decoration: none; position: relative;
-    background: #fbf6e9; padding: 1.2rem 1.4rem 1rem; transform: rotate(var(--tilt));
-    background-image: repeating-linear-gradient(transparent 0 1.9rem, #c9d6e3 1.9rem calc(1.9rem + 1px));
+    background: var(--card); padding: 1.2rem 1.4rem 1rem; transform: rotate(var(--tilt));
+    background-image: repeating-linear-gradient(transparent 0 1.9rem, var(--card-rule) 1.9rem calc(1.9rem + 1px));
     background-position: 0 2.4rem;
     border-top: 3px solid var(--red);
-    box-shadow: 0 1px 0 #d8c9a8, 0 8px 18px -12px rgba(60, 40, 10, 0.45);
+    box-shadow: 0 1px 0 var(--edge), 0 8px 18px -12px rgba(var(--shadow), 0.45);
     transition: transform 0.25s;
   }
   .card:hover { transform: rotate(0) translateY(-3px); color: inherit; }
@@ -36,6 +36,6 @@ const d = s.data;
   .ch { color: var(--red); }
   .st { font-weight: 700; color: var(--ink); }
   .st.harm { color: var(--red); }
-  .st.benefit { color: #3d6b35; }
+  .st.benefit { color: var(--green); }
   @media (max-width: 600px) { h3 { padding-right: 0; } .stamps { position: static; flex-direction: row; margin-top: 0.8rem; } }
 </style>

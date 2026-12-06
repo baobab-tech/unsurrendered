@@ -47,14 +47,14 @@ const practices = (await getCollection('practices')).filter((p) => p.data.eviden
   .spread { max-width: 70rem; margin: 8vh auto 0; padding: 0 1.4rem; display: grid; grid-template-columns: minmax(0, 44rem) 20rem; gap: 3.5rem; justify-content: center; }
   @media (max-width: 960px) { .spread { grid-template-columns: minmax(0, 44rem); } .margin { order: 2; } }
   .margin { padding-top: 6rem; }
-  .note { position: relative; padding: 0.2rem 0 1.1rem 1rem; margin-bottom: 1.3rem; border-left: 2px solid var(--faded); transform: rotate(var(--tilt)); font: 0.92rem/1.5 var(--mono); color: #4a3f33; }
+  .note { position: relative; padding: 0.2rem 0 1.1rem 1rem; margin-bottom: 1.3rem; border-left: 2px solid var(--faded); transform: rotate(var(--tilt)); font: 0.92rem/1.5 var(--mono); color: var(--soft-ink); }
   .note p { margin: 0.3rem 0 0.4rem; }
   .kind { font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--faded); }
   .note.challenge { border-left-color: var(--red); }
   .note.challenge .kind { color: var(--red); }
   .note.response { border-left-color: var(--blue); }
   .note.response .kind { color: var(--blue); }
-  .note.update .kind { color: #3d6b35; }
+  .note.update .kind { color: var(--green); }
   .src { font-size: 0.78rem; color: var(--faded); }
   .stamps { display: flex; gap: 1rem; margin: 0 0 1rem; }
   h1 { font: 700 clamp(1.8rem, 5vw, 2.6rem)/1.15 var(--mono); }

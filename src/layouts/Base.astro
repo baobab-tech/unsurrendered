@@ -1,11 +1,15 @@
 ---
 import '../styles/global.css';
+import { execSync } from 'node:child_process';
 interface Props { title?: string; description?: string }
 const { title, description = 'Using AI without handing over your judgement. Practices, a task map and the evidence.' } = Astro.props;
 const fullTitle = title ? `${title} — unsurrendered` : 'unsurrendered';
 const path = Astro.url.pathname;
 const canonical = new URL(path, Astro.site).href;
 const ogImage = new URL('/og.png', Astro.site).href;
+// last change to the site: the latest commit, or the build time if git isn't available
+let updated = new Date().toISOString();
+try { updated = execSync('git log -1 --format=%cI', { stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim() || updated; } catch {}
 const nav = [['/practices', 'practices'], ['/map', 'task map'], ['/evidence', 'evidence'], ['/timeline', 'timeline'], ['/manifesto', 'manifesto'], ['/about', 'about']];
 ---
 <!doctype html>
@@ -32,22 +36,63 @@ const nav = [['/practices', 'practices'], ['/map', 'task map'], ['/evidence', 'e
     <meta name="twitter:title" content={fullTitle} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImage} />
-    <meta name="theme-color" content="#efe4cc" />
+    <meta name="theme-color" content="#efe4cc" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#1c1814" media="(prefers-color-scheme: dark)" />
+    <script is:inline>
+      // apply a saved theme before first paint
+      try { const t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch {}
+    </script>
   </head>
   <body>
     <header class="mono">
-      <a href="/" class="home">unsurrendered<span class="dot">.</span></a>
-      <nav>{nav.map(([href, label]) => <a href={href} aria-current={path.startsWith(href) ? 'page' : undefined}>{label}</a>)}</nav>
+      <div class="left">
+        <a href="/" class="home">unsurrendered<span class="dot">.</span></a>
+        <span class="updated" title={`Last updated ${updated.slice(0, 10)}`}>updated <time datetime={updated}>{updated.slice(0, 10)}</time></span>
+      </div>
+      <nav>
+        {nav.map(([href, label]) => <a href={href} aria-current={path.startsWith(href) ? 'page' : undefined}>{label}</a>)}
+        <button class="theme" type="button" aria-label="Switch light or dark theme"><span class="to-dark">dark</span><span class="to-light">light</span></button>
+      </nav>
     </header>
     <main><slot /></main>
     <footer class="mono">
       <p><a href="/about#made">made by a person and an AI</a> · no tracking · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://github.com/baobab-tech/unsurrendered">source</a></p>
     </footer>
+    <script>
+      // updated badge: relative time from the build's timestamp
+      const t = document.querySelector<HTMLTimeElement>('.updated time');
+      if (t) {
+        const s = (Date.now() - new Date(t.dateTime).getTime()) / 1000;
+        const rtf = new Intl.RelativeTimeFormat('en', { numeric: 'auto' });
+        const [v, u]: [number, Intl.RelativeTimeFormatUnit] =
+          s < 3600 ? [Math.round(s / 60), 'minute'] : s < 86400 ? [Math.round(s / 3600), 'hour'] : s < 2592000 ? [Math.round(s / 86400), 'day'] : [Math.round(s / 2592000), 'month'];
+        t.textContent = rtf.format(-Math.max(v, 1), u);
+      }
+      // theme toggle: flip from whatever is showing now, remember the choice
+      document.querySelector('.theme')?.addEventListener('click', () => {
+        const root = document.documentElement;
+        const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+        root.dataset.theme = dark ? 'light' : 'dark';
+        try { localStorage.setItem('theme', root.dataset.theme); } catch {}
+      });
+    </script>
     </body>
 </html>
 <style>
   header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 1.5rem; padding: 1.4rem 1.4rem 0; }
+  .left { display: flex; align-items: center; gap: 0.7rem; }
   .home { text-decoration: none; font-weight: 700; }
+  .updated { font-size: 0.68rem; line-height: 1; color: var(--faded); border: 1px solid var(--edge); border-radius: 2px; padding: 0.25em 0.5em 0.2em; white-space: nowrap; }
+  .theme { font: inherit; color: var(--faded); background: none; border: 0; padding: 0; cursor: pointer; }
+  .theme:hover { color: var(--ink); }
+  /* label shows the theme you'd switch to */
+  .to-light { display: none; }
+  :global(:root[data-theme='dark']) .to-dark { display: none; }
+  :global(:root[data-theme='dark']) .to-light { display: inline; }
+  @media (prefers-color-scheme: dark) {
+    :global(:root:not([data-theme='light'])) .to-dark { display: none; }
+    :global(:root:not([data-theme='light'])) .to-light { display: inline; }
+  }
   .dot { color: var(--red); }
   nav { display: flex; gap: 1.2rem; }
   nav a { text-decoration: none; color: var(--faded); }

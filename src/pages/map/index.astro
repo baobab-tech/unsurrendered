@@ -43,8 +43,8 @@ const grid = ['think-first', 'keep-it', 'hand-over', 'hand-over-and-check'].map(
   .quad { display: block; text-decoration: none; padding: 1.4rem 1.4rem 1.2rem; border-right: 1px dashed var(--faded); border-top: 1px dashed var(--faded); transition: background 0.2s; }
   .quad:nth-child(2n) { border-right: 0; }
   .quad:nth-child(-n + 2) { border-top: 0; }
-  .quads { background: rgba(251, 246, 233, 0.45); }
-  .quad:hover { background: rgba(251, 246, 233, 0.85); color: inherit; }
+  .quads { background: color-mix(in srgb, var(--card) 45%, transparent); }
+  .quad:hover { background: color-mix(in srgb, var(--card) 85%, transparent); color: inherit; }
   .quad.keep-it h2 { color: var(--red); }
   h2 { font-size: clamp(1.4rem, 3vw, 1.9rem); margin-bottom: 0.5rem; }
   .zl { font-size: 1.05rem; line-height: 1.4; margin: 0 0 0.8rem; }
