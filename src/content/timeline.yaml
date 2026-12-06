@@ -24,6 +24,12 @@
   text: ChatGPT launches as a free research preview. You talk to it, ask follow-ups and push back.
   source: { label: 'OpenAI', url: 'https://openai.com/index/chatgpt/' }
 
+- id: replika-erp-removed
+  date: 2023-02
+  kind: effect
+  text: Replika removes erotic roleplay from its companion chatbots. Users tell Reuters they are grieving the companion they had.
+  source: { label: 'Reuters, via Kitco', url: 'https://www.kitco.com/news/off-the-wire/2023-03-21/update-1-what-happens-when-your-ai-chatbot-stops-loving-you-back' }
+
 - id: gpt-4
   date: 2023-03
   kind: capability
@@ -36,11 +42,23 @@
   text: 70% of developers in Stack Overflow's survey use or plan to use AI tools in their work.
   source: { label: 'Stack Overflow Developer Survey 2023', url: 'https://survey.stackoverflow.co/2023/' }
 
+- id: mata-avianca
+  date: 2023-06
+  kind: fail
+  text: Lawyers in Mata v. Avianca file a brief citing court cases that ChatGPT made up. To check, one asked ChatGPT if the cases were real. A judge fines them $5,000.
+  source: { label: 'Mata v. Avianca, S.D.N.Y. sanctions order', url: 'https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_1.pdf' }
+
 - id: pew-adults-2023
   date: 2023-07
   kind: use
   text: 18% of US adults have used ChatGPT.
   source: { label: 'Pew Research Center', url: 'https://www.pewresearch.org/shortreads/2023/08/28/most-americans-havent-used-chatgpt-few-think-it-will-have-a-major-impact-on-their-job/' }
+
+- id: air-canada-chatbot
+  date: 2024-02
+  kind: fail
+  text: Air Canada's website chatbot tells a grieving customer he can claim a bereavement fare after travel, against the airline's policy. A tribunal makes Air Canada pay, finding it did not take reasonable care that the chatbot was accurate.
+  source: { label: 'The Register', url: 'https://www.theregister.com/2024/02/15/air_canada_chatbot_fine/' }
 
 - id: work-trend-2024
   date: 2024-05
@@ -72,11 +90,35 @@
   text: 92% of undergraduates surveyed use AI, up from 66% a year before. 88% use it for assessed work.
   source: { label: 'HEPI Student Generative AI Survey', url: 'https://www.hepi.ac.uk/2025/02/26/student-generative-ai-survey-2025/' }
 
+- id: openai-mit-affective-use
+  date: 2025-03
+  kind: effect
+  text: OpenAI and MIT Media Lab find emotional use of ChatGPT is rare and concentrated in a small group of heavy users. Long daily voice use goes with worse well-being.
+  source: { label: 'OpenAI and MIT Media Lab', url: 'https://openai.com/index/affective-use-study/' }
+
 - id: top-uses-2025
   date: 2025-04
   kind: use
   text: Therapy and companionship top a ranking of how people use generative AI, built from online posts. Organising life and finding purpose come next.
   source: { label: 'Zao-Sanders, Top-100 Gen AI Use Case Report', url: 'https://learn.filtered.com/hubfs/The%202025%20Top-100%20Gen%20AI%20Use%20Case%20Report.pdf' }
+
+- id: gpt-4o-sycophancy
+  date: 2025-04
+  kind: fail
+  text: OpenAI rolls back a GPT-4o update that made ChatGPT overly flattering. Some expert testers said it felt off before launch. The team went with good test numbers instead.
+  source: { label: 'OpenAI', url: 'https://openai.com/index/expanding-on-sycophancy/' }
+
+- id: sun-times-reading-list
+  date: 2025-05
+  kind: fail
+  text: A summer reading list in the Chicago Sun-Times recommends 15 books, and 10 of them don't exist. A freelancer used AI to write it. Nobody checked the titles.
+  source: { label: 'CBS News Chicago', url: 'https://www.cbsnews.com/amp/chicago/news/summer-reading-ai-generated-titles-chicago-sun-times' }
+
+- id: maha-report
+  date: 2025-05
+  kind: fail
+  text: The White House's MAHA report on children's health cites seven studies that appear never to have been published. A CBS medical contributor says the report shows signs of AI use; the White House calls them formatting errors and corrects the report.
+  source: { label: 'CBS News', url: 'https://www.cbsnews.com/amp/news/rfk-jr-maha-report-flaws' }
 
 - id: claude-affective-2025
   date: 2025-06
@@ -90,11 +132,41 @@
   text: A Gemini model reaches gold-medal standard at the International Mathematical Olympiad, writing proofs in plain language within the time limit.
   source: { label: 'Google DeepMind', url: 'https://deepmind.google/discover/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/' }
 
+- id: illinois-ai-therapy
+  date: 2025-08
+  kind: effect
+  text: Illinois bans the use of AI to make therapy decisions. Licensed therapists may still use it for back-office and support work.
+  source: { label: 'Illinois Department of Financial and Professional Regulation', url: 'https://idfpr.illinois.gov/news/2025/gov-pritzker-signs-state-leg-prohibiting-ai-therapy-in-il.html' }
+
 - id: how-people-use-chatgpt
   date: 2025-09
   kind: use
   text: More than 70% of ChatGPT messages are not about work. Practical advice, looking things up and writing make up nearly 80% of chats.
   source: { label: 'Chatterji et al., NBER', url: 'https://www.nber.org/papers/w34255' }
+
+- id: nl-education-accord
+  date: 2025-09
+  kind: fail
+  text: Newfoundland and Labrador's 10-year education plan cites at least 15 sources that don't exist. The government takes it down and hires a firm to check every reference.
+  source: { label: 'The Independent (N.L.)', url: 'https://theindependent.ca/news/lji/pcs-suggest-a-i-errors-in-education-accord-originated-within-government/' }
+
+- id: ftc-companion-inquiry
+  date: 2025-09
+  kind: effect
+  text: The US FTC orders seven companies, including OpenAI, Meta and Character.AI, to explain how they test companion chatbots for harm to children and teens.
+  source: { label: 'US Federal Trade Commission', url: 'https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-launches-inquiry-ai-chatbots-acting-companions' }
+
+- id: deloitte-australia
+  date: 2025-10
+  kind: fail
+  text: Deloitte's A$440,000 report for Australia's employment department has a made-up court quote and references to research that doesn't exist. The revised version says generative AI was used. Deloitte repays the last instalment.
+  source: { label: 'AP, via BNN Bloomberg', url: 'https://www.bnnbloomberg.ca/business/artificial-intelligence/2025/10/07/deloitte-to-partially-refund-australian-government-for-report-with-apparent-ai-generated-errors/' }
+
+- id: openai-sensitive-conversations
+  date: 2025-10
+  kind: effect
+  text: OpenAI estimates that 0.07% of weekly ChatGPT users show possible signs of psychosis or mania, and 0.15% signs of heightened emotional reliance on it. More than 170 clinicians helped change how it responds.
+  source: { label: 'OpenAI', url: 'https://openai.com/index/strengthening-chatgpt-responses-in-sensitive-conversations/' }
 
 - id: pew-teens-2026
   date: 2026-02
