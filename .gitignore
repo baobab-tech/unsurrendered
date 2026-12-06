@@ -25,3 +25,5 @@ pnpm-debug.log*
 
 # full-text papers for checking studies (copyrighted, never commit)
 papers/
+.vercel
+.env*
