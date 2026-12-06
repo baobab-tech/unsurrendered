@@ -156,8 +156,11 @@ const groups = themes
       return;
     }
     typedEl.classList.add('caret');
+    // the word wears one grade further as each line is typed: fully worn when the last line lands
     for (const [i, line] of lines.entries()) {
       if (i > 0) typedEl.textContent += '\n';
+      const ms = line.length * 37;
+      step(Math.round(((i + 1) * (grades.length - 1)) / lines.length), ms);
       for (const ch of line) {
         typedEl.textContent += ch;
         await wait(22 + Math.random() * 30);
@@ -165,9 +168,6 @@ const groups = themes
       await wait(260);
     }
     typedEl.classList.remove('caret');
-    // the word wears away as each line lands
-    for (let k = 1; k < grades.length; k++) { step(k, 700); await wait(520); }
-    await wait(500);
     // then the human takes it back
     title.classList.add('done');
     for (let k = grades.length - 2; k >= 0; k--) { step(k, 320); await wait(260); }
