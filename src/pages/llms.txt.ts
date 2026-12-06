@@ -8,6 +8,7 @@ export const GET: APIRoute = async ({ site }) => {
   const practices = (await getCollection('practices')).sort((a, b) => a.data.order - b.data.order);
   const studies = await getCollection('studies');
   const tasks = await getCollection('tasks');
+  const timeline = (await getCollection('timeline')).sort((a, b) => a.data.date.localeCompare(b.data.date));
 
   const evidence = themes
     .map((t) => {
@@ -52,6 +53,12 @@ ${map}
 Ratings: strong, moderate, preliminary, contested. Method: ${base}/about#method
 
 ${evidence}
+
+## Timeline
+
+What AI could do and what people used it for, by month. Full page with research by year: ${base}/timeline
+
+${timeline.map((n) => `- ${n.data.date} (${n.data.kind}): ${n.data.text} Source: [${n.data.source.label}](${n.data.source.url})`).join('\n')}
 
 ## Optional
 

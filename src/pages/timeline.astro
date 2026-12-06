@@ -1,0 +1,104 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+
+const FIRST = 2020;
+const MAX_FINDINGS = 3;
+const rank = { strong: 0, moderate: 1, preliminary: 2, contested: 3 };
+const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+const nuggets = (await getCollection('timeline')).sort((a, b) => a.data.date.localeCompare(b.data.date));
+const studies = await getCollection('studies');
+const last = Math.max(...nuggets.map((n) => Number(n.data.date.slice(0, 4))), ...studies.map((s) => s.data.year));
+
+const years = Array.from({ length: last - FIRST + 1 }, (_, i) => FIRST + i)
+  .map((year) => {
+    const found = studies
+      .filter((s) => s.data.year === year)
+      .sort((a, b) => rank[a.data.strength] - rank[b.data.strength] || Number(b.data.peerReviewed) - Number(a.data.peerReviewed));
+    return {
+      year,
+      events: nuggets.filter((n) => n.data.date.startsWith(`${year}-`)),
+      findings: found.slice(0, MAX_FINDINGS),
+      total: found.length,
+    };
+  })
+  .filter((y) => y.events.length || y.total);
+---
+<Base title="timeline" description="What AI could do, what people used it for, and what research found, from 2020 to now.">
+  <div class="sheet head">
+    <h1>How we got here</h1>
+    <p class="lede">What AI could do, what people used it for, and what research found about how we think with it. From 2020 to now.</p>
+    <p class="mono note">every line links to its source · worn type = weaker evidence · <a href="/about#method">method</a></p>
+  </div>
+
+  {years.map((y) => (
+    <section class="sheet year" id={String(y.year)} aria-labelledby={`y${y.year}`}>
+      <h2 id={`y${y.year}`}>{y.year}</h2>
+      <div class="body">
+        {y.events.length > 0 && (
+          <ol class="events">
+            {y.events.map((n) => (
+              <li class="rise">
+                <span class="mono when">{months[Number(n.data.date.slice(5, 7)) - 1]}</span>
+                <span class="what">{n.data.text} <a class="mono src" href={n.data.source.url} rel="noopener">{n.data.source.label}</a></span>
+              </li>
+            ))}
+          </ol>
+        )}
+        {y.findings.length > 0 && (
+          <div class="research">
+            <p class="line">What studies from {y.year} found</p>
+            <ul class="findings">
+              {y.findings.map((s) => (
+                <li class={`g-${s.data.strength}`} data-ink={s.data.strength}><a href={`/evidence/${s.id}`}><span class="hl">{s.data.finding}</span></a></li>
+              ))}
+            </ul>
+            {y.total > MAX_FINDINGS && <p class="mono more"><a href="/evidence">{y.total - MAX_FINDINGS} more from {y.year} in the evidence →</a></p>}
+          </div>
+        )}
+      </div>
+    </section>
+  ))}
+</Base>
+<style>
+  .head { margin-top: 10vh; margin-bottom: 2rem; }
+  h1 { font-size: clamp(2.4rem, 7vw, 4.2rem); margin: 0 0 0.8rem; }
+  .lede { font-size: 1.3rem; margin: 0 0 0.8rem; }
+  .note { color: var(--faded); }
+
+  .year { margin-top: 4.5rem; }
+  h2 { font-size: clamp(3.2rem, 11vw, 5.5rem); line-height: 1; color: var(--ink); }
+  .body { border-left: 1px dashed var(--faded); padding-left: 1.2rem; margin-top: 0.8rem; }
+
+  .events { list-style: none; padding: 0; margin: 0; }
+  .events li { display: grid; grid-template-columns: 2.8rem 1fr; gap: 0.6rem; padding: 0.7rem 0; line-height: 1.4; }
+  .when { color: var(--red); padding-top: 0.25rem; }
+  .src { color: var(--faded); white-space: nowrap; }
+  .src:hover { color: var(--red); }
+
+  .research { margin-top: 1.4rem; }
+  .line { color: var(--faded); font-style: italic; margin: 0 0 0.3rem; }
+  .findings { list-style: none; padding: 0; margin: 0; font-size: 1.25rem; line-height: 1.4; }
+  .findings li { padding: 0.7rem 0; border-top: 1px dashed var(--faded); }
+  .findings a { text-decoration: none; }
+  .more { margin: 0.4rem 0 0; }
+
+  @media (min-width: 60rem) {
+    /* the year sits in the left margin and stays in view while its lines scroll past */
+    .year { display: grid; grid-template-columns: 10rem 1fr; gap: 0 1.5rem; max-width: 56rem; }
+    h2 { position: sticky; top: 1.5rem; align-self: start; font-size: 4.5rem; }
+    .body { margin-top: 0.4rem; }
+  }
+  @media (max-width: 30rem) {
+    .events li { grid-template-columns: 1fr; gap: 0; }
+    .src { white-space: normal; }
+  }
+
+  @supports (animation-timeline: view()) {
+    @media (prefers-reduced-motion: no-preference) {
+      .rise { animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 60%; }
+    }
+  }
+  @keyframes rise { from { opacity: 0.2; transform: translateY(0.8rem); } to { opacity: 1; transform: none; } }
+</style>

@@ -1,0 +1,115 @@
+# What AI could do and what people used it for, by month.
+# Every entry needs a source a person can open. No figures from memory.
+- id: gpt-3
+  date: 2020-05
+  kind: capability
+  text: GPT-3 learns new tasks from a few examples in the prompt. People found its news articles hard to tell from human ones.
+  source: { label: 'Brown et al., arXiv', url: 'https://arxiv.org/abs/2005.14165' }
+
+- id: alphafold-2
+  date: 2020-11
+  kind: capability
+  text: AlphaFold 2 predicts protein shapes with a median score of 92.4 GDT at CASP14. Around 90 counts as competitive with lab methods.
+  source: { label: 'Google DeepMind', url: 'https://deepmind.google/discover/blog/alphafold-a-solution-to-a-50-year-old-grand-challenge-in-biology/' }
+
+- id: copilot-preview
+  date: 2021-06
+  kind: use
+  text: GitHub Copilot opens as a preview. It suggests code as you type, from one line to a whole function.
+  source: { label: 'GitHub blog', url: 'https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/' }
+
+- id: chatgpt
+  date: 2022-11
+  kind: capability
+  text: ChatGPT launches as a free research preview. You talk to it, ask follow-ups and push back.
+  source: { label: 'OpenAI', url: 'https://openai.com/index/chatgpt/' }
+
+- id: gpt-4
+  date: 2023-03
+  kind: capability
+  text: GPT-4 scores around the top 10% on a simulated bar exam, by OpenAI's own test. OpenAI also says it is less capable than people in many real situations.
+  source: { label: 'OpenAI', url: 'https://openai.com/index/gpt-4-research/' }
+
+- id: stackoverflow-2023
+  date: 2023-05
+  kind: use
+  text: 70% of developers in Stack Overflow's survey use or plan to use AI tools in their work.
+  source: { label: 'Stack Overflow Developer Survey 2023', url: 'https://survey.stackoverflow.co/2023/' }
+
+- id: pew-adults-2023
+  date: 2023-07
+  kind: use
+  text: 18% of US adults have used ChatGPT.
+  source: { label: 'Pew Research Center', url: 'https://www.pewresearch.org/shortreads/2023/08/28/most-americans-havent-used-chatgpt-few-think-it-will-have-a-major-impact-on-their-job/' }
+
+- id: work-trend-2024
+  date: 2024-05
+  kind: use
+  text: 75% of knowledge workers across 31 countries use generative AI at work. 78% of them bring their own tools.
+  source: { label: 'Microsoft and LinkedIn Work Trend Index', url: 'https://www.microsoft.com/en-us/worklab/work-trend-index/ai-at-work-is-here-now-comes-the-hard-part' }
+
+- id: o1
+  date: 2024-09
+  kind: capability
+  text: Reasoning models think before they answer. OpenAI's o1 beats a group of PhD experts on a set of hard science questions.
+  source: { label: 'OpenAI', url: 'https://openai.com/index/learning-to-reason-with-llms/' }
+
+- id: computer-use
+  date: 2024-10
+  kind: capability
+  text: Claude can use a computer like a person, looking at the screen, clicking and typing. Anthropic calls it error-prone.
+  source: { label: 'Anthropic', url: 'https://www.anthropic.com/news/3-5-models-and-computer-use' }
+
+- id: deep-research
+  date: 2025-02
+  kind: capability
+  text: Deep research searches the web for 5 to 30 minutes and writes a cited report. It can still make up facts.
+  source: { label: 'OpenAI', url: 'https://openai.com/index/introducing-deep-research/' }
+
+- id: hepi-students-2025
+  date: 2025-02
+  kind: use
+  text: 92% of undergraduates surveyed use AI, up from 66% a year before. 88% use it for assessed work.
+  source: { label: 'HEPI Student Generative AI Survey', url: 'https://www.hepi.ac.uk/2025/02/26/student-generative-ai-survey-2025/' }
+
+- id: top-uses-2025
+  date: 2025-04
+  kind: use
+  text: Therapy and companionship top a ranking of how people use generative AI, built from online posts. Organising life and finding purpose come next.
+  source: { label: 'Zao-Sanders, Top-100 Gen AI Use Case Report', url: 'https://learn.filtered.com/hubfs/The%202025%20Top-100%20Gen%20AI%20Use%20Case%20Report.pdf' }
+
+- id: claude-affective-2025
+  date: 2025-06
+  kind: use
+  text: In Claude's own conversation data, 2.9% of chats are about support, advice or companionship.
+  source: { label: 'Anthropic', url: 'https://www.anthropic.com/news/how-people-use-claude-for-support-advice-and-companionship' }
+
+- id: imo-gold
+  date: 2025-07
+  kind: capability
+  text: A Gemini model reaches gold-medal standard at the International Mathematical Olympiad, writing proofs in plain language within the time limit.
+  source: { label: 'Google DeepMind', url: 'https://deepmind.google/discover/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/' }
+
+- id: how-people-use-chatgpt
+  date: 2025-09
+  kind: use
+  text: More than 70% of ChatGPT messages are not about work. Practical advice, looking things up and writing make up nearly 80% of chats.
+  source: { label: 'Chatterji et al., NBER', url: 'https://www.nber.org/papers/w34255' }
+
+- id: pew-teens-2026
+  date: 2026-02
+  kind: use
+  text: 54% of US teens have used chatbots for schoolwork. 12% have used them for emotional support or advice.
+  source: { label: 'Pew Research Center', url: 'https://www.pewresearch.org/internet/2026/02/24/how-teens-use-and-view-ai/' }
+
+- id: ai-index-2026
+  date: 2026-04
+  kind: capability
+  text: Agents complete 66% of desktop computer tasks in one test, near the human baseline of 72%. Robots succeed at 12% of real household tasks.
+  source: { label: 'Stanford AI Index 2026', url: 'https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance' }
+
+- id: metr-2026
+  date: 2026-11
+  kind: capability
+  text: The length of tasks AI agents can finish half the time doubles about every 3.6 months. On choices without clear feedback, their judgement is still worse than experts'.
+  source: { label: 'METR', url: 'https://metr.org/blog/2026-11-20-q4-2026-capability-update/' }
