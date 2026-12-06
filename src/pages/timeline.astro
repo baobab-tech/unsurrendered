@@ -61,6 +61,7 @@ const years = Array.from({ length: last - FIRST + 1 }, (_, i) => FIRST + i)
       </div>
     </section>
   ))}
+  <p class="incidents">More failures: the <a href="https://airisk.mit.edu/ai-incident-tracker" rel="noopener"><span class="hl">MIT AI Incident Tracker</span></a> sorts 1,856 reported incidents by risk and harm. An AI model does the sorting. The reports come from the <a href="https://incidentdatabase.ai/" rel="noopener"><span class="hl">AI Incident Database</span></a>.</p>
   </div>
 </Base>
 <style>
@@ -86,6 +87,8 @@ const years = Array.from({ length: last - FIRST + 1 }, (_, i) => FIRST + i)
   .findings li { padding: 0.7rem 0; border-top: 1px dashed var(--faded); }
   .findings a { text-decoration: none; }
   .more { margin: 0.4rem 0 0; }
+  .incidents { margin-top: 5rem; padding-top: 1rem; border-top: 3px solid var(--red); font-size: 1.2rem; }
+  @media (min-width: 60rem) { .incidents { margin-left: 12.5rem; } }
 
   .tl { max-width: 44rem; margin: 0 auto; padding: 0 1.4rem; }
   .year { margin-top: 4.5rem; }
