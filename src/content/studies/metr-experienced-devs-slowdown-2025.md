@@ -15,6 +15,9 @@ domain: [coding, work]
 finding: "Experienced developers took 19% longer with AI tools, yet believed afterwards that AI had made them about 20% faster."
 reviewed: false
 notes:
+  - kind: update
+    text: "METR's 2026 follow-up suggests the slowdown likely turned into a small speedup, though its estimates are not statistically clear."
+    source: { label: "METR 2026 update", url: "https://metr.org/blog/2026-02-24-uplift-update/" }
   - kind: limitation
     text: "Preprint with 16 developers working on large, mature projects they knew well. Measures time, not skill or learning."
   - kind: update
