@@ -62,6 +62,10 @@ const groups = themes
   .title { font-size: clamp(3.2rem, 12vw, 7.5rem); letter-spacing: -0.03em; margin: 0.2rem 0 1rem -0.05em; white-space: nowrap; }
   .un { color: var(--red); display: inline-block; overflow: hidden; vertical-align: bottom; max-width: 0; transition: max-width 0.9s steps(2); }
   .title.done .un { max-width: 2em; }
+  /* graded copies of the word sit on top of each other */
+  :global(.layers) { display: inline-grid; }
+  :global(.layers > span) { grid-area: 1 / 1; }
+  .intel:global(.layers) { display: grid; justify-items: start; }
   .intel { font-size: clamp(1.6rem, 5vw, 3rem); letter-spacing: 0.02em; margin: -0.6rem 0 1.4rem; line-height: 1.1; }
 
   .ast { font: inherit; font-size: 0.55em; vertical-align: super; line-height: 0; margin-left: 0.04em; padding: 0 0.1em; border: 0; background: none; color: var(--red); cursor: help; }
@@ -115,6 +119,32 @@ const groups = themes
   const title = document.querySelector<HTMLElement>('.title')!;
   const word = title.querySelector<HTMLElement>('.word')!;
   const intel = document.querySelector<HTMLElement>('.intel')!;
+  // stack every grade of the word on top of itself and crossfade between them,
+  // instead of swapping the font in hard steps
+  const layered = [word, intel].map((el) => {
+    const text = el.textContent!;
+    el.textContent = '';
+    el.classList.add('layers');
+    return grades.map((g, i) => {
+      const span = document.createElement('span');
+      span.textContent = text;
+      span.style.fontFamily = `'${g}'`;
+      span.style.opacity = i === 0 ? '1' : '0';
+      if (i > 0) span.setAttribute('aria-hidden', 'true');
+      el.appendChild(span);
+      return span;
+    });
+  });
+  const step = (k: number, ms: number) =>
+    layered.forEach((layers) =>
+      layers.forEach((l, i) => {
+        // the incoming grade fades in on top; the outgoing one fades only after, so the word never looks washed out
+        const incoming = i === k;
+        l.style.transition = `opacity ${ms}ms ease-in-out ${incoming ? 0 : ms * 0.6}ms`;
+        l.style.zIndex = incoming ? '1' : '0';
+        l.style.opacity = incoming ? '1' : '0';
+      }),
+    );
   const lines = typedP.dataset.lines!.split('|');
   const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
@@ -136,11 +166,11 @@ const groups = themes
     }
     typedEl.classList.remove('caret');
     // the word wears away as each line lands
-    for (const g of grades) { word.style.fontFamily = intel.style.fontFamily = `'${g}'`; await wait(420); }
+    for (let k = 1; k < grades.length; k++) { step(k, 700); await wait(520); }
     await wait(500);
     // then the human takes it back
     title.classList.add('done');
-    for (const g of [...grades].reverse()) { word.style.fontFamily = intel.style.fontFamily = `'${g}'`; await wait(110); }
+    for (let k = grades.length - 2; k >= 0; k--) { step(k, 320); await wait(260); }
     document.body.classList.add('ready');
   }
   document.fonts.ready.then(play);
