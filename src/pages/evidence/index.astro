@@ -15,7 +15,7 @@ const groups = themes
   </div>
   {groups.map((g) => (
     <section class="sheet group" id={g.id}>
-      <h2><a href={`/evidence/on/${g.id}`}>{g.label}</a></h2>
+      <h2><a href={`/evidence/on/${g.id}`}><span class="hl">{g.label}</span></a></h2>
       <p class="line">{g.line}</p>
       <ul class="findings">
         {g.studies.slice(0, 3).map((s) => (

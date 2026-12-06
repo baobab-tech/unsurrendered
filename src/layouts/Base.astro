@@ -4,6 +4,8 @@ interface Props { title?: string; description?: string }
 const { title, description = 'Think with AI, not instead of it.' } = Astro.props;
 const fullTitle = title ? `${title} — unsurrendered` : 'unsurrendered';
 const path = Astro.url.pathname;
+const canonical = new URL(path, Astro.site).href;
+const ogImage = new URL('/og.png', Astro.site).href;
 const nav = [['/practices', 'practices'], ['/map', 'task map'], ['/evidence', 'evidence'], ['/manifesto', 'manifesto'], ['/about', 'about']];
 ---
 <!doctype html>
@@ -14,6 +16,23 @@ const nav = [['/practices', 'practices'], ['/map', 'task map'], ['/evidence', 'e
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="unsurrendered" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="unsurrendered: think with AI, not instead of it." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+    <meta name="theme-color" content="#efe4cc" />
   </head>
   <body>
     <header class="mono">
@@ -32,6 +51,7 @@ const nav = [['/practices', 'practices'], ['/map', 'task map'], ['/evidence', 'e
   .dot { color: var(--red); }
   nav { display: flex; gap: 1.2rem; }
   nav a { text-decoration: none; color: var(--faded); }
-  nav a:hover, nav a[aria-current] { color: var(--ink); text-decoration: line-through; text-decoration-color: var(--red); }
+  nav a:hover { color: var(--ink); }
+  nav a[aria-current] { color: var(--ink); text-decoration: underline; text-decoration-color: var(--red); text-decoration-thickness: 2px; text-underline-offset: 0.35em; }
   footer { color: var(--faded); text-align: center; padding: 6rem 1.4rem 3rem; }
 </style>

@@ -14,7 +14,8 @@ const groups = themes
 <Base>
   <section class="sheet opening">
     <p class="mono typed" data-lines="you asked.|it answered.|you agreed.|was that your thought, or its?"><span class="ghost" aria-hidden="true">you asked.{'\n'}it answered.{'\n'}you agreed.{'\n'}was that your thought, or its?</span><span class="out"></span></p>
-    <h1 class="title" aria-label="unsurrendered"><span class="un">un</span><span class="word">surrendered</span><button class="ast reveal" popovertarget="origin" aria-label="Where the word comes from">*</button></h1>
+    <h1 class="title" aria-label="unsurrendered intelligence"><span class="un">un</span><span class="word">surrendered</span><button class="ast reveal" popovertarget="origin" aria-label="Where the word comes from">*</button></h1>
+    <p class="intel" aria-hidden="true">intelligence</p>
     <p class="foot reveal"><span class="star">*</span> un·sur·ren·dered: using AI without handing over your judgement.</p>
     <div id="origin" popover class="origin">
       <p class="mono def">un·sur·ren·dered, <em>adj.</em></p>
@@ -33,7 +34,7 @@ const groups = themes
   <section class="sheet">
     <h2 class="sec">Six habits for working with AI</h2>
     <ol class="habits">
-      {practices.map((p) => <li data-ink><a href={`/practices/${p.id}`}>{p.data.title}</a></li>)}
+      {practices.map((p) => <li data-ink><a href={`/practices/${p.id}`}><span class="hl">{p.data.title}</span></a></li>)}
     </ol>
   </section>
 
@@ -43,7 +44,7 @@ const groups = themes
     <ul class="findings">
       {groups.map((g) => (
         <li>
-          <a class="th" href={`/evidence/on/${g.id}`}>{g.label} <span class="mono n">{g.all.length}</span></a>
+          <a class="th" href={`/evidence/on/${g.id}`}><span class="hl">{g.label}</span> <span class="mono n">{g.all.length}</span></a>
           <a class={`f g-${g.top.data.strength}`} data-ink={g.top.data.strength} href={`/evidence/${g.top.id}`}>{g.top.data.finding}</a>
         </li>
       ))}
@@ -63,6 +64,8 @@ const groups = themes
   .un { color: var(--red); display: inline-block; overflow: hidden; vertical-align: bottom; max-width: 0; transition: max-width 0.9s steps(2); }
   .title.done .un { max-width: 2em; }
   .sub { font-size: 1.5rem; font-style: italic; }
+  .intel { font-size: clamp(1.6rem, 5vw, 3rem); letter-spacing: 0.02em; margin: -0.6rem 0 1.4rem; line-height: 1.1; }
+
   .ast { font: inherit; font-size: 0.55em; vertical-align: super; line-height: 0; margin-left: 0.04em; padding: 0 0.1em; border: 0; background: none; color: var(--red); cursor: help; }
   .ast:hover, .ast:focus-visible { color: var(--ink); }
   .foot { font: 1rem/1.4 var(--mono); color: var(--faded); margin: -0.4rem 0 1.6rem; }
@@ -90,14 +93,14 @@ const groups = themes
   /* habits ink in later: from a quarter up the screen to just past the middle */
   .habits li[data-ink] { animation-range: cover 25% cover 55%; }
   .habits a { text-decoration: none; }
-  .habits a:hover { text-decoration: line-through; text-decoration-color: var(--red); color: inherit; }
+  .habits a:hover { color: inherit; }
 
   .legend { color: var(--faded); margin-top: -0.6rem; }
   .findings { list-style: none; padding: 0; font-size: 1.35rem; line-height: 1.4; }
   .findings li { padding: 1rem 0; border-top: 1px dashed var(--faded); }
   .findings a { text-decoration: none; display: block; }
   .findings .th { font-size: 1.6rem; margin-bottom: 0.3rem; }
-  .findings .th:hover { text-decoration: line-through; text-decoration-color: var(--red); color: inherit; }
+  .findings .th:hover { color: inherit; }
   .findings .n { font-size: 0.8rem; color: var(--red); vertical-align: super; }
   .findings .f { font-size: 1.15rem; color: #4a3f33; }
 </style>
@@ -109,6 +112,7 @@ const groups = themes
   const typedEl = typedP.querySelector<HTMLElement>('.out')!;
   const title = document.querySelector<HTMLElement>('.title')!;
   const word = title.querySelector<HTMLElement>('.word')!;
+  const intel = document.querySelector<HTMLElement>('.intel')!;
   const lines = typedP.dataset.lines!.split('|');
   const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
@@ -130,11 +134,11 @@ const groups = themes
     }
     typedEl.classList.remove('caret');
     // the word wears away as each line lands
-    for (const g of grades) { word.style.fontFamily = `'${g}'`; await wait(420); }
+    for (const g of grades) { word.style.fontFamily = intel.style.fontFamily = `'${g}'`; await wait(420); }
     await wait(500);
     // then the human takes it back
     title.classList.add('done');
-    for (const g of [...grades].reverse()) { word.style.fontFamily = `'${g}'`; await wait(110); }
+    for (const g of [...grades].reverse()) { word.style.fontFamily = intel.style.fontFamily = `'${g}'`; await wait(110); }
     document.body.classList.add('ready');
   }
   document.fonts.ready.then(play);
