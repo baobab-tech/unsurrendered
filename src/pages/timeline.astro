@@ -124,10 +124,14 @@ const years = Array.from({ length: last - FIRST + 1 }, (_, i) => FIRST + i)
 
   @supports (animation-timeline: view()) {
     @media (prefers-reduced-motion: no-preference) {
-      .rise { animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 60%; }
+      /* timeline and range sit in a separate, more specific rule: minifiers fold them into the
+         animation shorthand otherwise, and browsers then drop the whole declaration */
+      .rise { animation: rise linear both; }
+      ol .rise { animation-timeline: view(); animation-range: entry 0% entry 60%; }
       @media (min-width: 60rem) {
         .year { view-timeline: --year block; }
-        .yc h2 { animation: year-leave linear both; animation-timeline: --year; animation-range: exit 60% exit calc(100% + 2rem); }
+        .yc h2 { animation: year-leave linear both; }
+        .year .yc h2 { animation-timeline: --year; animation-range: exit 60% exit calc(100% + 2rem); }
       }
     }
   }

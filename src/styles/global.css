@@ -70,7 +70,9 @@ h1, h2, h3 { font-weight: 400; line-height: 1.05; margin: 0; }
 
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {
-    [data-ink] { animation: ink-strong linear both; animation-timeline: view(); animation-range: entry 10% cover 35%; }
+    /* timeline and range in a separate, more specific rule so minifiers can't fold them into the shorthand */
+    [data-ink] { animation: ink-strong linear both; }
+    :root [data-ink] { animation-timeline: view(); animation-range: entry 10% cover 35%; }
     [data-ink='moderate'] { animation-name: ink-moderate; }
     [data-ink='preliminary'] { animation-name: ink-preliminary; }
     [data-ink='contested'] { animation-name: ink-contested; }
