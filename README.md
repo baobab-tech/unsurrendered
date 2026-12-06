@@ -59,6 +59,12 @@ Pushes to `main` deploy to unsurrendered.org on Vercel.
 | `src/pages/llms.txt.ts` | `/llms.txt`, generated from the content |
 | `docs/research/` | research notes behind the content |
 
+## Licence
+
+- Code: [MIT](LICENSE).
+- Written content (studies, practices, task map, timeline, notes in `src/content/` and `docs/`): [CC BY 4.0](LICENSE-CONTENT). Reuse it with credit to unsurrendered.org.
+- Linked papers stay under their publishers' terms.
+
 ## Contribute
 
 Corrections and new studies are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
