@@ -25,8 +25,9 @@ const groups = themes
   </section>
 
   <section class="sheet commit reveal">
-    <label for="first" class="mono">before you read on — what did you ask an AI today?</label>
-    <div class="line"><input id="first" autocomplete="off" spellcheck="false" /><span class="caret"></span></div>
+    <label for="first" class="mono">before you read on — what did you ask AI today that your gut tells you you should have done differently?</label>
+    <p class="mono private">not saved, not tracked. just for you.</p>
+    <div class="line"><span class="caret" aria-hidden="true"></span><input id="first" autocomplete="off" spellcheck="false" placeholder=" " /></div>
     <p class="mono reply" aria-live="polite"></p>
   </section>
 
@@ -81,8 +82,12 @@ const groups = themes
   :global(.ready) .reveal { opacity: 1; }
 
   .commit label { display: block; color: var(--faded); }
-  .line { display: flex; align-items: baseline; border-bottom: 1px solid var(--ink); }
-  .line input { flex: 1; background: none; border: 0; outline: 0; font: 1.4rem var(--mono); color: var(--ink); padding: 0.4rem 0; caret-color: transparent; }
+  .line { position: relative; border-bottom: 1px solid var(--ink); }
+  .line .caret { position: absolute; left: 0; bottom: 0.45rem; font: 1.4rem var(--mono); pointer-events: none; }
+  .line input:not(:placeholder-shown) ~ .caret, .line:has(input:not(:placeholder-shown)) .caret { display: none; }
+  .private { color: var(--faded); font-size: 0.75rem; margin: 0.2rem 0 0.4rem; }
+  .line input { width: 100%; background: none; border: 0; outline: 0; font: 1.4rem var(--mono); color: var(--ink); padding: 0.4rem 0; caret-color: var(--red); }
+  .line input:placeholder-shown { caret-color: transparent; }
   .line:focus-within .caret::after { animation-duration: 0.6s; }
   .reply { color: var(--red); min-height: 1.5em; }
 
@@ -146,7 +151,7 @@ const groups = themes
   const reply = document.querySelector<HTMLElement>('.reply')!;
   input.addEventListener('keydown', (e) => {
     if (e.key !== 'Enter' || !input.value.trim()) return;
-    reply.textContent = 'noted (not saved). next time, write your own guess first — then compare.';
+    reply.textContent = 'what would doing it differently look like next time?';
     input.blur();
   });
 </script>
