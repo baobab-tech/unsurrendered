@@ -12,12 +12,11 @@ strength: preliminary
 domain: [learning]
 finding: "Measurable drops in motivation and persistence appeared after about 10 minutes of AI assistance."
 reviewed: false
+notes:
+  - kind: limitation
+    text: "Title and details come from press coverage. The paper still needs to be found and checked."
 ---
 
 ## The idea
 
 "Desirable difficulties" is the productive struggle that builds skill. AI removes it by default.
-
-## Limits
-
-Title and details taken from press coverage; the paper needs to be located and checked.

@@ -11,7 +11,8 @@ const d = study.data;
 const practices = (await getCollection('practices')).filter((p) => p.data.evidence.some((e) => e.id === study.id));
 ---
 <Base title={d.shortTitle} description={d.finding}>
-  <article class="sheet">
+  <div class="spread">
+  <article>
     <p class="mono kicker"><a href="/evidence">← catalogue</a></p>
     <div class="stamps"><span class={`stamp ${d.strength}`}>{d.strength}</span>{!d.reviewed && <span class="stamp draft">draft — unchecked</span>}</div>
     <h1>{d.shortTitle}</h1>
@@ -30,9 +31,34 @@ const practices = (await getCollection('practices')).filter((p) => p.data.eviden
       <p class="mono tried">try: {practices.map((p, i) => <>{i > 0 && ' · '}<a href={`/practices/${p.id}`}>{p.data.title}</a></>)}</p>
     )}
   </article>
+  {d.notes.length > 0 && (
+    <aside class="margin" aria-label="Notes on this study">
+      <p class="mono mhead">in the margin</p>
+      {d.notes.map((n, i) => (
+        <div class={`note ${n.kind}`} style={`--tilt:${[-0.8, 0.6, -0.3, 0.9][i % 4]}deg`}>
+          <span class="mono kind">{n.kind}</span>
+          <p>{n.text}</p>
+          {n.source && <a class="mono src" href={n.source.url} rel="noopener">{n.source.label} ↗</a>}
+        </div>
+      ))}
+    </aside>
+  )}
+  </div>
 </Base>
 <style>
-  article { margin-top: 8vh; }
+  .spread { max-width: 70rem; margin: 8vh auto 0; padding: 0 1.4rem; display: grid; grid-template-columns: minmax(0, 44rem) 20rem; gap: 3.5rem; justify-content: center; }
+  @media (max-width: 960px) { .spread { grid-template-columns: minmax(0, 44rem); } .margin { order: 2; } }
+  .margin { padding-top: 7.5rem; }
+  .mhead { color: var(--faded); margin: 0 0 1rem; }
+  .note { position: relative; padding: 0.2rem 0 1.1rem 1rem; margin-bottom: 1.3rem; border-left: 2px solid var(--faded); transform: rotate(var(--tilt)); font: 0.92rem/1.5 var(--mono); color: #4a3f33; }
+  .note p { margin: 0.3rem 0 0.4rem; }
+  .kind { font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--faded); }
+  .note.challenge { border-left-color: var(--red); }
+  .note.challenge .kind { color: var(--red); }
+  .note.response { border-left-color: var(--blue); }
+  .note.response .kind { color: var(--blue); }
+  .note.update .kind { color: #3d6b35; }
+  .src { font-size: 0.78rem; color: var(--faded); }
   .kicker { color: var(--faded); }
   .stamps { display: flex; gap: 1rem; margin: 2rem 0 1rem; }
   h1 { font: 700 clamp(1.8rem, 5vw, 2.6rem)/1.15 var(--mono); }

@@ -12,6 +12,11 @@ strength: contested
 domain: [medicine]
 finding: "A Polish study reported doctors detected fewer adenomas after AI was removed; a 2026 Norwegian prospective study found no significant change."
 reviewed: false
+notes:
+  - kind: challenge
+    text: "A 2026 Norwegian prospective study (13 endoscopists, 5,013 colonoscopies) found no significant drop in detection after AI was removed."
+  - kind: limitation
+    text: "The original Polish study was observational, so other changes over the same period could explain the drop."
 ---
 
 ## Why it is listed

@@ -12,12 +12,11 @@ strength: preliminary
 domain: [decisions]
 finding: "People accepted the AI's wrong answers about 80% of the time, and their confidence rose anyway."
 reviewed: false
+notes:
+  - kind: limitation
+    text: "Our source is a summary article. The underlying paper and sample size still need checking."
 ---
 
 ## The idea
 
 Builds on Kahneman's two systems. AI acts as a "System 3" that people hand their slow, deliberate thinking to. *Cognitive surrender* is adopting the AI's decision as your own without noticing that the handover happened.
-
-## Limits
-
-Source is a summary article; the underlying paper and sample need checking.

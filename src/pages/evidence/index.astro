@@ -20,6 +20,9 @@ const studies = (await getCollection('studies')).sort((a, b) => b.data.year - a.
           {!s.data.reviewed && <span class="stamp draft">draft</span>}
         </div>
         <p class="mono meta">{s.data.design} · {s.data.sample}</p>
+        {s.data.notes.length > 0 && (
+          <p class="mono pencil">✎ {s.data.notes.length} {s.data.notes.length === 1 ? 'note' : 'notes'}{s.data.notes.some((n) => n.kind === 'challenge') && <span class="ch"> · challenged</span>}</p>
+        )}
       </a>
     ))}
   </div>
@@ -44,5 +47,7 @@ const studies = (await getCollection('studies')).sort((a, b) => b.data.year - a.
   .card p { font-size: 1.25rem; line-height: 1.9rem; margin: 0; }
   .stamps { position: absolute; top: 2.3rem; right: 1rem; display: flex; flex-direction: column; align-items: flex-end; gap: 0.5rem; }
   .meta { color: var(--faded); margin-top: 0.8rem !important; font-size: 0.8rem !important; line-height: 1.4 !important; }
+  .pencil { color: var(--faded); margin-top: 0.4rem !important; font-size: 0.8rem !important; line-height: 1.4 !important; }
+  .pencil .ch { color: var(--red); }
   @media (max-width: 600px) { .stamps { position: static; flex-direction: row; margin-top: 0.8rem; } }
 </style>

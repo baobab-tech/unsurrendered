@@ -13,8 +13,10 @@ domain: [work, decisions]
 finding: "The more people trusted the AI, the less critical thinking they reported; the more they trusted themselves, the more they reported."
 conflicts: "Co-authored by Microsoft, which sells Copilot."
 reviewed: false
+notes:
+  - kind: limitation
+    text: "Measures self-reported effort, not performance. Correlational."
+  - kind: limitation
+    text: "The link is press coverage. Replace with the CHI 2025 paper."
 ---
 
-## Limits
-
-Self-reported effort, not measured performance. Correlational. The link above is press coverage; replace with the paper.

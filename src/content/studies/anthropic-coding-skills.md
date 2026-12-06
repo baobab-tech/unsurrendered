@@ -13,6 +13,9 @@ domain: [coding, learning]
 finding: "Developers who learned with AI help scored about 17% lower on comprehension tests, but three of six usage patterns preserved learning."
 conflicts: "Conducted by an AI company about its own product category."
 reviewed: false
+notes:
+  - kind: limitation
+    text: "Sample size and task details still to confirm from the full write-up."
 ---
 
 ## What they found

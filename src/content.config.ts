@@ -19,6 +19,12 @@ const studies = defineCollection({
     finding: z.string(), // one sentence, plain language
     conflicts: z.string().optional(),
     reviewed: z.boolean().default(false), // true once a human has checked against the source
+    // margin notes: limits, published challenges, author responses, later updates
+    notes: z.array(z.object({
+      kind: z.enum(['limitation', 'challenge', 'response', 'update']),
+      text: z.string(),
+      source: z.object({ label: z.string(), url: z.url() }).optional(),
+    })).default([]),
   }),
 });
 
