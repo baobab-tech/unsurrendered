@@ -1,20 +1,35 @@
 ---
 import Base from '../layouts/Base.astro';
+const grades = [
+  ['strong', 'Redaction', 'peer-reviewed trial, or replicated'],
+  ['moderate', 'Redaction 10', 'peer-reviewed single study'],
+  ['preliminary', 'Redaction 20', 'preprint, small sample, or self-report'],
+  ['contested', 'Redaction 50', 'later work disagrees'],
+];
 ---
-<Base title="About">
-  <article class="prose">
-    <h1>About</h1>
-    <p>Unsurrendered collects research on how AI use changes human thinking, and turns it into practical habits.</p>
-    <h2 id="method">How evidence is rated</h2>
-    <dl class="facts">
-      <dt><span class="badge strong">Strong</span></dt><dd>Peer-reviewed randomised trial or a replicated result with an adequate sample.</dd>
-      <dt><span class="badge moderate">Moderate</span></dt><dd>Peer-reviewed single study, or observational work with controls.</dd>
-      <dt><span class="badge preliminary">Preliminary</span></dt><dd>Preprint, small sample, self-report only, or not yet replicated.</dd>
-      <dt><span class="badge contested">Contested</span></dt><dd>Later work failed to replicate it or points the other way.</dd>
-      <dt><span class="badge draft">Draft</span></dt><dd>Entry not yet checked against the original source by a person.</dd>
+<Base title="about">
+  <article class="sheet">
+    <p class="mono kicker">about</p>
+    <h1>Written by people, about working with machines.</h1>
+    <p data-ink>Unsurrendered collects research on how AI changes the way we think, and turns it into habits for using it well.</p>
+    <h2 id="method" class="mono label">how evidence is shown</h2>
+    <p data-ink>Type wears down as evidence gets weaker. The typeface is <a href="https://www.redaction.us/">Redaction</a>, drawn from degraded legal documents.</p>
+    <dl>
+      {grades.map(([k, font, d]) => (
+        <><dt><span class={`stamp ${k}`}>{k}</span></dt><dd style={`font-family:'${font}'`}>{d}</dd></>
+      ))}
+      <dt><span class="stamp draft">draft</span></dt><dd>not yet checked against the source by a person</dd>
     </dl>
-    <p>Each entry lists conflicts of interest, such as an AI company studying its own product.</p>
-    <h2>Contributing</h2>
-    <p>Every study is a Markdown file in a public repository. Corrections and new studies are welcome as pull requests.</p>
+    <h2 class="mono label">contribute</h2>
+    <p data-ink>Each study is a Markdown file. <a href="https://github.com/oliviermills/unsurrendered">Send a pull request</a>.</p>
+    <p class="mono small">for machines: <a href="/llms.txt">/llms.txt</a></p>
   </article>
 </Base>
+<style>
+  article { margin-top: 10vh; font-size: 1.3rem; }
+  h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); margin: 0.5rem 0 2rem; }
+  .kicker, .label, .small { color: var(--faded); }
+  .label { font-size: 0.85rem; margin: 3rem 0 1rem; }
+  dl { display: grid; grid-template-columns: 9rem 1fr; gap: 1.1rem 1rem; align-items: center; }
+  dd { margin: 0; }
+</style>

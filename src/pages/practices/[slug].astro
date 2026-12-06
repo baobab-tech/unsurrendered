@@ -10,25 +10,32 @@ const { Content } = await render(practice);
 const studies = await getEntries(practice.data.evidence);
 ---
 <Base title={practice.data.title} description={practice.data.summary}>
-  <article class="prose">
-    <p class="eyebrow"><a href="/practices">Practices</a> · {practice.data.contexts.join(' · ')}</p>
+  <article class="sheet">
+    <p class="mono kicker"><a href="/practices">← habits</a> · {String(practice.data.order).padStart(2, '0')}</p>
     <h1>{practice.data.title}</h1>
-    <p class="lede">{practice.data.summary}</p>
-    <Content />
+    <p class="lede" data-ink>{practice.data.summary}</p>
+    <div class="body" data-ink><Content /></div>
     {studies.length > 0 && (
-      <aside>
-        <h2>Evidence</h2>
-        <ul>
-          {studies.map((s) => (
-            <li><a href={`/evidence/${s.id}`}>{s.data.shortTitle}</a> <span class={`badge ${s.data.strength}`}>{s.data.strength}</span><br /><span class="meta">{s.data.finding}</span></li>
-          ))}
-        </ul>
-      </aside>
+      <div class="why">
+        <p class="mono label">why</p>
+        {studies.map((s) => (
+          <a href={`/evidence/${s.id}`} class="ref">
+            <span class={`stamp ${s.data.strength}`}>{s.data.strength}</span>
+            <span class={`g-${s.data.strength}`}>{s.data.finding}</span>
+          </a>
+        ))}
+      </div>
     )}
   </article>
 </Base>
 <style>
-  .lede { font-size: 1.3rem; }
-  aside { margin-top: 3rem; border-top: 2px solid var(--ink); }
-  aside li { margin-bottom: 1rem; }
+  article { margin-top: 10vh; }
+  .kicker, .label { color: var(--faded); }
+  h1 { font-size: clamp(2.4rem, 7vw, 4rem); margin: 0.5rem 0 1.4rem; }
+  .lede { font-size: 1.6rem; font-style: italic; }
+  .body { font-size: 1.3rem; }
+  .body :global(strong) { font-family: var(--mono); font-size: 0.95em; background: #f7e9a8; padding: 0 0.2em; }
+  .why { margin-top: 3.5rem; border-top: 3px solid var(--red); padding-top: 0.6rem; }
+  .ref { display: flex; gap: 1.2rem; align-items: flex-start; text-decoration: none; padding: 1rem 0; border-bottom: 1px dashed var(--faded); font-size: 1.2rem; }
+  .ref .stamp { flex: none; margin-top: 0.3rem; }
 </style>

@@ -1,46 +1,114 @@
 ---
 import Base from '../layouts/Base.astro';
 import { getCollection } from 'astro:content';
-const practices = (await getCollection('practices')).sort((a, b) => a.data.order - b.data.order).slice(0, 3);
-const studies = (await getCollection('studies')).sort((a, b) => b.data.year - a.data.year).slice(0, 4);
+const practices = (await getCollection('practices')).sort((a, b) => a.data.order - b.data.order);
+const rank = { strong: 0, moderate: 1, preliminary: 2, contested: 3 };
+const studies = (await getCollection('studies')).sort((a, b) => rank[a.data.strength] - rank[b.data.strength]);
 ---
 <Base>
-  <section class="hero prose">
-    <p class="eyebrow">Slow Intelligence, a counter to Super Intelligence</p>
-    <h1>Keep your mind in the loop.</h1>
-    <p class="lede">More of our small decisions now go to AI: what to write, what to check, what to think next. Researchers call the moment we stop noticing the handover <em>cognitive surrender</em>. This site collects what the evidence says, and simple habits for using AI without giving up your own judgement.</p>
+  <section class="sheet opening">
+    <p class="mono typed" data-lines="you asked.|it answered.|you agreed.|was that your thought, or its?"></p>
+    <h1 class="title" aria-label="unsurrendered"><span class="un">un</span><span class="word">surrendered</span></h1>
+    <p class="sub reveal">Think with AI, not instead of it.</p>
   </section>
 
-  <section class="pillars grid">
-    <div class="card"><p class="eyebrow">Acknowledge</p><h3><a href="/manifesto">What is happening</a></h3><p>Why this is a design problem, not only a personal failing.</p></div>
-    <div class="card"><p class="eyebrow">Practice</p><h3><a href="/practices">Habits that keep you sharp</a></h3><p>Short, specific, tied to the studies.</p></div>
-    <div class="card"><p class="eyebrow">Evidence</p><h3><a href="/evidence">The knowledge base</a></h3><p>Every study, rated openly, including the ones that did not hold up.</p></div>
+  <section class="sheet commit reveal">
+    <label for="first" class="mono">before you read on — what did you ask an AI today?</label>
+    <div class="line"><input id="first" autocomplete="off" spellcheck="false" /><span class="caret"></span></div>
+    <p class="mono reply" aria-live="polite"></p>
   </section>
 
-  <section>
-    <h2>Start with three habits</h2>
-    <div class="grid">
-      {practices.map((p) => (
-        <div class="card"><h3><a href={`/practices/${p.id}`}>{p.data.title}</a></h3><p>{p.data.summary}</p></div>
-      ))}
-    </div>
+  <section class="sheet">
+    <h2 class="mono label">six habits for working with AI</h2>
+    <ol class="habits">
+      {practices.map((p) => <li data-ink><a href={`/practices/${p.id}`}>{p.data.title}</a></li>)}
+    </ol>
   </section>
 
-  <section>
-    <h2>Recent evidence</h2>
-    <div class="grid">
+  <section class="sheet">
+    <h2 class="mono label">what the research says</h2>
+    <p class="mono legend">the more worn the type, the weaker the evidence</p>
+    <ul class="findings">
       {studies.map((s) => (
-        <div class="card">
-          <p class="meta">{s.data.institution} · {s.data.year} <span class={`badge ${s.data.strength}`}>{s.data.strength}</span></p>
-          <h3><a href={`/evidence/${s.id}`}>{s.data.shortTitle}</a></h3>
-          <p>{s.data.finding}</p>
-        </div>
+        <li class={`g-${s.data.strength}`} data-ink={s.data.strength}><a href={`/evidence/${s.id}`}>{s.data.finding}</a></li>
       ))}
-    </div>
+    </ul>
+    <p class="mono"><a href="/evidence">all evidence →</a></p>
   </section>
 </Base>
+
 <style>
-  section { margin-bottom: 4rem; }
-  .hero { margin-bottom: 4.5rem; }
-  .lede { font-size: 1.3rem; line-height: 1.55; }
+  section { margin-top: 5rem; }
+  .opening { margin-top: 18vh; min-height: 55vh; }
+  .typed { color: var(--faded); min-height: 6.5em; white-space: pre-line; }
+  .title { font-size: clamp(3.2rem, 12vw, 7.5rem); letter-spacing: -0.03em; margin: 0.2rem 0 1rem -0.05em; white-space: nowrap; }
+  .un { color: var(--red); display: inline-block; overflow: hidden; vertical-align: bottom; max-width: 0; transition: max-width 0.9s steps(2); }
+  .title.done .un { max-width: 2em; }
+  .sub { font-size: 1.5rem; font-style: italic; }
+  .reveal { opacity: 0; transition: opacity 1.2s; }
+  .ready .reveal { opacity: 1; }
+
+  .commit label { display: block; color: var(--faded); }
+  .line { display: flex; align-items: baseline; border-bottom: 1px solid var(--ink); }
+  .line input { flex: 1; background: none; border: 0; outline: 0; font: 1.4rem var(--mono); color: var(--ink); padding: 0.4rem 0; caret-color: transparent; }
+  .line:focus-within .caret::after { animation-duration: 0.6s; }
+  .reply { color: var(--red); min-height: 1.5em; }
+
+  .label { font-size: 0.85rem; font-weight: 400; color: var(--faded); margin-bottom: 1rem; }
+  .label::before { content: '— '; }
+  .habits { font-size: 1.7rem; line-height: 1.3; padding-left: 2.2rem; margin: 0; }
+  .habits li { margin-bottom: 0.4rem; }
+  .habits li::marker { font: 1rem var(--mono); color: var(--red); }
+  .habits a { text-decoration: none; }
+  .habits a:hover { text-decoration: line-through; text-decoration-color: var(--red); color: inherit; }
+
+  .legend { color: var(--faded); margin-top: -0.6rem; }
+  .findings { list-style: none; padding: 0; font-size: 1.35rem; line-height: 1.4; }
+  .findings li { padding: 1rem 0; border-top: 1px dashed var(--faded); }
+  .findings a { text-decoration: none; }
 </style>
+
+<script>
+  const grades = ['Redaction', 'Redaction 10', 'Redaction 20', 'Redaction 50', 'Redaction 100'];
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const typedEl = document.querySelector<HTMLElement>('.typed')!;
+  const title = document.querySelector<HTMLElement>('.title')!;
+  const word = title.querySelector<HTMLElement>('.word')!;
+  const lines = typedEl.dataset.lines!.split('|');
+  const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
+
+  async function play() {
+    if (reduced) {
+      typedEl.textContent = lines.join('\n');
+      title.classList.add('done');
+      document.body.classList.add('ready');
+      return;
+    }
+    typedEl.classList.add('caret');
+    for (const line of lines) {
+      for (const ch of line) {
+        typedEl.textContent += ch;
+        await wait(45 + Math.random() * 70);
+      }
+      typedEl.textContent += '\n';
+      await wait(450);
+    }
+    typedEl.classList.remove('caret');
+    // the word wears away as each line lands
+    for (const g of grades) { word.style.fontFamily = `'${g}'`; await wait(420); }
+    await wait(500);
+    // then the human takes it back
+    title.classList.add('done');
+    for (const g of [...grades].reverse()) { word.style.fontFamily = `'${g}'`; await wait(110); }
+    document.body.classList.add('ready');
+  }
+  document.fonts.ready.then(play);
+
+  const input = document.querySelector<HTMLInputElement>('#first')!;
+  const reply = document.querySelector<HTMLElement>('.reply')!;
+  input.addEventListener('keydown', (e) => {
+    if (e.key !== 'Enter' || !input.value.trim()) return;
+    reply.textContent = 'noted (not saved). next time, write your own guess first — then compare.';
+    input.blur();
+  });
+</script>

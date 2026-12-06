@@ -1,15 +1,19 @@
 ---
 import Base from '../layouts/Base.astro';
 ---
-<Base title="Manifesto" description="Slow Intelligence: a counter to Super Intelligence.">
-  <article class="prose">
-    <p class="eyebrow">Manifesto · draft</p>
+<Base title="manifesto" description="Slow Intelligence: a counter to Super Intelligence.">
+  <article class="sheet">
+    <p class="mono kicker">manifesto · draft 0.2</p>
     <h1>Slow Intelligence</h1>
-    <p>Governments and AI companies now sell "super intelligence". The pitch is that more of our thinking should move into their systems.</p>
-    <p>Studies so far point to a cost. When people lean on AI they put in less effort, remember less of what they produced, and accept wrong answers with rising confidence. Some effects show up within minutes.</p>
-    <p>The tools are built for this. Each answer arrives instantly, sounds sure of itself, and asks nothing of you. Handing over is the easy path by design, so resisting it is not a test of willpower alone.</p>
-    <p>Slow Intelligence is the thinking that stays with you: forming a view before you ask, checking what you are told, and doing the hard part when the hard part is how you learn.</p>
-    <p>Unsurrendered does not say "stop using AI". It says: decide which thinking you keep, and use the tools in ways that keep it.</p>
-    <p class="meta">This text is a first draft for discussion.</p>
+    <p data-ink>AI is a good collaborator. It is a bad replacement for your own judgement.</p>
+    <p data-ink>The tools answer instantly and sound sure. Agreeing is the easy path, so we take it, often without noticing. Researchers call this <em>cognitive surrender</em>.</p>
+    <p data-ink>The fix is not less AI. It is a better division of labour: you bring the question, the first guess and the final call. The machine brings speed, range and a second opinion.</p>
+    <p data-ink>Slow Intelligence is the part that stays yours.</p>
   </article>
 </Base>
+<style>
+  article { margin-top: 12vh; font-size: 1.45rem; line-height: 1.5; }
+  h1 { font-size: clamp(2.8rem, 9vw, 5.5rem); margin: 0.5rem 0 2.5rem; }
+  .kicker { color: var(--faded); }
+  p[data-ink] { margin: 0 0 1.6rem; }
+</style>

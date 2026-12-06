@@ -3,19 +3,38 @@ import Base from '../../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 const practices = (await getCollection('practices')).sort((a, b) => a.data.order - b.data.order);
 ---
-<Base title="Practices">
-  <div class="prose">
-    <p class="eyebrow">Practice</p>
-    <h1>Habits that keep you sharp</h1>
-    <p>Each habit links to the studies behind it. None of them ask you to stop using AI.</p>
+<Base title="practices">
+  <div class="sheet head">
+    <p class="mono kicker">habits for working with AI</p>
+    <h1>You think. It helps.</h1>
   </div>
-  <div class="grid">
-    {practices.map((p) => (
-      <div class="card">
-        <p class="meta">{p.data.contexts.join(' · ')}</p>
-        <h3><a href={`/practices/${p.id}`}>{p.data.title}</a></h3>
-        <p>{p.data.summary}</p>
-      </div>
+  <ol class="sheet notes">
+    {practices.map((p, i) => (
+      <li style={`--tilt:${[-1.2, 0.8, -0.4, 1.1, -0.9, 0.5][i % 6]}deg`}>
+        <a href={`/practices/${p.id}`}>
+          <span class="mono n">{String(p.data.order).padStart(2, '0')}</span>
+          <strong data-ink>{p.data.title}</strong>
+          <span class="sum">{p.data.summary}</span>
+        </a>
+      </li>
     ))}
-  </div>
+  </ol>
 </Base>
+<style>
+  .head { margin-top: 10vh; margin-bottom: 3rem; }
+  .kicker { color: var(--faded); }
+  h1 { font-size: clamp(2.6rem, 8vw, 4.8rem); margin-top: 0.4rem; }
+  .notes { list-style: none; padding-left: 1.4rem; display: grid; gap: 2.2rem; }
+  .notes li { transform: rotate(var(--tilt)); }
+  .notes li:nth-child(even) { margin-left: 12%; }
+  .notes a {
+    display: block; text-decoration: none; background: #f7e9a8; padding: 1.2rem 1.4rem 1.4rem; max-width: 30rem;
+    box-shadow: 0 10px 16px -10px rgba(60, 40, 10, 0.5); position: relative;
+  }
+  .notes a::before { content: ''; position: absolute; top: -10px; left: 42%; width: 5rem; height: 1.3rem; background: rgba(230, 220, 190, 0.7); transform: rotate(-3deg); }
+  .notes a:hover { color: inherit; }
+  .notes a:hover strong { text-decoration: line-through; text-decoration-color: var(--red); }
+  .n { color: var(--red); display: block; }
+  strong { display: block; font-weight: 400; font-size: 1.7rem; line-height: 1.15; margin: 0.3rem 0 0.6rem; }
+  .sum { font: 0.95rem/1.45 var(--mono); }
+</style>

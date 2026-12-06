@@ -8,8 +8,8 @@ Practices and evidence for using AI without handing over your judgement.
 
 ## Run
 
-Requires Node 24 (`.nvmrc`).
+pnpm fetches Node 24 itself (`devEngines` in package.json).
 
 ```bash
-nvm use && npm install && npm run dev
+pnpm install && pnpm dev
 ```
