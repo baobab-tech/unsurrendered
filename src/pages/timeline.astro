@@ -32,26 +32,17 @@ const years = Array.from({ length: last - FIRST + 1 }, (_, i) => FIRST + i)
     <p class="mono note">every line links to its source · worn type = weaker evidence · <a href="/about#method">method</a></p>
   </div>
 
-  <div class="tl" style={`timeline-scope: ${years.map((y) => `--y${y.year}`).join(', ')}`}>
-  <div class="stack" aria-hidden="true">
-    {years.map((y, i) => {
-      // arrive with its own section; leave when the next section arrives
-      const next = years[i + 1];
-      const tl = `--y${y.year}, --y${(next ?? y).year}`;
-      return <span class={`big${i === 0 ? ' first' : ''}${next ? '' : ' last'}`} style={`animation-timeline: ${tl}`}>{y.year}</span>;
-    })}
-  </div>
-  <div class="sections">
+  <div class="tl">
   {years.map((y) => (
-    <section class="year" id={String(y.year)} aria-labelledby={`y${y.year}`} style={`view-timeline: --y${y.year} block`}>
-      <h2 id={`y${y.year}`}>{y.year}</h2>
+    <section class="year" id={String(y.year)} aria-labelledby={`y${y.year}`}>
+      <div class="yc"><h2 id={`y${y.year}`}>{y.year}</h2></div>
       <div class="body">
         {y.events.length > 0 && (
           <ol class="events">
             {y.events.map((n) => (
-              <li class="rise">
+              <li class={`rise ${n.data.kind}`}>
                 <span class="mono when">{months[Number(n.data.date.slice(5, 7)) - 1]}</span>
-                <span class="what">{n.data.text} <a class="mono src" href={n.data.source.url} rel="noopener">{n.data.source.label}</a></span>
+                <span class="what">{n.data.kind === 'fail' && <span class="stamp fail">fail</span>}{n.data.text} <a class="mono src" href={n.data.source.url} rel="noopener">{n.data.source.label}</a></span>
               </li>
             ))}
           </ol>
@@ -71,7 +62,6 @@ const years = Array.from({ length: last - FIRST + 1 }, (_, i) => FIRST + i)
     </section>
   ))}
   </div>
-  </div>
 </Base>
 <style>
   .head { margin-top: 10vh; margin-bottom: 2rem; }
@@ -79,13 +69,14 @@ const years = Array.from({ length: last - FIRST + 1 }, (_, i) => FIRST + i)
   .lede { font-size: 1.3rem; margin: 0 0 0.8rem; }
   .note { color: var(--faded); }
 
-  .year { margin-top: 4.5rem; }
   h2 { font-size: clamp(3.2rem, 11vw, 5.5rem); line-height: 1; color: var(--ink); }
   .body { border-left: 1px dashed var(--faded); padding-left: 1.2rem; margin-top: 0.8rem; }
 
   .events { list-style: none; padding: 0; margin: 0; }
   .events li { display: grid; grid-template-columns: 2.8rem 1fr; gap: 0.6rem; padding: 0.7rem 0; line-height: 1.4; }
   .when { color: var(--red); padding-top: 0.25rem; }
+  .stamp.fail { color: var(--red); font-size: 0.62rem; padding: 0.3em 0.45em 0.2em; margin-right: 0.5rem; vertical-align: 0.15em; transform: rotate(-6deg); }
+  .effect .what { font-style: italic; }
   .src { color: var(--faded); white-space: nowrap; }
   .src:hover { color: var(--red); }
 
@@ -97,16 +88,15 @@ const years = Array.from({ length: last - FIRST + 1 }, (_, i) => FIRST + i)
   .more { margin: 0.4rem 0 0; }
 
   .tl { max-width: 44rem; margin: 0 auto; padding: 0 1.4rem; }
-  .stack { display: none; }
+  .year { margin-top: 4.5rem; }
   @media (min-width: 60rem) {
-    /* one pinned year column for the whole timeline: years stack in the same spot,
-       so the outgoing year wears away while the next one inks in on top of it */
-    .tl { display: grid; grid-template-columns: 11rem 1fr; gap: 0 1.5rem; max-width: 58rem; }
-    .stack { display: block; position: sticky; top: 1.5rem; align-self: start; height: 6rem; }
-    .big { position: absolute; top: 0; left: 0; font: 400 4.5rem/1 'Redaction', serif; color: var(--ink); opacity: 0; }
-    .year h2 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .tl { max-width: 58rem; padding-bottom: 30vh; }
+    .year { display: grid; grid-template-columns: 11rem 1fr; gap: 0 1.5rem; }
+    /* the year column reaches past the end of its section, so the year stays pinned
+       a little into the next one and fades out while the next year scrolls up under it */
+    .yc { align-self: stretch; margin-bottom: -8rem; }
+    .yc h2 { position: sticky; top: 1.5rem; font-size: 4.5rem; }
     .body { margin-top: 0.4rem; }
-    .sections { padding-bottom: 45vh; }
   }
   @media (max-width: 30rem) {
     .events li { grid-template-columns: 1fr; gap: 0; }
@@ -116,48 +106,12 @@ const years = Array.from({ length: last - FIRST + 1 }, (_, i) => FIRST + i)
   @supports (animation-timeline: view()) {
     @media (prefers-reduced-motion: no-preference) {
       .rise { animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 60%; }
-      /* small screens: the year heading in each section wears and inks */
-      .year { view-timeline-axis: block; }
-      .year h2 {
-        animation: year-in linear both, year-out linear forwards;
-        animation-timeline: view(), view();
-        animation-range: entry 0% entry 60%, exit 0% exit 100%;
+      @media (min-width: 60rem) {
+        .year { view-timeline: --year block; }
+        .yc h2 { animation: year-leave linear both; animation-timeline: --year; animation-range: exit 60% exit calc(100% + 2rem); }
       }
-      /* wide screens: the pinned years, each driven by its own section, overlapping */
-      .big {
-        animation: year-arrive linear both, year-gone linear forwards;
-        /* section top moving from 55% to 25% of the screen; the old year leaves a little ahead of the new one */
-        animation-range: cover 45vh cover 75vh, cover 40vh cover 70vh;
-      }
-      .big.first { animation-name: none, year-gone; opacity: 1; }
-      .big.last { animation-name: year-arrive, none; }
     }
   }
-  @keyframes year-arrive {
-    0% { font-family: 'Redaction 100'; opacity: 0; filter: blur(2px); transform: translateY(0.6rem); }
-    30% { font-family: 'Redaction 50'; opacity: 0.35; }
-    65% { font-family: 'Redaction 20'; opacity: 0.75; filter: blur(0); }
-    100% { font-family: 'Redaction'; opacity: 1; transform: none; }
-  }
-  @keyframes year-gone {
-    0% { font-family: 'Redaction'; opacity: 1; filter: blur(0); transform: none; }
-    30% { font-family: 'Redaction 20'; opacity: 0.7; }
-    60% { font-family: 'Redaction 50'; opacity: 0.35; }
-    100% { font-family: 'Redaction 100'; opacity: 0; filter: blur(2px); transform: translateY(-0.6rem); }
-  }
-  @keyframes year-in {
-    0% { font-family: 'Redaction 100'; opacity: 0.15; filter: blur(1px); }
-    35% { font-family: 'Redaction 50'; opacity: 0.45; }
-    65% { font-family: 'Redaction 20'; opacity: 0.8; filter: blur(0); }
-    85% { font-family: 'Redaction 10'; }
-    100% { font-family: 'Redaction'; opacity: 1; }
-  }
-  @keyframes year-out {
-    0% { font-family: 'Redaction'; opacity: 1; filter: blur(0); }
-    20% { font-family: 'Redaction 10'; }
-    45% { font-family: 'Redaction 20'; opacity: 0.75; }
-    70% { font-family: 'Redaction 50'; opacity: 0.4; }
-    100% { font-family: 'Redaction 100'; opacity: 0.1; filter: blur(1px); }
-  }
+  @keyframes year-leave { from { opacity: 1; transform: none; } to { opacity: 0; transform: translateY(-1.2rem); } }
   @keyframes rise { from { opacity: 0.2; transform: translateY(0.8rem); } to { opacity: 1; transform: none; } }
 </style>

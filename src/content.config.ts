@@ -61,7 +61,9 @@ const timeline = defineCollection({
   loader: file('src/content/timeline.yaml'),
   schema: z.object({
     date: z.string().regex(/^\d{4}-\d{2}$/), // YYYY-MM
-    kind: z.enum(['capability', 'use']),
+    // capability: what AI could do; use: what people used it for;
+    // effect: an observed effect on thinking, trust or wellbeing; fail: a public failure from trusting AI output
+    kind: z.enum(['capability', 'use', 'effect', 'fail']),
     text: z.string(),
     source: z.object({ label: z.string(), url: z.url() }),
   }),
