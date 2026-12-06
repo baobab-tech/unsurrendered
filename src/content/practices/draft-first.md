@@ -1,11 +1,11 @@
 ---
 title: "Draft first, then ask"
-summary: "Write your own rough version before you open the AI. Use it to revise, not to start."
-order: 1
+summary: "Get your own rough version down before you open the AI. Use it to improve, not to start."
+order: 2
 contexts: [writing, work, learning]
-evidence: [mit-your-brain-on-chatgpt]
+evidence: [doshi-hauser-creativity-diversity-2024, kumar-creativity-after-llm-2025, meincke-idea-diversity-2025, mit-your-brain-on-chatgpt]
 ---
 
-The MIT study found the order mattered: people who worked through their ideas alone first, then revised with AI, kept more engagement than those who started with it.
+Ideas that start with AI look alike, and the boost often disappears once the AI is gone. Starting with your own version keeps your point of view in the work.
 
-**Try:** set a 10-minute timer. Write bullet points, however rough. Only then paste them in and ask for critique.
+**Try:** five minutes, on paper or in a blank note, before you prompt. A birthday speech, a plan for the week, a cover letter, a design idea, a function. Rough is fine. Then ask for critique, not a rewrite.

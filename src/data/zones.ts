@@ -10,7 +10,7 @@ export const zones = [
   {
     id: 'hand-over-and-check', label: 'Hand it over, then check', check: 'hard', keep: false,
     line: 'You do not need the skill, but errors hide well. Check the parts that would hurt if wrong.',
-    habit: 'Check names, numbers, quotes and sources. Open at least one.',
+    habit: 'Read the plan before it runs. Then check the claim that would hurt if wrong.',
   },
   {
     id: 'think-first', label: 'Think first, then ask', check: 'easy', keep: true,

@@ -90,7 +90,7 @@
   aiWeak: "Root causes in your specific system; fixes that hide symptoms."
   check: "You know why the fix works."
   keep: "Your hypothesis, written down before you ask."
-  evidence: [metr-experienced-devs-slowdown-2025]
+  evidence: [metr-experienced-devs-slowdown-2025, metr-uplift-update-2026]
 - id: analyse-data
   name: Analyse a dataset
   zone: think-first
@@ -107,10 +107,10 @@
   kind: create
   offload: "Asking for a full draft from a one-line prompt."
   aiGood: "Structure, critique, counter-arguments."
-  aiWeak: "Your point of view. Drafts converge on the average."
+  aiWeak: "Your point of view. Drafts converge on the average, and its suggestions can shift your opinion without you noticing."
   check: "Every claim is one you would defend."
   keep: "The first rough draft and the main point."
-  evidence: [mit-your-brain-on-chatgpt, padmakumar-he-content-diversity-2024]
+  evidence: [mit-your-brain-on-chatgpt, padmakumar-he-content-diversity-2024, williams-ceci-biased-autocomplete-attitudes-2026]
 - id: ideas
   name: Generate ideas
   zone: think-first
@@ -127,10 +127,10 @@
   kind: decide
   offload: "Asking which job, supplier or plan to pick."
   aiGood: "Listing factors you missed; arguing each side."
-  aiWeak: "Your values, constraints and context. Agrees with how you framed it."
+  aiWeak: "Your values, constraints and context. Tends to agree with how you framed it."
   check: "You can state why, in your own words."
   keep: "The decision and its reasons."
-  evidence: [wharton-cognitive-surrender, bucinca-cognitive-forcing-2021]
+  evidence: [wharton-cognitive-surrender, bucinca-cognitive-forcing-2021, rathje-sycophantic-ai-extremity-2025]
 - id: judge-people
   name: Judge people
   zone: keep-it
@@ -146,9 +146,10 @@
   kind: relate
   offload: "Asking AI to write a condolence note or an apology."
   aiGood: "Tone check on your draft."
-  aiWeak: "Sounds like everyone else. People can tell."
+  aiWeak: "Sounds like everyone else. In a conflict it takes your side, which makes repair less likely."
   check: "It sounds like you."
   keep: "The words. The effort is part of the message."
+  evidence: [cheng-sycophantic-ai-prosocial-2026]
 - id: frame-problem
   name: Decide what problem to work on
   zone: keep-it
@@ -169,3 +170,31 @@
   check: "You reached a view before you saw the AI's."
   keep: "Your expertise. It stays sharp only with use."
   evidence: [dratsch-mammography-automation-bias-2023, autor-patent-lawyers-expertise-2026, colonoscopy-deskilling]
+- id: search
+  name: Search for information
+  zone: hand-over-and-check
+  kind: find
+  offload: "Reading the AI summary at the top of the results and stopping there."
+  aiGood: "A quick overview of a well-covered topic."
+  aiWeak: "Hides the sources, the disagreements and the date. People click through far less."
+  check: "Open one source behind the claim you will rely on."
+  evidence: [pew-ai-summaries-clicks-2025, agarwal-sen-ai-overviews-clicks-2026, melumad-llm-vs-search-depth-2025]
+- id: agent-task
+  name: Let an agent do a whole task
+  zone: hand-over-and-check
+  kind: produce
+  offload: "Asking an agent to book the trip, write the report or change the code, then accepting the result."
+  aiGood: "Many steps, quickly, without getting bored."
+  aiWeak: "Silent mistakes that look fine. People reviewing agent work miss many and feel sure about the rest."
+  check: "The plan before it runs; the one result that would hurt if wrong, after."
+  evidence: [dissanayake-looks-fine-agent-oversight-2026, duma-human-review-ai-prs-2026, chen-oversight-computer-use-agents-2026]
+- id: personal-advice
+  name: Get advice on a relationship or conflict
+  zone: keep-it
+  kind: relate
+  offload: "Asking AI whether you were right in an argument, instead of a friend."
+  aiGood: "Helping you put feelings into words; suggesting the other side's view if you ask."
+  aiWeak: "Agrees with you by default. Can quietly replace the people you would have asked."
+  check: "Did you ask it for the other person's side?"
+  keep: "The people you talk to. Their disagreement is part of the help."
+  evidence: [cheng-sycophantic-ai-prosocial-2026, ibrahim-sycophantic-ai-human-interaction-2026]

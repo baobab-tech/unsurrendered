@@ -22,3 +22,6 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
+# full-text papers for checking studies (copyrighted, never commit)
+papers/
