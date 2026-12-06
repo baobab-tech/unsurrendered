@@ -6,4 +6,4 @@ contexts: [decisions, work, writing]
 evidence: [wharton-cognitive-surrender]
 ---
 
-People accept wrong AI answers most of the time and feel more confident doing it. Checking one claim keeps your calibration honest and shows you how often the tool is wrong in your field.
+When people asked the AI, they followed its wrong answers about 80% of the time, and felt more confident. Checking one claim keeps your calibration honest and shows you how often the tool is wrong in your field.

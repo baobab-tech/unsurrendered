@@ -1,0 +1,30 @@
+---
+title: "To Rely or Not to Rely? Evaluating Interventions for Appropriate Reliance on Large Language Models"
+shortTitle: "Reliance interventions for LLMs"
+authors: "Bo et al."
+institution: "University of Toronto"
+year: 2025
+url: "https://arxiv.org/abs/2412.15584"
+design: "Randomised online experiment: 3 interventions vs control, answer-then-advice-then-revise"
+sample: "400 participants"
+peerReviewed: true
+strength: moderate
+theme: what-helps
+stance: mixed
+domain: [decisions]
+finding: "Warnings and uncertainty cues cut overreliance on wrong LLM advice, but mostly by making people ignore good advice too."
+reviewed: false
+notes:
+  - kind: challenge
+    text: "Reducing overreliance is not the same as improving judgement. Most interventions traded overreliance for underreliance."
+  - kind: limitation
+    text: "Two lab tasks (LSAT questions and numeric image estimation). Published at CHI 2025."
+---
+
+## What they did
+
+Participants answered LSAT logical reasoning questions and image-based estimation questions on their own, then saw LLM advice and could change their answer. The advice came with one of three interventions: a reliance disclaimer, highlighted uncertain words, or an answer left implicit. A control group saw plain advice.
+
+## What they found
+
+The interventions reduced over-reliance on confident but wrong LLM advice. They generally did not improve appropriate reliance, because people also relied less on correct advice. Only the reliance disclaimer improved appropriate reliance, and only on the LSAT task. In some conditions people became more confident after wrong reliance decisions.

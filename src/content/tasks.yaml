@@ -16,6 +16,7 @@
   aiGood: "Common patterns, quickly."
   aiWeak: "Outdated APIs, invented options."
   check: "It runs and the tests pass."
+  evidence: [cui-copilot-field-experiments-2025]
 - id: polish
   name: Fix grammar in your own text
   zone: hand-over
@@ -24,6 +25,7 @@
   aiGood: "Spotting errors."
   aiWeak: "Rewrites your voice if you let it."
   check: "Your meaning survived."
+  evidence: [agarwal-western-homogenization-2025]
 - id: recall-fact
   name: Look up a fact you used to know
   zone: hand-over
@@ -33,6 +35,7 @@
   aiWeak: "Recent, local or niche facts."
   check: "A source, if it matters."
   keep: "Facts you use daily are worth remembering: they are what you think with."
+  evidence: [sparrow-google-effects-memory-2011, fisher-internet-inflates-knowledge-2015]
 - id: summarise
   name: Summarise a long document
   zone: hand-over-and-check
@@ -41,6 +44,7 @@
   aiGood: "Main points of clear, long text."
   aiWeak: "Drops caveats, minority views and the one line that matters to you."
   check: "Read the sections behind any point you will act on."
+  evidence: [melumad-llm-vs-search-depth-2025, barcaui-chatgpt-cognitive-crutch-2025]
 - id: find-sources
   name: Find sources on a topic
   zone: hand-over-and-check
@@ -49,6 +53,7 @@
   aiGood: "Pointing to well-known work and search terms."
   aiWeak: "Invented citations; finds what you asked for, not what is true."
   check: "Every citation exists and says what is claimed. Ask for studies that show the opposite too."
+  evidence: [steyvers-llm-calibration-gap-2025]
 - id: translate-formal
   name: Translate a formal document
   zone: hand-over-and-check
@@ -65,6 +70,7 @@
   aiGood: "A clear general explanation and the right questions to ask."
   aiWeak: "Your specifics, local rules, recent changes. Sounds equally sure when wrong."
   check: "With a professional or an official source before acting."
+  evidence: [qazi-physician-llm-automation-bias-2025, steyvers-llm-calibration-gap-2025]
 - id: learn-code
   name: Code in a language you are learning
   zone: think-first
@@ -74,6 +80,7 @@
   aiWeak: "Nothing. The risk is that you skip the learning."
   check: "That you can explain the code line by line."
   keep: "The struggle is where the skill forms."
+  evidence: [anthropic-coding-skills, prather-widening-gap-2024, kazemitabaar-code-engagement-techniques-2025]
 - id: debug
   name: Debug a problem
   zone: think-first
@@ -83,6 +90,7 @@
   aiWeak: "Root causes in your specific system; fixes that hide symptoms."
   check: "You know why the fix works."
   keep: "Your hypothesis, written down before you ask."
+  evidence: [metr-experienced-devs-slowdown-2025]
 - id: analyse-data
   name: Analyse a dataset
   zone: think-first
@@ -92,6 +100,7 @@
   aiWeak: "Choosing the right question; confounders; overclaiming."
   check: "The numbers in the narrative match the output."
   keep: "The question you are asking and what you expect to see."
+  evidence: [dellacqua-jagged-frontier-2023]
 - id: first-draft
   name: Write an argument or report
   zone: think-first
@@ -101,6 +110,7 @@
   aiWeak: "Your point of view. Drafts converge on the average."
   check: "Every claim is one you would defend."
   keep: "The first rough draft and the main point."
+  evidence: [mit-your-brain-on-chatgpt, padmakumar-he-content-diversity-2024]
 - id: ideas
   name: Generate ideas
   zone: think-first
@@ -110,6 +120,7 @@
   aiWeak: "Everyone who asks gets similar ideas."
   check: "Which ideas you had before asking."
   keep: "Your own list, made first."
+  evidence: [doshi-hauser-creativity-diversity-2024, meincke-idea-diversity-2025]
 - id: decide-option
   name: Choose between options
   zone: keep-it
@@ -119,6 +130,7 @@
   aiWeak: "Your values, constraints and context. Agrees with how you framed it."
   check: "You can state why, in your own words."
   keep: "The decision and its reasons."
+  evidence: [wharton-cognitive-surrender, bucinca-cognitive-forcing-2021]
 - id: judge-people
   name: Judge people
   zone: keep-it
@@ -146,6 +158,7 @@
   aiWeak: "Your stakes, your organisation, what matters to you."
   check: "Whose priorities these are."
   keep: "The framing. Everything downstream depends on it."
+  evidence: [otis-kenya-entrepreneurs-ai-mentor-2026]
 - id: professional-call
   name: Make a call in your own field
   zone: keep-it
@@ -155,3 +168,4 @@
   aiWeak: "Edge cases; it pulls experts toward its errors too."
   check: "You reached a view before you saw the AI's."
   keep: "Your expertise. It stays sharp only with use."
+  evidence: [dratsch-mammography-automation-bias-2023, autor-patent-lawyers-expertise-2026, colonoscopy-deskilling]
