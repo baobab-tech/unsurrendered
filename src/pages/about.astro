@@ -20,16 +20,17 @@ const grades = [
     </dl>
     <h2 id="made" class="sec">How this site was made</h2>
     <p data-ink>With AI. A person and Claude, an AI model by Anthropic, built it together.</p>
-    <p data-ink>The person sets the direction and makes the final call. The AI searches, drafts, codes and proposes.</p>
-    <p data-ink>For example:</p>
-    <ul class="exchanges mono">
-      <li><span>person</span> "This looks AI-made. Try paper, a typewriter, a different font."</li>
-      <li><span>ai</span> proposed a typeface that wears down as evidence gets weaker.</li>
-      <li><span>person</span> "The MIT study was controversial. Add notes on the side."</li>
-      <li><span>ai</span> found the published critique and added it to the margin.</li>
-      <li><span>person</span> "It shouldn't be anti-AI. Just better collaboration."</li>
-      <li><span>ai</span> rewrote the copy.</li>
-    </ul>
+    <div class="cols">
+      <div class="h"><h3 class="mono">the person</h3><p>sets the direction, makes the final call</p></div>
+      <div class="h"><h3 class="mono">the AI</h3><p>searches, drafts, codes, proposes</p></div>
+      <p class="ex">For example:</p>
+      <p class="q">"This looks AI-made. Try paper, a typewriter, a different font."</p>
+      <p>proposed a typeface that wears down as evidence gets weaker</p>
+      <p class="q">"The MIT study was controversial. Add notes on the side."</p>
+      <p>found the published critique and put it in the margin</p>
+      <p class="q">"It shouldn't be anti-AI. Just better collaboration."</p>
+      <p>rewrote the copy</p>
+    </div>
     <p data-ink>A study loses its <span class="stamp draft">draft</span> stamp only after a person checks it against the source.</p>
 
     <h2 class="sec">Contribute</h2>
@@ -44,8 +45,12 @@ const grades = [
   h2.sec { font-size: clamp(1.7rem, 4vw, 2.2rem); margin: 3rem 0 1rem; }
   dl { display: grid; grid-template-columns: 9rem 1fr; gap: 1.1rem 1rem; align-items: center; }
   dd { margin: 0; }
-  .exchanges { list-style: none; padding: 1rem 0; margin: 0 0 1.5rem; border-block: 1px dashed var(--faded); font-size: 0.95rem; line-height: 1.5; }
-  .exchanges li { display: grid; grid-template-columns: 4.5rem 1fr; padding: 0.3rem 0; }
-  .exchanges span { color: var(--faded); }
-  .exchanges li:nth-child(odd) span { color: var(--red); }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem 2rem; margin: 1.5rem 0 2rem; padding: 1rem 0; border-block: 1px dashed var(--faded); font-size: 1.1rem; line-height: 1.4; }
+  .cols p { margin: 0; }
+  .cols .h { padding-bottom: 0.6rem; border-bottom: 1px solid var(--rule, #d8c9a8); }
+  .cols h3 { font-size: 0.95rem; font-weight: 700; color: var(--red); margin: 0 0 0.2rem; }
+  .cols .h p { color: var(--faded); font-size: 1rem; }
+  .cols .ex { grid-column: 1 / -1; margin-top: 0.4rem; }
+  .cols .q { font-style: italic; }
+  @media (max-width: 560px) { .cols { grid-template-columns: 1fr; } .cols .h:nth-child(2) { order: 0; } }
 </style>
