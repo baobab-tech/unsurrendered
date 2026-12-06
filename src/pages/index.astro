@@ -18,7 +18,6 @@ const groups = themes
     <p class="intel" aria-hidden="true">intelligence</p>
     <p class="foot reveal"><span class="star">*</span> using AI without handing over your judgement.</p>
     <div id="origin" popover class="origin">
-      <p class="mono def">un·sur·ren·dered, <em>adj.</em></p>
       <p>From <strong>cognitive surrender</strong>: taking an AI's answer as your own without noticing you handed the thinking over.</p>
       <p class="mono src">term: Wharton researchers, 2026 · <a href="/evidence/wharton-cognitive-surrender">the study →</a></p>
     </div>
@@ -70,13 +69,13 @@ const groups = themes
   .ast:hover, .ast:focus-visible { color: var(--ink); }
   .foot { font: 1rem/1.4 var(--mono); color: var(--faded); margin: -0.4rem 0 1.6rem; }
   .star { color: var(--red); }
+  .origin p:first-child { margin-top: 0; }
   .origin {
     max-width: 24rem; margin: auto; padding: 1.4rem 1.6rem; border: 0; color: var(--ink);
     background: #fbf6e9; box-shadow: 0 14px 30px -14px rgba(60, 40, 10, 0.6); border-top: 3px solid var(--red);
     font-size: 1.15rem; line-height: 1.45;
   }
   .origin::backdrop { background: rgba(42, 33, 24, 0.15); }
-  .origin .def { color: var(--red); margin-top: 0; }
   .origin .src { color: var(--faded); margin-bottom: 0; }
   .reveal { opacity: 0; transition: opacity 1.2s; }
   :global(.ready) .reveal { opacity: 1; }
