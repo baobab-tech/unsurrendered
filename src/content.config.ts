@@ -69,4 +69,14 @@ const timeline = defineCollection({
   }),
 });
 
-export const collections = { studies, practices, tasks, timeline };
+const before = defineCollection({
+  loader: file('src/content/before.yaml'),
+  schema: z.object({
+    order: z.number(),
+    when: z.string(),
+    text: z.string(),
+    source: z.object({ label: z.string(), url: z.url() }),
+  }),
+});
+
+export const collections = { studies, practices, tasks, timeline, before };

@@ -9,6 +9,7 @@ const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', '
 
 const nuggets = (await getCollection('timeline')).sort((a, b) => a.data.date.localeCompare(b.data.date));
 const studies = await getCollection('studies');
+const before = (await getCollection('before')).sort((a, b) => a.data.order - b.data.order);
 const last = Math.max(...nuggets.map((n) => Number(n.data.date.slice(0, 4))), ...studies.map((s) => s.data.year));
 
 const years = Array.from({ length: last - FIRST + 1 }, (_, i) => FIRST + i)
@@ -28,11 +29,24 @@ const years = Array.from({ length: last - FIRST + 1 }, (_, i) => FIRST + i)
 <Base title="timeline" description="What AI could do, what people used it for, and what research found, from 2020 to now.">
   <div class="sheet head">
     <h1>How we got here</h1>
-    <p class="lede">What AI could do, what people used it for, and what research found about how we think with it. From 2020 to now.</p>
-    <p class="mono note"><a href="/about#method">method</a></p>
+    <p class="lede">What AI could do, what people used it for, and what research found about how we think with it. Older worries first, then 2020 to now.</p>
+    <p class="mono note"><a href="#2020">jump to the generative AI era ↓</a> · <a href="/about#method">method</a></p>
   </div>
 
   <div class="tl">
+    <section class="year before" id="before" aria-labelledby="ybefore">
+      <div class="yc"><h2 id="ybefore">Before</h2></div>
+      <div class="body">
+        <ol class="events">
+          {before.map((b) => (
+            <li class="rise">
+              <span class="mono when">{b.data.when}</span>
+              <span class="what">{b.data.text} <a class="mono src" href={b.data.source.url} rel="noopener">{b.data.source.label}</a></span>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
   {years.map((y) => (
     <section class="year" id={String(y.year)} aria-labelledby={`y${y.year}`}>
       <div class="yc"><h2 id={`y${y.year}`}>{y.year}</h2></div>
@@ -76,6 +90,8 @@ const years = Array.from({ length: last - FIRST + 1 }, (_, i) => FIRST + i)
   .events { list-style: none; padding: 0; margin: 0; }
   .events li { display: grid; grid-template-columns: 2.8rem 1fr; gap: 0.6rem; padding: 0.7rem 0; line-height: 1.4; }
   .when { color: var(--red); padding-top: 0.25rem; }
+  .before .events li { grid-template-columns: 5.5rem 1fr; }
+  @media (min-width: 60rem) { .before .yc h2 { font-size: 3.2rem; } }
   .stamp.fail { color: var(--red); font-size: 0.62rem; padding: 0.3em 0.45em 0.2em; margin-right: 0.5rem; vertical-align: 0.15em; transform: rotate(-6deg); }
   .effect .what { font-style: italic; }
   .src { color: var(--faded); white-space: nowrap; }

@@ -1,0 +1,49 @@
+# Before the generative AI era: older worries about handing thinking to tools,
+# some that came true and some that didn't. Sources in docs/research/pre-2020-offloading.md.
+- id: phaedrus
+  order: 1
+  when: c. 370 BCE
+  text: In Plato's Phaedrus, writing is said to breed forgetfulness and only the appearance of wisdom.
+  source: { label: 'Plato, Phaedrus 274c–275b', url: 'http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0174:text=Phaedrus:page=275' }
+
+- id: gesner
+  order: 2
+  when: '1545'
+  text: Conrad Gesner complains of a confusing and harmful abundance of books, and answers it with a catalogue of them.
+  source: { label: 'Blair 2003, Journal of the History of Ideas', url: 'https://doi.org/10.1353/jhi.2003.0014' }
+
+- id: bainbridge
+  order: 3
+  when: '1983'
+  text: "Ironies of automation: the more a system automates, the more it leaves people the hardest tasks, with the least practice."
+  source: { label: 'Bainbridge 1983, Automatica', url: 'https://doi.org/10.1016/0005-1098(83)90046-8' }
+
+- id: calculators
+  order: 4
+  when: '1986'
+  text: A review of 79 studies finds calculators did not erode basic maths skills, except possibly in Grade 4. A feared loss that mostly did not happen.
+  source: { label: 'Hembree & Dessart 1986', url: 'https://doi.org/10.5951/jresematheduc.17.2.0083' }
+
+- id: automation-bias
+  order: 5
+  when: '1999'
+  text: "Automation bias is named: people working with a decision aid miss problems the aid does not flag, and follow it when it is wrong."
+  source: { label: 'Skitka, Mosier & Burdick 1999', url: 'https://doi.org/10.1006/ijhc.1999.0252' }
+
+- id: google-effect
+  order: 6
+  when: '2011'
+  text: The "Google effect" study says we remember where to find facts rather than the facts. Its key experiment later fails to replicate.
+  source: { label: 'Sparrow et al. 2011, Science', url: 'https://doi.org/10.1126/science.1207745' }
+
+- id: pilots
+  order: 7
+  when: '2014'
+  text: Pilots used to autopilot keep their hand-flying skills, but lose the thinking parts of flying, like keeping track of where they are.
+  source: { label: 'Casner et al. 2014, Human Factors', url: 'https://doi.org/10.1177/0018720814535628' }
+
+- id: offloading-named
+  order: 8
+  when: '2016'
+  text: "\"Cognitive offloading\" is named as a field: using the body or the world to reduce the mental work a task needs."
+  source: { label: 'Risko & Gilbert 2016, Trends in Cognitive Sciences', url: 'https://doi.org/10.1016/j.tics.2016.07.002' }
