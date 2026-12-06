@@ -5,8 +5,8 @@ authors: "Bastani et al."
 institution: "University of Pennsylvania (Wharton)"
 year: 2025
 url: "https://doi.org/10.1073/pnas.2422633122"
-design: "Field RCT in Turkish high school maths classes"
-sample: "Nearly 1,000 students (exact count not confirmed)"
+design: "Field RCT in one Turkish high school, randomised by classroom, preregistered"
+sample: "Nearly 1,000 students in about 50 grade 9–11 maths classes (the paper gives no exact count)"
 peerReviewed: true
 strength: strong
 theme: learning
@@ -18,13 +18,15 @@ notes:
   - kind: limitation
     text: "The guardrailed GPT Tutor avoided most of the harm. The result is about an unrestricted chat interface, not AI tutoring in general."
   - kind: limitation
-    text: "Maths only, one country, a few class sessions. Long-term effects were not measured."
+    text: "Maths only, one school in one country, four class sessions. The authors say partner-school limits kept them to short-term outcomes."
+  - kind: limitation
+    text: "Run in autumn 2023 with GPT-4. The authors note that models and students' habits with AI have changed since."
 ---
 
 ## What they did
 
-Students in Turkish high school maths classes got either no AI, "GPT Base" (a standard ChatGPT-style GPT-4 interface), or "GPT Tutor" (GPT-4 with prompts that gave hints, not answers). They used it during practice sessions. Later they sat exams without any AI.
+At one large high school in Turkey, about 50 maths classes held four 90-minute review sessions in autumn 2023. Classes were randomly assigned to no AI, "GPT Base" (a standard ChatGPT-style GPT-4 interface) or "GPT Tutor" (GPT-4 prompted with the teacher's solution and hints, told not to give answers). Students used the AI only during the practice part of each session. Each session ended with a closed-book exam on similar problems.
 
 ## What they found
 
-During practice, grades rose 48% with GPT Base and 127% with GPT Tutor. On the later exam without AI, GPT Base students scored 17% lower than students who never had access. The authors say students used GPT Base as a crutch. GPT Tutor's safeguards largely removed this negative effect.
+On practice problems, grades were 48% higher with GPT Base and 127% higher with GPT Tutor than in the no-AI classes. On the closed-book exam, GPT Base students scored 17% lower than the no-AI group. GPT Tutor students scored about the same as the no-AI group. Chat logs suggest GPT Base students mostly asked for answers. Students misjudged their own learning. GPT Base students did not notice they did worse. GPT Tutor students thought they did better on the exam, though they did not.
