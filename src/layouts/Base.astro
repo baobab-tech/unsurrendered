@@ -1,7 +1,7 @@
 ---
 import '../styles/global.css';
 interface Props { title?: string; description?: string }
-const { title, description = 'Think with AI, not instead of it.' } = Astro.props;
+const { title, description = 'Using AI without handing over your judgement. Practices, a task map and the evidence.' } = Astro.props;
 const fullTitle = title ? `${title} — unsurrendered` : 'unsurrendered';
 const path = Astro.url.pathname;
 const canonical = new URL(path, Astro.site).href;
@@ -27,7 +27,7 @@ const nav = [['/practices', 'practices'], ['/map', 'task map'], ['/evidence', 'e
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="unsurrendered: think with AI, not instead of it." />
+    <meta property="og:image:alt" content="unsurrendered intelligence" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={fullTitle} />
     <meta name="twitter:description" content={description} />

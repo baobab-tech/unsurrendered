@@ -20,7 +20,6 @@ const tree = h('div', { width: 1200, height: 630, display: 'flex', flexDirection
     h('span', { fontFamily: 'Redaction 50' }, 'surrendered'),
     h('span', { color: red, fontSize: 80, marginLeft: 6 }, '*')),
   h('div', { display: 'flex', fontFamily: 'Redaction 50', fontSize: 58, marginTop: -6 }, 'intelligence'),
-  h('div', { display: 'flex', fontFamily: 'Redaction', fontSize: 40, fontStyle: 'italic', marginTop: 22 }, 'Think with AI, not instead of it.'),
   h('div', { display: 'flex', fontFamily: 'Courier Prime', fontSize: 24, color: faded, marginTop: 36 }, 'unsurrendered.org · practices · task map · evidence'),
 );
 

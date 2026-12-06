@@ -31,7 +31,7 @@ Questions worth asking often:
 
 ## Tone
 
-- Collaboration, not anti-AI. "Think with AI, not instead of it."
+- Collaboration, not anti-AI. No tagline: the title and its footnote carry the idea.
 - Short sentences, plain words. No hype, no verdict words (*key, important, powerful*).
 - Keep top-level pages simple. Put depth on subpages.
 
