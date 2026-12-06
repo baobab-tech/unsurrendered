@@ -52,4 +52,15 @@ The human rejected the first design for looking AI-made. Avoid defaults.
 - Content: `src/content/studies/*.md`, `src/content/practices/*.md`, `src/content/tasks.yaml`. Schema in `src/content.config.ts`.
 - Themes and task zones: `src/data/themes.ts`, `src/data/zones.ts`.
 - `pnpm dev`, `pnpm build`. `pnpm og` regenerates `public/og.png`.
-- `/llms.txt` is generated from the content. `robots.txt` allows AI crawlers on purpose.
+- `robots.txt` allows AI crawlers on purpose.
+
+## Keep `/llms.txt` current
+
+`/llms.txt` is built by `src/pages/llms.txt.ts`. Entries in existing collections (studies, practices, tasks, timeline, before) flow in on their own. The hand-written parts do not. After a content or structure change, check and update `llms.txt.ts` when you:
+
+- add, rename or remove a page, section or nav item
+- add a collection, a study theme, a task zone or a timeline kind
+- change what the site says about itself (title, description, intro copy, tone)
+- change licences, the repo address, or the method for rating evidence
+
+Then run `pnpm build` and read `dist/llms.txt` to confirm it says what the site now says.
