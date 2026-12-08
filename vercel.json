@@ -1,0 +1,38 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "routes": [
+    {
+      "src": "/",
+      "has": [{ "type": "header", "key": "accept", "value": "(.*)text/markdown(.*)" }],
+      "dest": "/index.md",
+      "headers": { "Content-Type": "text/markdown; charset=utf-8", "Vary": "Accept", "Link": "<https://unsurrendered.org/>; rel=\"canonical\"" }
+    },
+    {
+      "src": "/([^.]*[^./])/?",
+      "has": [{ "type": "header", "key": "accept", "value": "(.*)text/markdown(.*)" }],
+      "dest": "/$1.md",
+      "headers": { "Content-Type": "text/markdown; charset=utf-8", "Vary": "Accept", "Link": "<https://unsurrendered.org/$1>; rel=\"canonical\"" }
+    },
+    {
+      "src": "/index\\.md",
+      "headers": { "Content-Type": "text/markdown; charset=utf-8", "Link": "<https://unsurrendered.org/>; rel=\"canonical\"" },
+      "continue": true
+    },
+    {
+      "src": "/((?!index\\.md$)[^.]+)\\.md",
+      "headers": { "Content-Type": "text/markdown; charset=utf-8", "Link": "<https://unsurrendered.org/$1>; rel=\"canonical\"" },
+      "continue": true
+    },
+    {
+      "src": "/",
+      "headers": { "Vary": "Accept", "Link": "</index.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"" },
+      "continue": true
+    },
+    {
+      "src": "/([^.]*[^./])/?",
+      "headers": { "Vary": "Accept", "Link": "</$1.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"" },
+      "continue": true
+    },
+    { "handle": "filesystem" }
+  ]
+}

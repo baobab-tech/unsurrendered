@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import { execSync } from 'node:child_process';
+import { mdPath } from '../lib/agent-md.mjs';
 interface Props { title?: string; description?: string }
 const { title, description = 'Using AI without handing over your judgement. Practices, a task map and the evidence.' } = Astro.props;
 const fullTitle = title ? `${title} — unsurrendered` : 'unsurrendered';
@@ -22,7 +23,8 @@ const nav = [['/practices', 'practices'], ['/map', 'task map'], ['/evidence', 'e
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     <link rel="sitemap" href="/sitemap-index.xml" />
-    <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt" />
+    <link rel="alternate" type="text/markdown" href={mdPath(path)} title="Markdown version" />
+    <link rel="describedby" type="text/plain" href="/llms.txt" title="llms.txt" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="unsurrendered" />
     <meta property="og:title" content={fullTitle} />
