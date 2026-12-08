@@ -2,7 +2,7 @@
 
 This is the working method behind the evidence base, the timeline and the task map. Use it to add studies, check existing ones, or pick up the open questions at the end.
 
-State on 8 December 2026: 61 studies (none yet marked `reviewed: true`), 32 timeline entries plus 8 before 2020, 21 task map entries, 6 practices.
+State on 8 December 2026: 67 studies (none marked `reviewed: true`; all but 2 marked `aiChecked`), 32 timeline entries plus 8 before 2020, 21 task map entries, 7 practices.
 
 ## Principles
 
@@ -104,7 +104,7 @@ Pre-2020 background and its sources: [`pre-2020-offloading.md`](pre-2020-offload
 ## Task map and practices
 
 - The task map (`src/content/tasks.yaml`) sorts tasks by two questions: how easy is the AI's output to check, and is it a skill you want to keep. Each task links to supporting studies with `evidence: [slug, ...]`.
-- Practices (`src/content/practices/`) must each rest on named studies. When the evidence shifts, revise the practice. In late 2026 the set was rewritten to cover agents, sycophancy and ambient AI, and to use examples beyond coding.
+- Practices (`src/content/practices/`) must each rest on named studies. When the evidence shifts, revise the practice. In late 2026 the set was rewritten to cover agents, sycophancy and ambient AI, and to use examples beyond coding. In December 2026 it was revised after the verification pass, and a practice on novices versus experts was added.
 
 ## Open items
 
