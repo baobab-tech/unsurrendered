@@ -42,18 +42,18 @@
   kind: understand
   offload: "Reading the summary of a report instead of the report."
   aiGood: "Main points of clear, long text."
-  aiWeak: "Drops caveats, minority views and the one line that matters to you."
-  check: "Read the sections behind any point you will act on."
-  evidence: [melumad-llm-vs-search-depth-2025, barcaui-chatgpt-cognitive-crutch-2025]
+  aiWeak: "Drops caveats, minority views and the one line that matters to you. Numbers are less reliable than text."
+  check: "Read the sections behind any point you will act on, and every figure you will use."
+  evidence: [melumad-llm-vs-search-depth-2025, barcaui-chatgpt-cognitive-crutch-2025, kataoka-gpt-data-extraction-2025]
 - id: find-sources
   name: Find sources on a topic
   zone: hand-over-and-check
   kind: find
   offload: "Asking for 'studies that show X'."
-  aiGood: "Pointing to well-known work and search terms."
-  aiWeak: "Invented citations; finds what you asked for, not what is true."
+  aiGood: "Pointing to well-known work and search terms. Set up as a careful search workflow, it missed fewer studies than trained reviewers."
+  aiWeak: "A chatbot answering from memory invents citations. Finds what you asked for, not what is true."
   check: "Every citation exists and says what is claimed. Ask for studies that show the opposite too."
-  evidence: [steyvers-llm-calibration-gap-2025]
+  evidence: [chelli-llm-hallucinated-references-2024, cao-llm-systematic-review-automation-2025, steyvers-llm-calibration-gap-2025]
 - id: translate-formal
   name: Translate a formal document
   zone: hand-over-and-check
@@ -69,8 +69,8 @@
   offload: "Asking about a symptom, a tax rule, a legal right."
   aiGood: "A clear general explanation and the right questions to ask."
   aiWeak: "Your specifics, local rules, recent changes. Sounds equally sure when wrong."
-  check: "With a professional or an official source before acting."
-  evidence: [qazi-physician-llm-automation-bias-2025, steyvers-llm-calibration-gap-2025]
+  check: "Ask how sure it is and why. Then check with a professional or an official source before acting."
+  evidence: [qazi-physician-llm-automation-bias-2025, qazi-physician-nudges-automation-bias-2026, steyvers-llm-calibration-gap-2025]
 - id: learn-code
   name: Code in a language you are learning
   zone: think-first
@@ -80,7 +80,17 @@
   aiWeak: "Nothing. The risk is that you skip the learning."
   check: "That you can explain the code line by line."
   keep: "The struggle is where the skill forms."
-  evidence: [anthropic-coding-skills, prather-widening-gap-2024, kazemitabaar-code-engagement-techniques-2025]
+  evidence: [anthropic-coding-skills, lehmann-llms-harm-learning-2025, prather-widening-gap-2024, kazemitabaar-code-engagement-techniques-2025]
+- id: study
+  name: Study for an exam or learn a subject
+  zone: think-first
+  kind: understand
+  offload: "Having AI do the homework or answer the practice questions."
+  aiGood: "Explaining a step, quizzing you, giving hints when it is set up as a tutor."
+  aiWeak: "Nothing. Practice scores go up while the learning does not."
+  check: "Whether you can do it with the AI closed."
+  keep: "The practice. Exams, and the work after them, come without AI."
+  evidence: [bastani-gpt-tutor-2025, stromberg-ai-learning-penalty-2026, barcaui-chatgpt-cognitive-crutch-2025, li-instructor-ai-19-universities-2026]
 - id: debug
   name: Debug a problem
   zone: think-first
@@ -90,7 +100,7 @@
   aiWeak: "Root causes in your specific system; fixes that hide symptoms."
   check: "You know why the fix works."
   keep: "Your hypothesis, written down before you ask."
-  evidence: [metr-experienced-devs-slowdown-2025, metr-uplift-update-2026]
+  evidence: [anthropic-coding-skills, metr-experienced-devs-slowdown-2025]
 - id: analyse-data
   name: Analyse a dataset
   zone: think-first
@@ -120,17 +130,17 @@
   aiWeak: "Everyone who asks gets similar ideas."
   check: "Which ideas you had before asking."
   keep: "Your own list, made first."
-  evidence: [doshi-hauser-creativity-diversity-2024, meincke-idea-diversity-2025]
+  evidence: [zhou-creative-scar-2026, doshi-hauser-creativity-diversity-2024, meincke-idea-diversity-2025]
 - id: decide-option
   name: Choose between options
   zone: keep-it
   kind: decide
   offload: "Asking which job, supplier or plan to pick."
   aiGood: "Listing factors you missed; arguing each side."
-  aiWeak: "Your values, constraints and context. Tends to agree with how you framed it."
+  aiWeak: "Your values, constraints and context. It often agrees with you; even so, its advice can quietly move you."
   check: "You can state why, in your own words."
   keep: "The decision and its reasons."
-  evidence: [wharton-cognitive-surrender, bucinca-cognitive-forcing-2021, rathje-sycophantic-ai-extremity-2025]
+  evidence: [wharton-cognitive-surrender, bucinca-cognitive-forcing-2021, conlon-schwardmann-sycophancy-decisions-2026, cheng-sycophantic-ai-prosocial-2026]
 - id: judge-people
   name: Judge people
   zone: keep-it
@@ -150,6 +160,16 @@
   check: "It sounds like you."
   keep: "The words. The effort is part of the message."
   evidence: [cheng-sycophantic-ai-prosocial-2026]
+- id: suggestions
+  name: Write with suggestions on
+  zone: keep-it
+  kind: create
+  offload: "Accepting the next words your email, document or phone suggests as you type."
+  aiGood: "Saving keystrokes on routine replies."
+  aiWeak: "Suggestions lean one way and you take on their view without noticing. They also pull you toward a standard, often Western, style."
+  check: "Would you have written this sentence yourself?"
+  keep: "Your opinion and your voice. Turn suggestions off where they matter."
+  evidence: [williams-ceci-biased-autocomplete-attitudes-2026, agarwal-western-homogenization-2025]
 - id: frame-problem
   name: Decide what problem to work on
   zone: keep-it
@@ -168,7 +188,7 @@
   aiGood: "A second read that may catch what you missed."
   aiWeak: "Edge cases; it pulls experts toward its errors too."
   check: "You reached a view before you saw the AI's."
-  keep: "Your expertise. It stays sharp only with use."
+  keep: "Your judgement. Most of all while you are still building it."
   evidence: [dratsch-mammography-automation-bias-2023, autor-patent-lawyers-expertise-2026, colonoscopy-deskilling]
 - id: search
   name: Search for information
@@ -187,7 +207,7 @@
   aiGood: "Many steps, quickly, without getting bored."
   aiWeak: "Silent mistakes that look fine. Small error rates compound over many steps. People reviewing agent work miss many and feel sure about the rest."
   check: "The plan before it runs; the one result that would hurt if wrong, after."
-  evidence: [dissanayake-looks-fine-agent-oversight-2026, duma-human-review-ai-prs-2026, chen-oversight-computer-use-agents-2026]
+  evidence: [dissanayake-looks-fine-agent-oversight-2026, duma-human-review-ai-prs-2026, chen-oversight-computer-use-agents-2026, hamza-agents-developer-habits-2026]
 - id: personal-advice
   name: Get advice on a relationship or conflict
   zone: keep-it
