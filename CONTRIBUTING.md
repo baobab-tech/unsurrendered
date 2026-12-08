@@ -11,6 +11,8 @@ Thanks for helping. The most useful contributions are corrections to existing st
 
 ## Rules for evidence
 
+The full method, including how studies are found and checked and what is still open, is in [`docs/research/README.md`](docs/research/README.md).
+
 - Use the primary source: the paper, preprint, DOI or working paper. Press coverage is a lead, not a source.
 - Never estimate a number. If the source does not give it, write `not confirmed`.
 - Rate it honestly (see the table in the [README](README.md#how-the-evidence-works)). Preprints are `preliminary`.

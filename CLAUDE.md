@@ -22,6 +22,8 @@ Questions worth asking often:
 
 ## Evidence rules
 
+The full research method, reusable agent briefs and the open items list are in [`docs/research/README.md`](docs/research/README.md). Read it before adding or checking studies, and update its open items when you close or find one.
+
 - Never set `reviewed: true` on a study. Only a person does that, after checking it against the source.
 - Open the primary source (DOI, arXiv, journal, SSRN) before writing an entry. Press coverage is a lead, not a source.
 - Never invent a number. If a sample size or figure can't be confirmed, write "not confirmed".

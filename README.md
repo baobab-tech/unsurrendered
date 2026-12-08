@@ -57,7 +57,7 @@ Pushes to `main` deploy to unsurrendered.org on Vercel.
 | `src/content.config.ts` | schemas for all of the above |
 | `src/data/` | theme and task-zone labels |
 | `src/pages/llms.txt.ts` | `/llms.txt`, generated from the content |
-| `docs/research/` | research notes behind the content |
+| `docs/research/` | the research method ([README](docs/research/README.md)), open items and background notes |
 
 ## Related research
 
