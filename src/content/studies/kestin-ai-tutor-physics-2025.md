@@ -17,9 +17,10 @@ stance: benefit
 domain: [learning, education]
 finding: "Students learned more, in less time, from a carefully designed AI tutor than from an in-class active learning lesson."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
-    text: "The tutor was built on teaching best practice, with expert-written prompts and pre-written answers. The authors say these conditions may not be easy to reproduce. It is not a test of plain ChatGPT."
+    text: "The tutor was built on teaching best practice, with expert-written prompts and pre-written answers. The authors say the gains may depend on these conditions. It is not a test of plain ChatGPT."
   - kind: limitation
     text: "Two lessons in one Harvard course. Tests carried no grade, and long-term retention was not measured."
   - kind: limitation

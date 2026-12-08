@@ -116,7 +116,7 @@ Partly checked: details came from abstracts, preprints or secondary sources beca
 - `meincke-idea-diversity-2025`: checked against the preprint; per-study sample sizes not given.
 - `zhou-creative-scar-2026`: checked against the 2024 preprint, not the 2026 journal version.
 - `schwarcz-ai-lawyering-rct-2025`: journal sample not checked (working paper used).
-- `kestin-ai-tutor-physics-2025`, `qazi-physician-llm-automation-bias-2025`: full text blocked.
+- `qazi-physician-llm-automation-bias-2025`: full text blocked.
 - `sparrow-google-effects-memory-2011`: per-experiment samples are in the supplement.
 - `oneill-ai-education-meta-analyses-audit-2026`: abstract and record read; selection method not confirmed.
 
