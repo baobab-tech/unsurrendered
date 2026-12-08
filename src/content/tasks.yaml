@@ -33,7 +33,7 @@
   offload: "Asking the year of an event instead of recalling it."
   aiGood: "Well-known facts."
   aiWeak: "Recent, local or niche facts."
-  check: "A source, if it matters."
+  check: "A source, if you will rely on it."
   keep: "Facts you use daily are worth remembering: they are what you think with."
   evidence: [sparrow-google-effects-memory-2011, fisher-internet-inflates-knowledge-2015]
 - id: summarise
@@ -42,7 +42,7 @@
   kind: understand
   offload: "Reading the summary of a report instead of the report."
   aiGood: "Main points of clear, long text."
-  aiWeak: "Drops caveats, minority views and the one line that matters to you. Numbers are less reliable than text."
+  aiWeak: "Drops caveats, minority views and the one line you needed. Numbers are less reliable than text."
   check: "Read the sections behind any point you will act on, and every figure you will use."
   evidence: [melumad-llm-vs-search-depth-2025, barcaui-chatgpt-cognitive-crutch-2025, kataoka-gpt-data-extraction-2025]
 - id: find-sources
@@ -168,7 +168,7 @@
   aiGood: "Saving keystrokes on routine replies."
   aiWeak: "Suggestions lean one way and you take on their view without noticing. They also pull you toward a standard, often Western, style."
   check: "Would you have written this sentence yourself?"
-  keep: "Your opinion and your voice. Turn suggestions off where they matter."
+  keep: "Your opinion and your voice. Turn suggestions off where you want to think."
   evidence: [williams-ceci-biased-autocomplete-attitudes-2026, agarwal-western-homogenization-2025]
 - id: frame-problem
   name: Decide what problem to work on
@@ -176,7 +176,7 @@
   kind: create
   offload: "Asking AI what you should focus on this quarter."
   aiGood: "Questioning your assumptions."
-  aiWeak: "Your stakes, your organisation, what matters to you."
+  aiWeak: "Your stakes, your organisation, what you care about."
   check: "Whose priorities these are."
   keep: "The framing. Everything downstream depends on it."
   evidence: [otis-kenya-entrepreneurs-ai-mentor-2026]

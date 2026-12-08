@@ -36,6 +36,7 @@ The full research method, reusable agent briefs and the open items list are in [
 
 - Collaboration, not anti-AI. No tagline: the title and its footnote carry the idea.
 - Short sentences, plain words. No hype, no verdict words (*key, important, powerful*).
+- No AI-tell words or phrases: *matters / what matters / that matters, delve, crucial, pivotal, underscore, showcase, intricate, vibrant, meticulous, foster, leverage, multifaceted*. Check new copy against [Wikipedia: Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing).
 - Keep top-level pages simple. Put depth on subpages.
 
 ## Design rules
