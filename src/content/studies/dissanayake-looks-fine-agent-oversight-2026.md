@@ -14,6 +14,7 @@ stance: harm
 domain: [coding]
 finding: "People supervising a coding agent missed most silent defects while rating their confidence high; a visible failure just before seemed to make them more careful."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "arXiv preprint (October 2026), not yet peer reviewed. Short Python tasks with seeded defects and a small, young sample."

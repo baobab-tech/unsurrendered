@@ -15,6 +15,7 @@ theme: judgement
 stance: harm
 finding: "When people chose to ask the AI, they followed its wrong answers about 80% of the time, and their confidence rose."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "Working paper on SSRN, not yet peer reviewed. Tasks were short Cognitive Reflection Test puzzles, not real work decisions."

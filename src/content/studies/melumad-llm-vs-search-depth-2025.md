@@ -17,6 +17,7 @@ stance: harm
 domain: [learning]
 finding: "People who learned a topic from an AI summary felt they learned less and wrote thinner, more generic advice than people who used web links."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "Several outcomes are self-reports of how much people felt they learned. Some differences, such as the number of facts cited, were not significant in every experiment."

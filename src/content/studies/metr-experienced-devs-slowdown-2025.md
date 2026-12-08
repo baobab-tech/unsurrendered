@@ -17,6 +17,7 @@ stance: harm
 domain: [coding, work]
 finding: "Experienced developers took 19% longer with AI tools, yet believed afterwards that AI had made them about 20% faster."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "Preprint with 16 developers working on large, mature projects they knew well. Measures time, not skill or learning."

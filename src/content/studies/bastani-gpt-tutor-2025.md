@@ -17,6 +17,7 @@ stance: mixed
 domain: [learning, education]
 finding: "Plain ChatGPT boosted practice scores but students did worse on exams once it was removed; a tutor-style version largely avoided the harm."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "The guardrailed GPT Tutor avoided most of the harm. The result is about an unrestricted chat interface, not AI tutoring in general."

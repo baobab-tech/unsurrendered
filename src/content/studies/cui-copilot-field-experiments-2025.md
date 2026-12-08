@@ -18,6 +18,7 @@ domain: [coding, work]
 finding: "Developers who used an AI coding assistant completed about 26% more tasks, with newer developers gaining most."
 conflicts: "Some authors work at Microsoft, which owns GitHub Copilot."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "Counts completed tasks (pull requests), not code quality or lasting skill. Each experiment alone was noisy; the 26% is a pooled estimate with a wide margin (standard error 10 points)."

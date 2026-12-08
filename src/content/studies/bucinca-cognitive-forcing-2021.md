@@ -16,6 +16,7 @@ stance: mixed
 domain: [decisions]
 finding: "Making people commit to an answer, wait, or ask for the AI's advice cut overreliance on a key step of wrong AI suggestions, though not clearly on the final answer, and people tended to like these designs less."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "Overreliance dropped but did not disappear, and overall team accuracy did not improve significantly over simple explanations."

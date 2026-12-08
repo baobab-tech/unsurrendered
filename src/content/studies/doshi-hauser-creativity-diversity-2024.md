@@ -17,6 +17,7 @@ stance: mixed
 domain: [creativity, writing]
 finding: "Story ideas from GPT-4 made individual stories rated more creative, but the stories became more similar to each other."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "Eight-sentence stories written by online participants, with one fixed GPT-4 prompt. Writers chose whether to ask for ideas."

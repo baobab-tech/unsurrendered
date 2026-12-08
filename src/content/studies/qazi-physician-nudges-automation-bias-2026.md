@@ -17,6 +17,7 @@ stance: benefit
 domain: [medicine, decisions]
 finding: "When ChatGPT advice came with its benchmark accuracy and a traffic-light confidence signal from three other AIs, AI-trained doctors scored 7.6 percentage points higher on diagnostic reasoning."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "medRxiv preprint, not yet peer reviewed (version 2, 5 June 2026, read in full text). Written case vignettes, one 75-minute session, and errors planted in three of six cases. Does not show whether the effect lasts or doctors get used to the cues."
@@ -36,4 +37,4 @@ Doctors diagnosed six written case vignettes in 75 minutes. For each, they could
 
 ## What they found
 
-Mean diagnostic reasoning score per case was 82.8% with the cues and 75.6% without, an adjusted gap of 7.6 percentage points (95% CI 1.4 to 13.9). Top-choice diagnosis accuracy was 79.5% against 69.1% (adjusted gap 10.9 points). Doctors opened the AI advice in about 92% of cases in both groups. Doctors with the cues spent about 52 seconds longer per case, not a significant difference.
+Mean diagnostic reasoning score per case was 82.8% with the cues and 75.6% without, an adjusted gap of 7.6 percentage points (95% CI 1.4 to 13.9). Top-choice diagnosis accuracy was 79.5% against 69.1% (adjusted gap 10.9 points). Doctors opened the AI advice in 92% of cases with the cues and 94% without, not a significant difference. Doctors with the cues spent about 52 seconds longer per case, not a significant difference.

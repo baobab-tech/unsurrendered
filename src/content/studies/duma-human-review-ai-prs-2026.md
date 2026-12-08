@@ -16,6 +16,7 @@ stance: harm
 domain: [coding, work]
 finding: "Most agent-written pull requests had no recorded review, and those reviewed were mostly reviewed by other AI agents rather than humans."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "Descriptive only: it counts recorded reviews, not review quality, and can miss silent approvals. Accepted at EASE 2026."

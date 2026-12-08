@@ -18,6 +18,7 @@ domain: [writing, work]
 finding: "An assumptions prompt led to less overreliance than a what-if prompt, but not clearly less than no prompt, and it did not add mental effort."
 conflicts: "Three of four authors work at Microsoft Research."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "Preprint (arXiv, January 2026), not yet peer reviewed."

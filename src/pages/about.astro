@@ -17,7 +17,8 @@ const grades = [
         <><dt><span class={`stamp ${k}`}>{k}</span></dt><dd style={`font-family:'${font}'`}>{d}</dd></>
       ))}
       <dt><span class="stamp dated">may be dated</span></dt><dd>the finding is about what the AI could do, and the data is more than a year old; look for newer work. Findings about how people behave are not marked.</dd>
-      <dt><span class="stamp draft">draft</span></dt><dd>not yet checked against the source by a person</dd>
+      <dt><span class="stamp checked">AI-checked</span></dt><dd>checked field by field against the source by AI; a person decided every judgement call (<a href="#checking">how</a>)</dd>
+      <dt><span class="stamp draft">draft</span></dt><dd>not yet checked against the source</dd>
     </dl>
     <h2 id="made" class="sec">How this site was made</h2>
     <p data-ink>With AI. A person and Claude, an AI model by Anthropic, built it together.</p>
@@ -32,7 +33,18 @@ const grades = [
       <p class="q">"It shouldn't be anti-AI. Just better collaboration."</p>
       <p>rewrote the copy</p>
     </div>
-    <p data-ink>A study loses its <span class="stamp draft">draft</span> stamp only after a person checks it against the source.</p>
+
+    <h2 id="checking" class="sec">How studies are checked</h2>
+    <p data-ink>With AI, in small pieces, and a person makes the calls.</p>
+    <ol class="steps">
+      <li>Claude Opus, an AI model by Anthropic, hands each study to its own sub-agent. One study per agent keeps each check small enough to do carefully.</li>
+      <li>The sub-agent opens the primary source: the paper, preprint or working paper, not press coverage. It checks every field against it: authors, sample after exclusions, each figure, the finding, the notes.</li>
+      <li>It fixes only errors it can confirm in the source. It never invents a number: what it cannot confirm says "not confirmed".</li>
+      <li>Anything that changes what a study claims, such as its strength, its stance or the meaning of its finding, goes to the editor with the source figures and two or three options. The editor decides.</li>
+      <li>The agent that finds a study is never the only one that checks it. Where no agent could open the full text, the study keeps its <span class="stamp draft">draft</span> stamp.</li>
+    </ol>
+    <p class="small">In December 2026 this checked 61 studies and raised 52 questions. The editor decided the questions that changed a finding one by one and accepted the AI's recommendation on the rest. Every question, option and decision is in the <a href="https://github.com/baobab-tech/unsurrendered/blob/main/docs/research/verification-2026-12-08.md" rel="noopener">verification record</a>.</p>
+    <p class="small">A study loses all stamps only after a person also checks it against the source.</p>
 
     <h2 id="related" class="sec">Related research</h2>
     <p data-ink>Two other open evidence bases from Baobab Tech, built the same way, one source at a time:</p>
@@ -53,6 +65,8 @@ const grades = [
   h2.sec { font-size: clamp(1.7rem, 4vw, 2.2rem); margin: 3rem 0 1rem; }
   dl { display: grid; grid-template-columns: 9rem 1fr; gap: 1.1rem 1rem; align-items: center; }
   dd { margin: 0; }
+  .steps { padding-left: 1.4rem; font-size: 1.15rem; line-height: 1.5; }
+  .steps li { margin-bottom: 0.7rem; }
   .related { padding-left: 1.2rem; font-size: 1.15rem; }
   .related li { margin-bottom: 0.7rem; }
   .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem 2rem; margin: 1.5rem 0 2rem; padding: 1rem 0; border-block: 1px dashed var(--faded); font-size: 1.1rem; line-height: 1.4; }

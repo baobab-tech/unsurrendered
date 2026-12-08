@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import CheckStamp from '../../components/CheckStamp.astro';
 import { getCollection, render } from 'astro:content';
 import { isDated, newerWork, capabilitiesSince, agesLabel, dataLabel } from '../../data/dated';
 export async function getStaticPaths() {
@@ -19,7 +20,7 @@ const practices = (await getCollection('practices')).filter((p) => p.data.eviden
 <Base title={d.shortTitle} description={d.finding}>
   <div class="spread">
   <article>
-    <div class="stamps"><span class={`stamp ${d.strength}`}>{d.strength}</span>{dated && <span class="stamp dated">may be dated</span>}{!d.reviewed && <span class="stamp draft">draft — unchecked</span>}</div>
+    <div class="stamps"><span class={`stamp ${d.strength}`}>{d.strength}</span>{dated && <span class="stamp dated">may be dated</span>}<CheckStamp study={study} /></div>
     <h1>{d.shortTitle}</h1>
     <p class={`lede g-${d.strength}`} data-ink={d.strength}>{d.finding}</p>
     {dated && (

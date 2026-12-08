@@ -17,6 +17,7 @@ stance: benefit
 domain: [learning, writing, education]
 finding: "Students who could use ChatGPT while studying and writing scored higher on later tests without AI, but the gain shrank after a week."
 reviewed: false
+aiChecked: "2026-12"
 versions:
   - label: "v2"
     date: "2026-10"

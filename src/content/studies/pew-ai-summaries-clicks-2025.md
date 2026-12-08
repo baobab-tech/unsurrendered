@@ -17,6 +17,7 @@ stance: harm
 domain: [learning]
 finding: "People clicked a search result on 8% of visits when an AI summary appeared, versus 15% without one, and rarely clicked the summary's sources."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "Observational: searches that trigger summaries differ from those that do not, so this does not prove cause. Google only, one month."

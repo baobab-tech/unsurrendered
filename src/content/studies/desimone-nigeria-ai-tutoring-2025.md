@@ -18,6 +18,7 @@ domain: [learning, education]
 finding: "Six weeks of teacher-guided after-school sessions with GPT-4 raised English scores in Nigerian secondary schools."
 conflicts: "All six authors are World Bank staff, evaluating a programme the World Bank piloted."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "World Bank working paper, not yet peer reviewed. Teachers guided the sessions and the prompts, so this is a structured use of AI, not open access."

@@ -16,6 +16,7 @@ stance: benefit
 domain: [coding, learning]
 finding: "Having learners say what each step should do before the AI reveals the code helped them judge their own skill more accurately."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "Small samples from one course; participants were intermediate programming students, not complete novices. In study 1 the learning gain for the best technique did not reach statistical significance (p = .058); the authors say the study was underpowered."

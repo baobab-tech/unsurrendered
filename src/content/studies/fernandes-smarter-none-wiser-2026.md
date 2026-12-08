@@ -16,6 +16,7 @@ stance: mixed
 domain: [decisions]
 finding: "AI raised people's scores on reasoning problems but did not make them any better at judging those scores, and AI-literate users judged themselves least accurately."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "In Study 1 the performance gain is compared with a historical norm group, not a no-AI group; Study 2 added an unaided control group. LSAT logic problems only."

@@ -18,6 +18,7 @@ domain: [work, decisions]
 finding: "AI improved patent drafts; after three months, senior lawyers who used it judged better without AI, but junior lawyers did not."
 conflicts: "Funded by Google, which built the AI tool. Six of seven authors work at Google."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "NBER working paper (preprint), not yet peer reviewed. Small groups, especially juniors, and one profession."

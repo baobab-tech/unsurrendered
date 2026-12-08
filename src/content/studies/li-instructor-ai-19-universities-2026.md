@@ -17,6 +17,7 @@ stance: benefit
 domain: [learning, education]
 finding: "AI tools that instructors designed for their own courses raised scores on proctored, in-person exams taken without AI."
 reviewed: false
+aiChecked: "2026-12"
 conflicts: "Most co-authors are the participating instructors, who designed the tools and supplied and de-identified their own class data. The AI platform was co-developed with Google's Rapid Innovation Team. Authors declare no competing interests."
 notes:
   - kind: limitation

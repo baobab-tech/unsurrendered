@@ -17,6 +17,7 @@ stance: benefit
 domain: [work, writing]
 finding: "Both AI tools made law students' work faster and better on most tasks; the reasoning model also added some made-up citations."
 reviewed: false
+aiChecked: "2026-12"
 conflicts: "OpenAI and VLex (maker of Vincent AI) gave free access to their tools but no funding, per the working paper. A VLex vice president led the Vincent AI training for participants."
 notes:
   - kind: limitation

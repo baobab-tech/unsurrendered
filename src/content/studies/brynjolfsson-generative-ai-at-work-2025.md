@@ -17,6 +17,7 @@ stance: benefit
 domain: [work]
 finding: "An AI assistant raised issues resolved per hour by 15%, mostly for newer and less-skilled agents; top agents saw slight quality drops."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "Single company, not a randomized trial. The rollout timing is used as the comparison."

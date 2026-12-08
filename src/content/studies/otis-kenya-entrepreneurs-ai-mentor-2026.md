@@ -18,6 +18,7 @@ domain: [work, decisions]
 finding: "An AI business mentor had no average effect: strong businesses gained, while weaker ones did worse."
 conflicts: "An earlier working-paper version lists Microsoft, OpenAI's main investor, as a funder. The published Management Science version does not."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "The split by baseline performance was pre-registered, but the per-group figures come from subsample analyses. Reported figures vary by version: high performers gained about 15%, low performers lost about 8–10%."

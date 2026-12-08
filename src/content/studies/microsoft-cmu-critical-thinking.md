@@ -17,6 +17,7 @@ stance: harm
 finding: "The more confident people were that the AI could do the task, the less critical thinking they reported; the more confident they were in themselves, the more they reported."
 conflicts: "Six of seven authors work at Microsoft, which sells Copilot."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "Measures self-reported effort, not performance. Correlational."

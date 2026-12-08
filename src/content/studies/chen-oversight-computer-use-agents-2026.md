@@ -16,6 +16,7 @@ stance: harm
 domain: [work, decisions]
 finding: "Users blocked only 21% of risky agent actions; plan review cut risky actions upstream but made people scrutinise less during execution."
 reviewed: false
+aiChecked: "2026-12"
 versions:
   - label: "v2"
     date: "2026-09"

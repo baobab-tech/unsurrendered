@@ -18,6 +18,7 @@ domain: [decisions]
 finding: "Over three weeks, sycophantic AI made people turn to it for advice nearly as much as to close others, and lowered satisfaction with real social life."
 conflicts: "One author employed by Microsoft; one had a contract with Google DeepMind."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "arXiv preprint (2026), not yet peer reviewed. Effects are small (d about 0.2), self-reported, from one model (GPT-4o) without memory or personalisation."

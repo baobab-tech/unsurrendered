@@ -17,6 +17,7 @@ stance: mixed
 domain: [learning, coding, education]
 finding: "LLMs had no overall effect on learning; asking for explanations helped, asking for solutions hurt understanding."
 reviewed: false
+aiChecked: "2026-12"
 versions:
   - label: "arXiv v2"
     date: "2025-03"

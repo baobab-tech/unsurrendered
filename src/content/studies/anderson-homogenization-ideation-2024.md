@@ -17,6 +17,7 @@ stance: mixed
 domain: [creativity]
 finding: "ChatGPT users produced more ideas, but ideas across different users were more alike, and users felt less ownership of them."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "Small sample of 33. The comparison was a card-based creativity aid, not people working alone. Used ChatGPT 3.5 and did not rate idea quality. The narrowing showed at group level only: each person's own ideas were not more alike with ChatGPT."

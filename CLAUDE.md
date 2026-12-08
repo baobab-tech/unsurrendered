@@ -25,6 +25,7 @@ Questions worth asking often:
 The full research method, reusable agent briefs and the open items list are in [`docs/research/README.md`](docs/research/README.md). Read it before adding or checking studies, and update its open items when you close or find one.
 
 - Never set `reviewed: true` on a study. Only a person does that, after checking it against the source.
+- `aiChecked: "YYYY-MM"` records an AI verification pass. Set it only when an agent that did not write the entry checked every field against the full source, and a person decided any change to strength, stance or meaning. Method: About page, `#checking`.
 - Open the primary source (DOI, arXiv, journal, SSRN) before writing an entry. Press coverage is a lead, not a source.
 - Never invent a number. If a sample size or figure can't be confirmed, write "not confirmed".
 - Rate honestly with `strength`. Preprints are `preliminary`. Add `challenge` notes for published critiques and failed replications.

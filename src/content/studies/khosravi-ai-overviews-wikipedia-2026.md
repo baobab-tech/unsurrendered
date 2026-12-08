@@ -17,6 +17,7 @@ stance: harm
 domain: [learning]
 finding: "Default AI Overviews cut search traffic to English Wikipedia articles by about 5%, compared with the same articles in German and French."
 reviewed: false
+aiChecked: "2026-12"
 versions:
   - label: "v7"
     date: "2026-10"

@@ -16,6 +16,7 @@ stance: harm
 domain: [learning]
 finding: "After searching the web for answers, people rated their own knowledge higher, even on topics they had not searched."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: update
     text: "An independent experiment with 166 participants replicated the effect. It also found that giving people a clear standard for a good explanation made their self-ratings more accurate."

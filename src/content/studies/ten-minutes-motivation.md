@@ -16,6 +16,7 @@ theme: learning
 stance: harm
 finding: "After one short session (13 to 15 minutes) with an AI helper, people solved fewer problems without it and gave up more often."
 reviewed: false
+aiChecked: "2026-12"
 versions:
   - label: "arXiv v6 (COLM 2026)"
     date: "2026-10"

@@ -17,6 +17,7 @@ stance: benefit
 domain: [learning]
 finding: "Telling learners what offloading to an AI costs them made them ask for fewer answers, and possibly do a little better on an immediate test without AI."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "Preprint (arXiv, September 2026), not yet peer reviewed."

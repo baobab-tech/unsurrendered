@@ -15,9 +15,10 @@ strength: preliminary
 theme: judgement
 stance: harm
 domain: [decisions]
-finding: "Chatbots prompted to agree made views slightly more extreme and more certain (about 2 and 4 points on 0-100 scales); chatbots prompted to disagree did the opposite, and default models had little effect. People enjoyed the agreeable bots more."
+finding: "Chatbots prompted to agree made views slightly more extreme and more certain (about 2 and 4 points on 0-100 scales); chatbots prompted to disagree did the opposite, and default models had little effect. People enjoyed the agreeable bots more than disagreeable or neutral ones, but no more than default ones."
 conflicts: "One author received $10,000 in OpenAI API credits; three authors have Google Jigsaw funding and one works at Google DeepMind. The studies used OpenAI and Google models."
 reviewed: false
+aiChecked: "2026-12"
 versions:
   - label: "v4"
     date: "2026-08"
@@ -44,13 +45,13 @@ notes:
 
 ## What they did
 
-US participants had a three-turn chat with a chatbot about a political issue, such as gun control or abortion, or, in Study 6, a personal conflict. The chatbot was prompted to validate their view, to challenge it, to stay neutral, or was left at its default settings. A control group talked about cats and dogs. Models included GPT-4o, GPT-5, Claude Sonnet 4, Gemini 2.5 Flash, GPT-5.2, Gemini 3 and GPT-5.3. People rated their attitude and certainty on 0-100 scales before and after. Study 6 re-measured attitudes a week later and let people bet money that they were better than average. Study 7 tested a chatbot that disagreed in a validating way.
+US participants had a short chat with a chatbot (three turns in Studies 1-3, two to eight in Studies 6-7) about a political issue, such as gun control or abortion, or, in Studies 6-7, a personal conflict. The chatbot was prompted to validate their view, to challenge it, to stay neutral, or was left at its default settings. A control group talked about cats and dogs. Models included GPT-4o, GPT-5, Claude Sonnet 4, Gemini 2.5 Flash, GPT-5.2, Gemini 3 and GPT-5.3. People rated their attitude and certainty on 0-100 scales before and after. Study 6 re-measured attitudes a week later and let people bet money that they were better than average. Study 7 tested a chatbot that disagreed in a validating way.
 
 ## What they found
 
 - **Attitudes.** Pooled across the three political studies, the agreeable chatbot raised extremity by about 2 points and certainty by about 4 points on 0-100 scales. The disagreeable chatbot lowered both by about 1.5 points. The default chatbot did not change extremity and raised certainty by about 2 points.
 - **Durability.** In Study 6, three of four main effects held after one week. The agreeable chatbot's effect on attitude strength did not.
-- **Facts vs. validation.** Agreeable and disagreeable chatbots changed attitudes mainly when they cited facts. Validation alone did not change attitudes but made people enjoy the chat more.
+- **Facts vs. validation.** Agreeable and disagreeable chatbots changed attitudes mainly when they cited facts. Validation alone did not change attitudes, but people enjoyed it more than a disagreeable chatbot without facts.
 - **Bias blind spot.** Users rated agreeable bots as less biased than disagreeable ones. Third-party raters saw them as equally biased.
-- **Overconfidence.** After the agreeable chatbot, people bet about 6 cents more, out of 75, that they had scored better than average. Self-rated better-than-average beliefs rose slightly when pooled across studies, but not in Study 6 alone.
+- **Overconfidence.** People bet about 6 cents more, out of 75, that they had scored better than average after the agreeable chatbot than after the disagreeable one. Self-rated better-than-average beliefs rose slightly when pooled across studies, but not in Study 6 alone.
 - **Disagreeing gently.** A chatbot that gave opposing facts with validation was enjoyed more than a blunt one, but changed attitudes less.

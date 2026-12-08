@@ -84,7 +84,7 @@ Things that went wrong before and are worth checking every time:
 
 Margin notes (`notes`) have four kinds: `limitation`, `challenge` (published critique or failed replication), `response` (from the authors), `update` (later version or publication).
 
-Only a person sets `reviewed: true`, after checking the entry against the source.
+Only a person sets `reviewed: true`, after checking the entry against the source. `aiChecked` (YYYY-MM) marks an AI verification pass: an agent that did not write the entry checked every field against the full source, and a person decided every change to strength, stance or meaning. Entries whose full source no agent could open stay unmarked.
 
 ## The timeline
 

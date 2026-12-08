@@ -16,6 +16,7 @@ stance: harm
 domain: [decisions]
 finding: "People who leaned on AI for decisions judged their own accuracy worse; those offloading judgement tended to be overconfident, those offloading memory and judgement tended to be underconfident."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: update
     text: "Checked against the full paper in the CogSci 2026 proceedings. The same title also appeared as a CHI 2026 extended abstract."

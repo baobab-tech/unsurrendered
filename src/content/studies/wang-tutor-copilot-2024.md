@@ -18,6 +18,7 @@ stance: benefit
 domain: [learning, education]
 finding: "Giving human tutors real-time AI suggestions raised students' end-of-lesson mastery, most for students of weaker tutors, but not their end-of-year test scores."
 reviewed: false
+aiChecked: "2026-12"
 versions:
   - label: "v3"
     date: "2026-10"

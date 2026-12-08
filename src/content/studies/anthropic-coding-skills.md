@@ -17,6 +17,7 @@ stance: mixed
 finding: "Developers who learned with AI help scored about 15 percentage points lower on a quiz, but three of six usage patterns preserved learning."
 conflicts: "Conducted through the Anthropic Fellows Program, by an AI company about its own product category."
 reviewed: false
+aiChecked: "2026-12"
 versions:
   - label: "v3"
     date: "2026-11"

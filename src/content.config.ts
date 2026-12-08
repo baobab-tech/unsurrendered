@@ -22,6 +22,9 @@ const studies = defineCollection({
     stance: z.enum(['harm', 'mixed', 'benefit', 'null']), // direction of the main finding for human thinking
     conflicts: z.string().optional(),
     reviewed: z.boolean().default(false), // true once a human has checked against the source
+    // YYYY-MM of an AI verification pass: every field checked against the source by an agent that did not write the entry,
+    // judgement calls (strength, stance, meaning of the finding) decided by a person
+    aiChecked: z.string().regex(/^\d{4}-\d{2}$/).optional(),
     // when the data was collected and on which AI, so readers can judge how current it is
     fieldwork: z.string().regex(/^\d{4}-\d{2}$/).optional(), // YYYY-MM, start of data collection
     // when fieldwork is not stated: the month of first public release, so the data is at least this old

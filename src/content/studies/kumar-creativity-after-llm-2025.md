@@ -16,6 +16,7 @@ stance: harm
 domain: [creativity]
 finding: "Direct LLM answers raised accuracy on a word-association task while available. Once the AI was removed, no group did better than control, and the coach-style group did worse."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: challenge
     text: "The coach-style LLM, which gave guidance not answers, caused the clearest harm in the unassisted round. The standard answer-giving LLM showed no harm. This cuts against the idea that guardrailed designs are always safer."

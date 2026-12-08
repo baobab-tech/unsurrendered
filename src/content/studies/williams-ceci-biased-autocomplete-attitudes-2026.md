@@ -16,6 +16,7 @@ stance: harm
 domain: [writing, decisions]
 finding: "Biased autocomplete moved writers' opinions toward the AI's side, more than reading the same arguments did; most did not notice the bias, and warnings did not help."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "Suggestions were deliberately one-sided and longer than in everyday tools. The shift was about 0.4 points on a 5-point scale (Cohen's d about 0.2)."

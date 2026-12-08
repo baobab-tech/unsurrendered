@@ -16,6 +16,7 @@ stance: "null"
 domain: [coding, work]
 finding: "Coding agents did not reduce developers' own effort; testing rose slightly and PR descriptions grew longer. Faster, more permissive reviews also appeared in repositories without agents."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "Observational GitHub data (AIDev dataset). Measures traces like PR length and review timing, not skill or understanding."

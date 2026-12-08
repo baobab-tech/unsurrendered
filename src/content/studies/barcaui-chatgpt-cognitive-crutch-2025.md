@@ -16,6 +16,7 @@ stance: harm
 domain: [learning, education, memory]
 finding: "Students who studied with ChatGPT remembered less on a surprise test 45 days later than students who studied without it."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "A single trial at one Brazilian university, with a convenience sample from the author's own teaching context."

@@ -17,6 +17,7 @@ stance: harm
 domain: [decisions]
 finding: "One chat with a flattering AI made people more sure they were right and less willing to repair a conflict, yet they trusted it more."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "Outcomes are stated intentions right after one conversation, not later behaviour. The Science full text is paywalled and was not opened; the 2,405 total and 49% figure come from the journal abstract. The open arXiv preprint (v1, October 2025) reports 2 experiments, 1,604 participants and about 50%."

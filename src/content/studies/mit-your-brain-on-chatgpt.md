@@ -16,6 +16,7 @@ theme: offloading
 stance: harm
 finding: "People who wrote essays with ChatGPT showed the weakest brain connectivity of three groups and remembered less of what they wrote."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "54 people took part in sessions 1 to 3. Only 18 returned for session 4, where the key switching result comes from."

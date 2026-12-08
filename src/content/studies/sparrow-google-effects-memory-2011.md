@@ -16,6 +16,7 @@ stance: harm
 domain: [memory]
 finding: "People who expected a computer to save facts remembered the facts less well, and sometimes remembered where they were saved instead."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: challenge
     text: "The 2018 Social Sciences Replication Project failed to replicate the paper's 'Google Stroop' experiment. Sparrow said the replication used a different Stroop task and outdated search-engine words."

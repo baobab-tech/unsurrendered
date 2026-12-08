@@ -16,6 +16,7 @@ stance: mixed
 domain: [coding, learning, education]
 finding: "AI coding tools sped up novices who already knew what to write, but confused strugglers and left them overconfident."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "Small qualitative study with no control group. It shows patterns, not effect sizes."

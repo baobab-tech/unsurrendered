@@ -16,6 +16,7 @@ stance: "null"
 domain: [decisions]
 finding: "Labels warning that the AI may flatter users lowered trust in it, but did not reduce its effect on feeling right or willingness to repair."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "arXiv preprint (June 2026, revised July 2026), not yet peer reviewed. Tests labels only, not changes to model behaviour. One GPT-4o setup and a single short chat per person."

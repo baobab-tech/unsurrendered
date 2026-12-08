@@ -16,6 +16,7 @@ stance: mixed
 domain: [decisions]
 finding: "Hiding the AI's answer or highlighting uncertain words cut overreliance, mostly by making people ignore good advice too. A plain disclaimer helped on one task."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: challenge
     text: "Reducing overreliance is not the same as improving judgement. Most interventions traded overreliance for underreliance."

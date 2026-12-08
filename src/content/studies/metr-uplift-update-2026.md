@@ -17,6 +17,7 @@ stance: mixed
 domain: [coding, work]
 finding: "By late 2025 the early-2025 slowdown had likely flipped to a small speedup, but developers refusing to work without AI made the estimate unreliable."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "Blog report, not a peer-reviewed paper. METR itself calls the central estimate a poor proxy and likely a lower bound."

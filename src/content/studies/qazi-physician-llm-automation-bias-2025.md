@@ -17,6 +17,7 @@ stance: harm
 domain: [medicine, decisions]
 finding: "Doctors given ChatGPT advice with planted errors scored about 14 points lower on diagnostic accuracy than doctors given correct advice, despite 20 hours of AI-literacy training."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "Small sample, written case vignettes, and errors planted in half the cases."

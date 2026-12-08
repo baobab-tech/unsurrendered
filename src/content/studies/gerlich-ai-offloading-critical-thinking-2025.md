@@ -16,6 +16,7 @@ stance: harm
 domain: [work, education]
 finding: "People who used AI tools more often rated their own critical thinking lower, and offloading thinking to AI explained much of the link."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "It is a one-time survey, so it shows association, not cause. The author notes reliance on self-reported measures and possible sample bias."

@@ -17,6 +17,7 @@ stance: harm
 domain: [writing, creativity]
 finding: "Essays co-written with InstructGPT were more alike across writers; essays with the older GPT-3 were not."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "Only 38 writers, each doing 1 to 3 sessions. Uses 2022-era models (davinci and text-davinci-003). The drop came mostly from text the model contributed, not from what writers wrote themselves."

@@ -17,6 +17,7 @@ stance: harm
 domain: [learning]
 finding: "On searches where it appeared, Google's AI Overview cut clicks to outside websites by about 40% and raised zero-click searches by about a third, with no gain in user satisfaction."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "SSRN working paper (version dated July 2026), not peer reviewed. Measures clicks and satisfaction, not what people learned."

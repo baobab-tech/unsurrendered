@@ -16,6 +16,7 @@ stance: mixed
 domain: [decisions]
 finding: "People trusted AI answers more than the AI's own confidence justified, but explanations that matched the AI's uncertainty narrowed the gap."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "Uses quiz questions (MMLU multiple choice and TriviaQA short answers) with GPT-3.5, PaLM2 and GPT-4o-mini. The authors note longer open-ended answers were not tested."

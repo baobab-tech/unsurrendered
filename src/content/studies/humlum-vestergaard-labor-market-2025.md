@@ -17,6 +17,7 @@ stance: "null"
 domain: [work]
 finding: "Two years after ChatGPT, chatbot use had no measurable effect on workers' earnings or hours, though tasks were being reorganised."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "NBER working paper (preprint), not yet peer reviewed. First circulated as 'Large Language Models, Small Labor Market Effects'."

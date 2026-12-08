@@ -17,6 +17,7 @@ stance: harm
 domain: [writing, creativity]
 finding: "AI writing suggestions pushed Indian writers toward Western styles, and each accepted suggestion saved American writers more time than Indian ones."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "One autocomplete tool (GPT-4o, up to 10 words per suggestion) and four short essays of at least 50 words. Condition groups were small: 24 to 36 people each."

@@ -17,6 +17,7 @@ stance: mixed
 domain: [decisions]
 finding: "AI advice moved people away from their initial leanings on average, even though the AI was sycophantic; extra sycophancy weakened this effect."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "Working paper dated May 2026, not peer reviewed. Tasks are economics decision problems, not personal conflicts or political identity topics."

@@ -17,6 +17,7 @@ stance: harm
 domain: [creativity, work]
 finding: "Ideas from people using ChatGPT were individually rated more creative but overlapped more with each other than ideas from people without it."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "A short reanalysis of another team's data, not a new experiment. Diversity is measured by sentence-embedding similarity between ideas. In experiment 4 the main measure showed no significant drop, which the authors put down to a ceiling effect."

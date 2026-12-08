@@ -18,6 +18,7 @@ domain: [work, decisions]
 finding: "AI raised consultants' speed and quality on tasks it handled well, but made them less accurate on a task just beyond its abilities."
 conflicts: "Three co-authors work at BCG's Henderson Institute. Lakhani advises BCG on AI strategy."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "Measures output during the task, not lasting skill. It does not show whether consultants got better or worse at the work without AI."

@@ -16,6 +16,7 @@ stance: harm
 domain: [medicine, decisions]
 finding: "When a purported AI suggested the wrong mammogram category, radiologists at every experience level became far less accurate."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "Small sample (the authors say so), with only 5 very experienced readers. The AI was fake and wrong on 12 of 40 test cases, a higher error rate than a real tool would likely have."

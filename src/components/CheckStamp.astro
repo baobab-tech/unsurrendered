@@ -1,0 +1,37 @@
+---
+// How far a study has been checked against its source.
+// reviewed: a person checked it (no stamp). aiChecked: an AI pass checked it, a person made the judgement calls.
+import type { CollectionEntry } from 'astro:content';
+interface Props { study: CollectionEntry<'studies'>; compact?: boolean }
+const { study, compact = false } = Astro.props;
+const d = study.data;
+const month = d.aiChecked ? new Date(`${d.aiChecked}-01T00:00:00Z`).toLocaleDateString('en-GB', { month: 'short', year: 'numeric', timeZone: 'UTC' }) : '';
+const tip = 'Checked field by field against the source by Claude Opus, one sub-agent per study. A person decided every change to strength, stance or meaning.';
+---
+{d.reviewed ? null : d.aiChecked ? (
+  compact ? (
+    <span class="stamp checked" title={tip}>AI-checked</span>
+  ) : (
+    <span class="check">
+      <a class="stamp checked" href="/about#checking" aria-describedby={`tip-${study.id}`}>AI-checked · {month}</a>
+      <span class="pop mono" role="tooltip" id={`tip-${study.id}`}>{tip} <span class="how">How it works →</span></span>
+    </span>
+  )
+) : (
+  <span class="stamp draft">{compact ? 'draft' : 'draft — unchecked'}</span>
+)}
+<style>
+  .check { position: relative; display: inline-block; }
+  .check a { text-decoration: none; }
+  .pop {
+    position: absolute; left: 0; top: calc(100% + 0.6rem); z-index: 5; width: 19rem;
+    padding: 0.7rem 0.9rem; background: var(--note); color: var(--soft-ink);
+    font-size: 0.8rem; line-height: 1.45; text-transform: none; letter-spacing: 0;
+    box-shadow: 0 6px 14px -8px rgba(var(--shadow), 0.5);
+    opacity: 0; visibility: hidden; transform: rotate(-0.6deg) translateY(-4px);
+    transition: opacity 0.15s, transform 0.15s, visibility 0.15s;
+  }
+  .check:hover .pop, .check:focus-within .pop { opacity: 1; visibility: visible; transform: rotate(-0.6deg); }
+  .how { color: var(--red); }
+  @media (prefers-reduced-motion: reduce) { .pop { transition: none; } }
+</style>

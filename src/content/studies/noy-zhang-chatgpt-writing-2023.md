@@ -17,6 +17,7 @@ stance: benefit
 domain: [writing, work]
 finding: "ChatGPT cut writing time by about 40% and raised rated quality by about 18%, with weaker writers gaining most."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "Measures output on short one-off tasks, not lasting skill. The working paper found ChatGPT mostly replaced effort rather than adding to workers' skills."

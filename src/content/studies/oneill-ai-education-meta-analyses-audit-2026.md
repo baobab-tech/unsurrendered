@@ -16,6 +16,7 @@ stance: "null"
 domain: [learning, education]
 finding: "None of the 14 meta-analyses checked gave a valid basis for their claims that AI helps learning. The positive evidence is weaker than it looks."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: limitation
     text: "Preprint on EdArXiv (first posted June 2026, version 3 August 2026), single author, not yet peer reviewed."

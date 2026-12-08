@@ -18,6 +18,7 @@ stance: mixed
 finding: "Polish endoscopists found fewer adenomas without AI once they had started using it; a 2026 Norwegian trial found no lasting change after AI was taken away."
 conflicts: "Yuichi Mori co-wrote both studies and is Co-Editor-in-Chief of Endoscopy, which published the Norwegian trial."
 reviewed: false
+aiChecked: "2026-12"
 notes:
   - kind: challenge
     text: "Pedersen et al. followed 13 Norwegian endoscopists before, during and after AI use. After the AI was removed, detection of polyps 5 mm or larger was not significantly different from before (overall OR 0.95, 95% CI 0.82 to 1.11), for experienced or less experienced doctors."
