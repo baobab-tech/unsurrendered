@@ -57,6 +57,10 @@ The human rejected the first design for looking AI-made. Avoid defaults.
 - `pnpm dev`, `pnpm build`. `pnpm og` regenerates `public/og.png`.
 - `robots.txt` allows AI crawlers on purpose.
 
+## Keep the updates log current
+
+After a change a reader would notice (studies added or re-checked, a new page, practices revised), add one plain line to `src/data/updates.ts`, newest first. It shows when you click "updated" in the header. Skip small fixes and styling.
+
 ## Keep `/llms.txt` current
 
 `/llms.txt` is built by `src/pages/llms.txt.ts`. Entries in existing collections (studies, practices, tasks, timeline, before) flow in on their own. The hand-written parts do not. After a content or structure change, check and update `llms.txt.ts` when you:
