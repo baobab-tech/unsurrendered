@@ -4,6 +4,8 @@ shortTitle: "ChatGPT and retention"
 authors: "Barcaui"
 institution: "Universidade Federal do Rio de Janeiro (UFRJ)"
 year: 2025
+models: ["ChatGPT (GPT-4)"]
+ages: person
 url: "https://doi.org/10.1016/j.ssaho.2025.102287"
 design: "Randomised controlled trial, 2 groups, surprise test after 45 days"
 sample: "120 business undergraduates randomised (60 per group); 85 took the 45-day test (43 ChatGPT, 42 traditional)"
@@ -21,6 +23,8 @@ notes:
     text: "29% of students missed the 45-day test. The author found dropout similar in both groups but says it could still bias the result."
   - kind: limitation
     text: "ChatGPT use was unrestricted, so the study cannot say which ways of using it hurt or helped memory. The author did not check whether the traditional group avoided AI."
+  - kind: limitation
+    text: "After adjusting for study time, the gap shrinks from 1.1 to 0.65 points (95% CI 0.19 to 1.11). The data are not public. The author taught the participants. The paper reports a 20-item test but gives scores out of 10."
 ---
 
 ## What they did

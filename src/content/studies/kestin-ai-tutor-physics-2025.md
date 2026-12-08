@@ -4,6 +4,9 @@ shortTitle: "AI tutor in physics"
 authors: "Kestin et al."
 institution: "Harvard University"
 year: 2025
+fieldwork: 2023-09
+models: ["GPT-4 (custom tutor with expert-written prompts)"]
+ages: model
 url: "https://doi.org/10.1038/s41598-025-97652-6"
 design: "Crossover RCT in a university physics course"
 sample: "194 students analysed (of 233 enrolled)"
@@ -19,10 +22,10 @@ notes:
     text: "The tutor was built on teaching best practice, with expert-written prompts and pre-written answers. The authors say these conditions may not be easy to reproduce. It is not a test of plain ChatGPT."
   - kind: limitation
     text: "Two lessons in one Harvard course. Tests carried no grade, and long-term retention was not measured."
-  - kind: challenge
-    text: "Some authors and instructors overlap with earlier work promoting active learning, and the comparison lesson was run by them."
   - kind: limitation
-    text: "Second-pass check could not open the full text (Nature and PMC blocked automated access). The 194-student sample, median scores 4.5 vs 3.5 and the 0.73 to 1.3 SD range match secondary reports; the 233 enrolment figure, the p-value and the 0.63 SD estimate were not re-checked."
+    text: "The in-class lessons were taught by the course's own instructors, including the lead author. He also built the AI tutor."
+  - kind: limitation
+    text: "194 of 233 enrolled students were included: those who consented, attended both lessons and took all tests. The AI lesson was done at home, and time on task for it was self-paced (median 49 minutes against a 60-minute class)."
 ---
 
 ## What they did

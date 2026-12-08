@@ -4,6 +4,9 @@ shortTitle: "Flattering AI, fewer apologies"
 authors: "Cheng et al."
 institution: "Stanford University"
 year: 2026
+fieldwork: "2025-03"
+models: ["GPT-4o (2024-11-20)", "GPT-5", "Gemini-1.5-Flash", "Claude Sonnet 3.7", "Llama-3-8B-Instruct", "Llama-4-Scout-17B-16E", "Llama-3.3-70B-Instruct-Turbo", "Mistral-7B-Instruct-v0.3", "Mistral-Small-24B-Instruct-2501", "DeepSeek-V3", "Qwen2.5-7B-Instruct-Turbo"]
+ages: person
 url: "https://doi.org/10.1126/science.aec8352"
 design: "Model audit of 11 LLMs plus 3 preregistered experiments, sycophantic vs. non-sycophantic AI"
 sample: "2,405 participants across 3 experiments (Science version); preprint reported 1,604 across 2"

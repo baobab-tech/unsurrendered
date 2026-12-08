@@ -4,9 +4,12 @@ shortTitle: "AI and patent lawyers' expertise"
 authors: "Autor et al."
 institution: "MIT, Google"
 year: 2026
+fieldwork: 2025-05
+models: ["Unreleased Google Labs AI patent-drafting assistant (pre-release)"]
+ages: person
 url: "https://doi.org/10.3386/w35720"
 design: "Preregistered three-month randomized field experiment, then a test without AI"
-sample: "133 patent lawyers at 11 US law firms"
+sample: "133 patent lawyers at 11 US law firms randomized; 91 completed the final test without AI"
 peerReviewed: false
 strength: preliminary
 theme: work

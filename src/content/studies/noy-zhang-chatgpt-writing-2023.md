@@ -4,6 +4,9 @@ shortTitle: "ChatGPT and writing productivity"
 authors: "Noy & Zhang"
 institution: "MIT"
 year: 2023
+fieldwork: "2023-01"
+models: ["ChatGPT"]
+ages: model
 url: "https://doi.org/10.1126/science.adh2586"
 design: "Preregistered online experiment, ChatGPT vs no ChatGPT on job-specific writing tasks"
 sample: "453 college-educated professionals"
@@ -20,6 +23,9 @@ notes:
     source: { label: "Working paper", url: "https://economics.mit.edu/sites/default/files/inline-files/Noy_Zhang_1_0.pdf" }
   - kind: limitation
     text: "Run in early 2023 with GPT-3.5 on tasks of about half an hour. Real jobs involve more context than these tasks."
+  - kind: limitation
+    text: "Graders did not check facts. In the working paper, 68% of ChatGPT users submitted its first output unedited. So the quality gain is largely ChatGPT's own quality."
+    source: { label: "Working paper", url: "https://economics.mit.edu/sites/default/files/inline-files/Noy_Zhang_1_0.pdf" }
 ---
 
 ## What they did

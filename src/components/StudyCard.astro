@@ -1,6 +1,7 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 import { stanceLabel } from '../data/themes';
+import { isDated, dataDate } from '../data/dated';
 interface Props { study: CollectionEntry<'studies'>; i?: number }
 const { study: s, i = 0 } = Astro.props;
 const d = s.data;
@@ -10,9 +11,10 @@ const d = s.data;
   <p class={`f g-${d.strength}`} data-ink={d.strength}>{d.finding}</p>
   <div class="stamps">
     <span class={`stamp ${d.strength}`}>{d.strength}</span>
+    {isDated(s) && <span class="stamp dated">may be dated</span>}
     {!d.reviewed && <span class="stamp draft">draft</span>}
   </div>
-  <p class="mono meta"><span class={`st ${d.stance}`}>{stanceLabel[d.stance]}</span> · {d.institution}, {d.year} · {d.design} · {d.sample}</p>
+  <p class="mono meta"><span class={`st ${d.stance}`}>{stanceLabel[d.stance]}</span> · {d.institution}, {d.year}{dataDate(s) && <> (data {d.fieldwork ? '' : 'by '}{dataDate(s)!.slice(0, 4)})</>} · {d.design} · {d.sample}</p>
   {d.notes.length > 0 && (
     <p class="mono meta pencil">✎ {d.notes.length} {d.notes.length === 1 ? 'note' : 'notes'}{d.notes.some((n) => n.kind === 'challenge') && <span class="ch"> · challenged</span>}</p>
   )}

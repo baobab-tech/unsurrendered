@@ -4,6 +4,8 @@ shortTitle: "The Google effect"
 authors: "Sparrow, Liu & Wegner"
 institution: "Columbia University, University of Wisconsin-Madison, Harvard University"
 year: 2011
+models: []
+ages: person
 url: "https://doi.org/10.1126/science.1207745"
 design: "Four lab experiments (trivia, reaction-time and recall tasks)"
 sample: "Not confirmed (per-experiment sizes are in the supplement)"
@@ -12,7 +14,7 @@ strength: contested
 theme: offloading
 stance: harm
 domain: [memory]
-finding: "People who expected a computer to save facts remembered the facts less well, but remembered where to find them."
+finding: "People who expected a computer to save facts remembered the facts less well, and sometimes remembered where they were saved instead."
 reviewed: false
 notes:
   - kind: challenge
@@ -23,6 +25,8 @@ notes:
     source: { label: "Hesselmann 2020, PeerJ", url: "https://doi.org/10.7717/peerj.10325" }
   - kind: limitation
     text: "The replications tested the reaction-time experiment. The save-versus-erase memory experiments were not part of those replication attempts."
+  - kind: limitation
+    text: "Only Experiment 4 (about 32 people, inferred from the reported statistics) found folder recall beating fact recall (49% vs 23%), and the folder question gave a cue. The authors call this preliminary evidence. In Experiment 3, folder recognition was poor (23–30%)."
 ---
 
 ## What they did
@@ -31,4 +35,4 @@ Participants read and typed trivia statements. Some were told the computer would
 
 ## What they found
 
-People recalled statements less well when they believed they were saved. They remembered whether something was saved, and in which folder, better than the statement itself. The authors described the internet as a form of external, or "transactive", memory.
+People recalled statements less well when they believed they were saved. In free recall, those told their typing was erased recalled about 30% of statements; those told it was saved recalled about 20%. People also remembered better whether a statement had been saved than whether it had been erased. In the last experiment, people recalled the folder a statement was saved in (49%) more often than the statement itself (23%). The folder question gave them a cue that the statement recall did not. The authors described the internet as a form of external, or "transactive", memory.

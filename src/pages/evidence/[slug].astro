@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { getCollection, render } from 'astro:content';
+import { isDated, newerWork, capabilitiesSince, agesLabel, dataLabel } from '../../data/dated';
 export async function getStaticPaths() {
   const studies = await getCollection('studies');
   return studies.map((s) => ({ params: { slug: s.id }, props: { study: s } }));
@@ -8,23 +9,50 @@ export async function getStaticPaths() {
 const { study } = Astro.props;
 const { Content } = await render(study);
 const d = study.data;
+const all = await getCollection('studies');
+const dated = isDated(study);
+const dataFrom = dataLabel(study);
+const newer = dated ? newerWork(study, all) : [];
+const since = dated ? capabilitiesSince(study, await getCollection('timeline')) : [];
 const practices = (await getCollection('practices')).filter((p) => p.data.evidence.some((e) => e.id === study.id));
 ---
 <Base title={d.shortTitle} description={d.finding}>
   <div class="spread">
   <article>
-    <div class="stamps"><span class={`stamp ${d.strength}`}>{d.strength}</span>{!d.reviewed && <span class="stamp draft">draft — unchecked</span>}</div>
+    <div class="stamps"><span class={`stamp ${d.strength}`}>{d.strength}</span>{dated && <span class="stamp dated">may be dated</span>}{!d.reviewed && <span class="stamp draft">draft — unchecked</span>}</div>
     <h1>{d.shortTitle}</h1>
     <p class={`lede g-${d.strength}`} data-ink={d.strength}>{d.finding}</p>
+    {dated && (
+      <div class="dated mono">
+        <p>Data from {dataFrom}{d.models.length > 0 && <> on {d.models.join(', ')}</>}. This finding is about what the AI could do then, and the AI has changed since.</p>
+        {since.length > 0 && <p>Since then: {since.slice(-3).map((t, i) => <>{i > 0 && ' · '}<a href={`/timeline#${t.data.date.slice(0, 4)}`}>{t.data.text.split('. ')[0]}</a> ({t.data.date})</>)}{since.length > 3 && <> and {since.length - 3} more on the <a href="/timeline">timeline</a></>}.</p>}
+        <p>Look for newer work: {newer.map((o, i) => <>{i > 0 && ' · '}<a href={`/evidence/${o.id}`}>{o.data.shortTitle}</a> ({dataLabel(o)})</>)}{newer.length > 0 && ' · '}<a href={`/evidence/on/${d.theme}`}>all studies on this theme</a>.</p>
+      </div>
+    )}
     <dl class="mono">
       <dt>source</dt><dd><a href={d.url} rel="noopener">{d.title}</a></dd>
       <dt>by</dt><dd>{d.authors}, {d.institution}</dd>
       <dt>year</dt><dd>{d.year}</dd>
+      {dataFrom && <><dt>data from</dt><dd>{dataFrom}{d.models.length > 0 && <> · {d.models.join(', ')}</>}</dd></>}
+      {d.ages && <><dt>about</dt><dd>{agesLabel[d.ages]}</dd></>}
       <dt>design</dt><dd>{d.design}</dd>
       <dt>sample</dt><dd>{d.sample}</dd>
       <dt>reviewed</dt><dd>{d.peerReviewed ? 'yes' : 'no'}</dd>
       {d.conflicts && <><dt>conflicts</dt><dd>{d.conflicts}</dd></>}
     </dl>
+    {d.versions.length > 1 && (
+      <section class="versions" aria-label="How this study changed">
+        <h2 class="mono">how this study changed</h2>
+        <ol>
+          {d.versions.map((v, i) => (
+            <li class={i === 0 ? 'now' : 'was'}>
+              <p class="mono at"><a href={v.url} rel="noopener">{v.label}</a> · {v.date}{v.sample && <> · {v.sample}</>}</p>
+              <p>{v.claim}</p>
+            </li>
+          ))}
+        </ol>
+      </section>
+    )}
     <div class="body"><Content /></div>
     {practices.length > 0 && (
       <p class="mono tried">try: {practices.map((p, i) => <>{i > 0 && ' · '}<a href={`/practices/${p.id}`}>{p.data.title}</a></>)}</p>
@@ -56,6 +84,8 @@ const practices = (await getCollection('practices')).filter((p) => p.data.eviden
   .note.response .kind { color: var(--blue); }
   .note.update .kind { color: var(--green); }
   .src { font-size: 0.78rem; color: var(--faded); }
+  .dated { border-left: 2px dotted var(--soft-ink); padding: 0.1rem 0 0.1rem 1rem; margin: -0.8rem 0 2rem; font-size: 0.9rem; color: var(--soft-ink); }
+  .dated p { margin: 0.35rem 0; }
   .stamps { display: flex; gap: 1rem; margin: 0 0 1rem; }
   h1 { font: 700 clamp(1.8rem, 5vw, 2.6rem)/1.15 var(--mono); }
   .lede { font-size: 1.7rem; line-height: 1.35; margin: 1.5rem 0 2rem; }
@@ -64,5 +94,13 @@ const practices = (await getCollection('practices')).filter((p) => p.data.eviden
   dd { margin: 0; }
   .body :global(h2) { font: 400 0.85rem var(--mono); color: var(--faded); margin: 2.2rem 0 0.4rem; }
   .body :global(h2)::before { content: '— '; }
+  .versions h2 { font: 400 0.85rem var(--mono); color: var(--faded); margin: 2.2rem 0 0.8rem; }
+  .versions h2::before { content: '— '; }
+  .versions ol { list-style: none; margin: 0; padding: 0 0 0 1rem; border-left: 1px dashed var(--faded); }
+  .versions li { margin: 0 0 1.2rem; }
+  .versions li p { margin: 0.2rem 0; }
+  .versions .at { font-size: 0.8rem; color: var(--faded); }
+  .versions .was > p:not(.at) { color: var(--soft-ink); }
+  .versions .now .at { color: var(--ink); }
   .tried { margin-top: 3rem; border-top: 3px solid var(--red); padding-top: 0.8rem; }
 </style>

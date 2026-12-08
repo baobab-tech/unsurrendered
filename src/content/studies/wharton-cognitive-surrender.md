@@ -4,6 +4,7 @@ shortTitle: "Cognitive surrender"
 authors: "Shaw & Nave"
 institution: "University of Pennsylvania, Wharton"
 year: 2026
+ages: person
 url: "https://doi.org/10.2139/ssrn.6097646"
 design: "Three preregistered experiments; AI accuracy randomized per question with hidden prompts"
 sample: "1,372 participants, 9,593 trials"
@@ -31,4 +32,4 @@ People solved seven adapted Cognitive Reflection Test puzzles, with or without a
 
 ## What they found
 
-In Study 1, people opened the AI chat on just over half of questions. When they did, they followed it 93% of the time when it was right and 80% of the time when it was wrong. Accuracy was 46% without AI, 71% with a correct AI and 32% with a wrong AI. Confidence was 12 points higher with AI access, even though half the AI answers were wrong. Time pressure, incentives and feedback did not remove the pattern. People with more trust in AI and lower need for cognition and fluid intelligence surrendered more.
+In Study 1, people opened the AI chat on just over half of questions. When they did, they followed it 93% of the time when it was right and 80% of the time when it was wrong. Accuracy was 46% without AI, 71% with a correct AI and 32% with a wrong AI. Confidence was 12 points higher with AI access, even though half the AI answers were wrong. Time pressure, incentives and feedback did not remove the pattern. With pay per correct answer plus feedback (Study 3), people who used the chat rejected wrong AI answers about twice as often as in control (42.3% vs 20.0%), but still followed most of them. People with more trust in AI and lower need for cognition and fluid intelligence surrendered more.

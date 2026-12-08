@@ -12,11 +12,13 @@ strength: preliminary
 theme: judgement
 stance: harm
 domain: [coding]
-finding: "People supervising a coding agent missed most silent defects while rating their confidence high; a visible failure just before made them more careful."
+finding: "People supervising a coding agent missed most silent defects while rating their confidence high; a visible failure just before seemed to make them more careful."
 reviewed: false
 notes:
   - kind: limitation
     text: "arXiv preprint (October 2026), not yet peer reviewed. Short Python tasks with seeded defects and a small, young sample."
+  - kind: limitation
+    text: "The visible-failure comparison rests on 6 people in one group (1 of 11 defects caught vs 12 of 24, p = .046). The authors call it suggestive."
 ---
 
 ## What they did

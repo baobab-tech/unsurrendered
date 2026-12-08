@@ -4,6 +4,8 @@ shortTitle: "Search inflates self-knowledge"
 authors: "Fisher, Goddu & Keil"
 institution: "Yale University"
 year: 2015
+models: []
+ages: person
 url: "https://doi.org/10.1037/xge0000070"
 design: "9 experiments comparing people who searched online with people who did not"
 sample: "About 1,700 US adults on Amazon Mechanical Turk across 9 experiments (138 to 302 each, before exclusions)"
@@ -31,4 +33,4 @@ Participants answered everyday "why" and "how" questions, either by searching th
 
 ## What they found
 
-Across 9 experiments, people who had searched rated their own knowledge higher. The effect held when filtered searches returned only irrelevant results or none. In one experiment, people who had searched even picked brain scans showing more activity as pictures of their own brain. The authors argue people confuse having access to information with knowing it.
+Across 9 experiments, people who had searched rated their own knowledge higher. The effect held when filtered searches returned only irrelevant results or none. In one experiment, people who had searched even picked brain scans showing more activity as pictures of their own brain. The effect did not appear for questions about people's own lives, or when people clicked a given link instead of searching. The authors argue people confuse having access to information with knowing it.

@@ -7,6 +7,7 @@ const all = await getCollection('studies');
 const groups = themes
   .map((t) => ({ ...t, studies: all.filter((s) => s.data.theme === t.id).sort((a, b) => rank[a.data.strength] - rank[b.data.strength]) }))
   .filter((g) => g.studies.length);
+const moved = all.filter((s) => s.data.versions.length > 1);
 ---
 <Base title="evidence">
   <div class="sheet head">
@@ -25,6 +26,25 @@ const groups = themes
       <p class="mono more"><a href={`/evidence/on/${g.id}`}>{g.studies.length > 3 ? `all ${g.studies.length} studies →` : `the ${g.studies.length === 1 ? 'study' : 'studies'} in detail →`}</a></p>
     </section>
   ))}
+  {moved.length > 0 && (
+    <section class="sheet group moved" id="moved">
+      <h2>Claims that moved</h2>
+      <p class="line">Preprints get revised and papers get published. These findings changed on the way.</p>
+      <ul class="findings">
+        {moved.map((s) => {
+          const [now, ...rest] = s.data.versions;
+          const first = rest[rest.length - 1];
+          return (
+            <li>
+              <a href={`/evidence/${s.id}`}>{s.data.shortTitle}</a>
+              <p class="mono was">{first.label} · {first.date}: {first.claim}</p>
+              <p class="mono now">{now.label} · {now.date}: {now.claim}</p>
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  )}
   <aside class="sheet related">
     <p>Two related evidence bases from Baobab Tech, built the same way:</p>
     <ul>
@@ -45,6 +65,8 @@ const groups = themes
   .findings li { padding: 0.8rem 0; border-top: 1px dashed var(--faded); }
   .findings a { text-decoration: none; }
   .more { margin-top: 0.6rem; }
+  .moved .findings p { font-size: 0.95rem; margin: 0.4rem 0 0; }
+  .moved .was { color: var(--faded); }
   .related { margin-top: 5rem; padding-top: 1rem; border-top: 3px solid var(--red); font-size: 1.15rem; }
   .related p { margin: 0 0 0.6rem; }
   .related ul { margin: 0; padding-left: 1.2rem; }

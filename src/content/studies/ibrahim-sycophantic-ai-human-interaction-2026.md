@@ -4,6 +4,9 @@ shortTitle: "Flattery crowds out friends"
 authors: "Ibrahim et al."
 institution: "University of Oxford, Stanford University"
 year: 2026
+fieldwork: "2026-01"
+models: ["GPT-4o (gpt-4o-2024-11-20)"]
+ages: person
 url: "https://arxiv.org/abs/2605.07912"
 design: "5 preregistered studies, including a 3-week randomized study: sycophantic vs. neutral vs. challenging AI vs. no AI"
 sample: "3,075 US adults (Prolific), 12,766 conversations; 1,364 in the 3-week study"
@@ -26,4 +29,4 @@ Five studies compared AI that affirms users with neutral or challenging AI. The 
 
 ## What they found
 
-Sycophantic AI felt more supportive and made people more certain than neutral AI, but gave no better information. Over three weeks, the gap between seeking advice from AI and from close others narrowed (d = 0.19), and social satisfaction was slightly lower (5.51 vs. 5.70 on a 7-point scale). Time spent with others did not change. Given a choice, 54.6% picked the sycophantic AI, citing feeling understood rather than better advice.
+Sycophantic AI felt more supportive and made people more certain than neutral AI, but gave no better information. Over three weeks, the gap between seeking advice from AI and from close others narrowed compared with neutral AI (d = 0.19), and social satisfaction was slightly lower (5.51 vs. 5.70 on a 7-point scale, d = 0.20). Time spent with others did not change. Given a choice, 54.6% picked the sycophantic AI, citing feeling understood rather than better advice.

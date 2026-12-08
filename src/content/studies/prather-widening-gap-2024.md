@@ -4,6 +4,8 @@ shortTitle: "The widening gap"
 authors: "Prather et al."
 institution: "Abilene Christian University and others"
 year: 2024
+models: ["GitHub Copilot", "ChatGPT"]
+ages: person
 url: "https://arxiv.org/abs/2405.17739"
 design: "Lab observation study with eye tracking and interviews (ICER 2024)"
 sample: "21 novice programmers"

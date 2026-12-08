@@ -4,6 +4,9 @@ shortTitle: "LLM vs web search learning"
 authors: "Melumad & Yun"
 institution: "Wharton School, University of Pennsylvania; New Mexico State University"
 year: 2025
+fieldwork: "2024-04"
+models: ["GPT-3.5-turbo (ChatGPT-style interface)", "GPT-4o", "Google AI Overviews"]
+ages: person
 url: "https://doi.org/10.1093/pnasnexus/pgaf316"
 design: "7 randomised experiments (3 preregistered replications), LLM summary vs web links"
 sample: "10,462 participants in total (Prolific, MTurk, university lab panel)"

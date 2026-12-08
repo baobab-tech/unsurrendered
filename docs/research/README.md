@@ -75,8 +75,10 @@ Things that went wrong before and are worth checking every time:
 |---|---|
 | `strong` | peer-reviewed randomised trial, or replicated, with an adequate sample |
 | `moderate` | peer-reviewed single study, or controlled observational work |
-| `preliminary` | preprint or working paper, small sample (under about 50 people), self-report only, or unreplicated |
+| `preliminary` | preprint or working paper, small sample (under about 50 people, even if peer-reviewed; decided 8 December 2026), self-report only, or unreplicated |
 | `contested` | later work failed to replicate it or points the other way |
+
+`fieldwork` (YYYY-MM, when data collection started), `models` (the AI tools tested) and `ages` say how current a finding is. `ages: model` means the finding depends on what the AI could do (productivity, output quality, accuracy, one model's behaviour); `ages: person` means it is about a human tendency likely to hold with better AI (automation bias, offloading, overconfidence). When the source does not state when data was collected, leave `fieldwork` out and, if known, set `fieldworkBy` to the month the study was first made public (the data is at least that old). Model findings are marked "may be dated" 12 months after fieldwork, which tells readers to look for newer work. The rule lives in `src/data/dated.ts`. Check the newly dated list at each monthly update.
 
 `stance` is the direction of the main finding for human thinking: `harm`, `mixed`, `benefit` or `"null"`.
 
@@ -106,6 +108,8 @@ Pre-2020 background and its sources: [`pre-2020-offloading.md`](pre-2020-offload
 
 ## Open items
 
+Verification pass of 8 December 2026: 52 decisions for a person, with the source evidence for each, in [`verification-2026-12-08.md`](verification-2026-12-08.md).
+
 Partly checked: details came from abstracts, preprints or secondary sources because the full text was blocked or paywalled.
 
 - `cheng-sycophantic-ai-prosocial-2026`: Science full text; sample and 49% figure from the abstract.
@@ -118,7 +122,6 @@ Partly checked: details came from abstracts, preprints or secondary sources beca
 
 Decisions not yet made:
 
-- Whether small peer-reviewed studies (under about 50 people) should be `preliminary` or `moderate`. Currently mixed.
 - Whether to add a **wellbeing / emotional support** theme. Candidates found but not added: Fang et al. 2025 (MIT Media Lab and OpenAI, 4-week trial on chatbot use and loneliness, [arXiv:2503.17473](https://arxiv.org/abs/2503.17473)), Heinz et al. 2025 (Therabot trial, NEJM AI, [doi:10.1056/AIoa2400802](https://doi.org/10.1056/AIoa2400802)).
 - Whether to merge or split themes as they grow (`work` is the largest).
 

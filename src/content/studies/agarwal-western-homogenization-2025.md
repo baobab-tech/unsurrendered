@@ -4,6 +4,9 @@ shortTitle: "Writing goes Western"
 authors: "Agarwal, Naaman & Vashistha"
 institution: "Cornell University"
 year: 2025
+fieldworkBy: "2024-09"
+models: ["GPT-4o"]
+ages: model
 url: "https://doi.org/10.1145/3706598.3713564"
 design: "Cross-cultural controlled writing experiment (CHI 2025)"
 sample: "118 Prolific participants: 60 from India, 58 from the US"

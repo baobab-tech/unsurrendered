@@ -4,6 +4,8 @@ shortTitle: "Your Brain on ChatGPT"
 authors: "Kosmyna et al."
 institution: "MIT Media Lab and others"
 year: 2025
+models: ["ChatGPT"]
+ages: person
 url: "https://arxiv.org/abs/2506.08872"
 design: "EEG lab study over four months: three groups (LLM, search engine, brain only) for three sessions, then a fourth session in which LLM and brain-only participants swapped conditions"
 sample: "54 participants in sessions 1 to 3; 18 of them in session 4"

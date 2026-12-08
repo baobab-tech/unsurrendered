@@ -4,6 +4,8 @@ shortTitle: "Smarter but none the wiser"
 authors: "Fernandes et al."
 institution: "Aalto University; LMU Munich and others"
 year: 2026
+models: ["ChatGPT-4o (gpt-4o-2024-05-13)"]
+ages: person
 url: "https://doi.org/10.1016/j.chb.2025.108779"
 design: "Two studies of people solving LSAT reasoning problems with ChatGPT"
 sample: "246 (Study 1) and 452 (Study 2) participants"
@@ -12,7 +14,7 @@ strength: moderate
 theme: metacognition
 stance: mixed
 domain: [decisions]
-finding: "AI raised people's scores on reasoning problems, but they overestimated those scores, and AI-literate users judged themselves least accurately."
+finding: "AI raised people's scores on reasoning problems but did not make them any better at judging those scores, and AI-literate users judged themselves least accurately."
 reviewed: false
 notes:
   - kind: limitation
@@ -28,4 +30,4 @@ Participants solved 20 logical reasoning problems from the LSAT with AI help, th
 
 ## What they found
 
-Scores were about 3 points higher than the norm population, but people overestimated their scores by about 4 points. The cash incentive did not reduce the overestimation. The usual Dunning-Kruger pattern, where the weakest overrate themselves most, disappeared with AI: everyone overrated themselves. The unaided group in Study 2 still showed the usual pattern. Higher AI literacy went with less accurate self-assessment, and Study 2 replicated the results.
+Scores were about 3 points higher than the norm population, but people overestimated their scores by about 4 points. The cash incentive did not reduce the overestimation. In Study 2 the group without AI overestimated by about as much (3.9 vs 3.8 points). In the authors' model, the usual Dunning-Kruger pattern, where the weakest overrate themselves most, largely disappeared with AI, though the weakest quarter still overrated themselves more than the strongest. The unaided group in Study 2 still showed the usual pattern. Higher AI literacy went with less accurate self-assessment, and Study 2 replicated the results.

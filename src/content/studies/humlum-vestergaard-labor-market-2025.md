@@ -4,6 +4,9 @@ shortTitle: "AI chatbots and Danish jobs"
 authors: "Humlum & Vestergaard"
 institution: "University of Chicago, University of Copenhagen"
 year: 2025
+fieldwork: 2023-11
+models: ["ChatGPT", "Microsoft Copilot", "Gemini", "Claude", "in-house chatbots (mostly ChatGPT Enterprise / OpenAI API wrappers)"]
+ages: model
 url: "https://doi.org/10.3386/w33777"
 design: "Adoption surveys linked to national employer-employee records, difference-in-differences"
 sample: "About 25,000 workers in 11 AI-exposed occupations in Denmark"

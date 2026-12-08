@@ -4,6 +4,8 @@ shortTitle: "The calibration gap"
 authors: "Steyvers et al."
 institution: "University of California, Irvine"
 year: 2025
+models: ["GPT-3.5 (gpt-3.5-turbo-instruct)", "PaLM2 (text-bison@002)", "GPT-4o-mini"]
+ages: person
 url: "https://doi.org/10.1038/s42256-024-00976-7"
 design: "2 online experiments (6 groups): rating LLM answers with default explanations, then with explanations varying in stated confidence and length"
 sample: "301 participants (Prolific, US native English speakers)"

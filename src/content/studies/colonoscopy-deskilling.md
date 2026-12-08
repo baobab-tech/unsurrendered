@@ -1,9 +1,12 @@
 ---
-title: "Endoscopist deskilling after exposure to artificial intelligence in colonoscopy: a multicentre observational study"
+title: "Endoscopist deskilling risk after exposure to artificial intelligence in colonoscopy: a multicentre, observational study"
 shortTitle: "AI and colonoscopy deskilling"
 authors: "Budzyń et al.; Pedersen et al. (Norwegian follow-up)"
 institution: "Four endoscopy centres in Poland (ACCEPT trial); three sites in Bergen, Norway"
 year: 2025
+fieldwork: 2021-09
+models: ["AI polyp detection (CADe) system, product not confirmed"]
+ages: person
 url: "https://doi.org/10.1016/S2468-1253(25)00133-5"
 design: "Retrospective observational before-and-after study (Poland); prospective pragmatic three-phase trial (Norway)"
 sample: "Poland: 19 experienced endoscopists, 1,443 non-AI colonoscopies. Norway: 13 endoscopists, 5,013 colonoscopies"
@@ -13,6 +16,7 @@ domain: [medicine]
 theme: work
 stance: mixed
 finding: "Polish endoscopists found fewer adenomas without AI once they had started using it; a 2026 Norwegian trial found no lasting change after AI was taken away."
+conflicts: "Yuichi Mori co-wrote both studies and is Co-Editor-in-Chief of Endoscopy, which published the Norwegian trial."
 reviewed: false
 notes:
   - kind: challenge

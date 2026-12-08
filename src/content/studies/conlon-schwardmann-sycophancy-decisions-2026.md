@@ -4,9 +4,12 @@ shortTitle: "Sycophantic AI still depolarizes"
 authors: "Conlon & Schwardmann"
 institution: "Carnegie Mellon University"
 year: 2026
+fieldwork: "2026-03"
+models: ["GPT-5.2", "GPT-4o"]
+ages: model
 url: "https://www.sciencespo.fr/department-economics/files/Departmental_2026_p_schwardmann_paper_AI_sycophacy_and_decisions.pdf"
-design: "Preregistered experiment (AsPredicted), no chat vs. baseline AI vs. extra-sycophantic AI, 30 incentivised decision tasks"
-sample: "1,500 participants, about 10,000 human-AI conversations"
+design: "Preregistered experiment (AsPredicted), within-person: no chat vs. baseline AI vs. extra-sycophantic AI (GPT-5.2 or GPT-4o), 30 incentivised decision tasks"
+sample: "1,510 US Prolific participants after exclusions, 10,022 human-AI conversations"
 peerReviewed: false
 strength: preliminary
 theme: judgement
@@ -18,7 +21,7 @@ notes:
   - kind: limitation
     text: "Working paper dated May 2026, not peer reviewed. Tasks are economics decision problems, not personal conflicts or political identity topics."
   - kind: challenge
-    text: "Contrasts with Rathje et al., who found sycophantic chatbots made political attitudes more extreme. Topic and outcome differ: political attitudes vs. incentivised choices."
+    text: "Rathje et al. found standard models had little effect on attitudes; chatbots prompted to agree made political views slightly more extreme. Topic and outcome differ from this study."
     source: { label: "Rathje et al. 2025", url: "https://doi.org/10.31234/osf.io/vmyek_v1" }
 ---
 

@@ -1,3 +1,4 @@
+import { isDated, dataLabel, DATED_AFTER_MONTHS } from '../data/dated';
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { themes } from '../data/themes';
@@ -17,11 +18,16 @@ export const GET: APIRoute = async ({ site }) => {
       const list = studies.filter((s) => s.data.theme === t.id).sort((a, b) => b.data.year - a.data.year);
       if (!list.length) return '';
       return `### ${t.label}\n\n${t.line}\n\n${list
-        .map((s) => `- [${s.data.shortTitle}](${base}/evidence/${s.id}) (${s.data.year}; ${s.data.strength}${s.data.peerReviewed ? '' : ', not peer reviewed'}${s.data.reviewed ? '' : ', unchecked draft'}): ${s.data.finding}`)
+        .map((s) => `- [${s.data.shortTitle}](${base}/evidence/${s.id}) (${s.data.year}; ${s.data.strength}${s.data.peerReviewed ? '' : ', not peer reviewed'}${s.data.reviewed ? '' : ', unchecked draft'}${dataLabel(s) ? `; data ${dataLabel(s)}${s.data.models.length ? ` on ${s.data.models.join(', ')}` : ''}` : ''}${isDated(s) ? '; may be dated, look for newer work' : ''}): ${s.data.finding}`)
         .join('\n')}`;
     })
     .filter(Boolean)
     .join('\n\n');
+
+  const moved = studies
+    .filter((s) => s.data.versions.length > 1)
+    .map((s) => `- [${s.data.shortTitle}](${base}/evidence/${s.id}): ${s.data.versions.map((v) => `${v.label} (${v.date}): ${v.claim}`).join(' Earlier, ')}`)
+    .join('\n');
 
   const map = zones
     .map((z) => `- [${z.label}](${base}/map/${z.id}): ${z.line} Examples: ${tasks.filter((t) => t.data.zone === z.id).map((t) => t.data.name.toLowerCase()).join('; ')}.`)
@@ -56,7 +62,10 @@ ${map}
 
 Ratings: strong, moderate, preliminary, contested. Method: ${base}/about#method
 
+Each study gives when its data was collected and on which AI. Findings about what the AI could do age fast: they are marked "may be dated" ${DATED_AFTER_MONTHS} months after data collection, meaning look for newer work. Findings about how people behave are not marked.
+
 ${evidence}
+${moved ? `\n### Claims that moved\n\nFindings that changed between preprint versions or on publication, newest first.\n\n${moved}\n` : ''}
 
 ## Timeline
 

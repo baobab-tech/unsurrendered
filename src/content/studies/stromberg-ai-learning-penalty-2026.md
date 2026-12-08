@@ -4,6 +4,8 @@ shortTitle: "AI learning penalty"
 authors: "Strömberg, Lei & Wu"
 institution: "Stockholm University; University of Hong Kong"
 year: 2026
+models: []
+ages: person
 url: "https://ideas.repec.org/p/cpr/ceprdp/21577.html"
 design: "Difference-in-differences on staggered AI adoption, 30 months of school records"
 sample: "26,811 students in grades 7–12"

@@ -4,9 +4,12 @@ shortTitle: "AI without guardrails"
 authors: "Bastani et al."
 institution: "University of Pennsylvania (Wharton)"
 year: 2025
+fieldwork: 2023-09
+models: ["GPT-4 (GPT Base, standard ChatGPT-style interface)", "GPT-4 (GPT Tutor, prompted with solutions and hints)"]
+ages: person
 url: "https://doi.org/10.1073/pnas.2422633122"
 design: "Field RCT in one Turkish high school, randomised by classroom, preregistered"
-sample: "Nearly 1,000 students in about 50 grade 9–11 maths classes (the paper gives no exact count)"
+sample: "Nearly 1,000 students in about 50 grade 9–11 maths classes; the main analysis leaves out honors classes, which were not randomly filled (the paper gives no exact count)"
 peerReviewed: true
 strength: strong
 theme: learning

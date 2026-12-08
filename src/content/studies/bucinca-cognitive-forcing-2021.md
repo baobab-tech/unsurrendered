@@ -4,15 +4,17 @@ shortTitle: "To trust or to think"
 authors: "Buçinca et al."
 institution: "Harvard University"
 year: 2021
+models: []
+ages: person
 url: "https://arxiv.org/abs/2102.09692"
 design: "Randomised online experiment: 3 cognitive forcing designs vs 2 explainable-AI designs vs no AI"
-sample: "199 participants (Amazon Mechanical Turk)"
+sample: "199 participants analysed, of 260 recruited (Amazon Mechanical Turk)"
 peerReviewed: true
 strength: moderate
 theme: what-helps
 stance: mixed
 domain: [decisions]
-finding: "Making people commit to an answer, wait, or ask for the AI's advice cut overreliance on wrong AI suggestions, but people liked these designs least."
+finding: "Making people commit to an answer, wait, or ask for the AI's advice cut overreliance on a key step of wrong AI suggestions, though not clearly on the final answer, and people tended to like these designs less."
 reviewed: false
 notes:
   - kind: limitation
@@ -29,4 +31,4 @@ Participants looked at meal photos and had to swap the most carb-heavy ingredien
 
 ## What they found
 
-The forcing designs significantly reduced how often people agreed with the AI when it was wrong, compared with plain explanations. People still followed wrong advice some of the time. They gave the least favourable ratings to the designs that worked best, and people who enjoy effortful thinking benefited more than others.
+When the AI was wrong, the forcing designs led to more correct answers than plain explanations (9% vs 3% fully correct). They cut agreement with the wrong AI on the first step, picking the carb-heavy ingredient (27% vs 48%). On the full decision the drop (26% vs 30%) was not significant. People who worked without AI did better on these questions than either AI group. They gave the least favourable ratings to the designs that worked best, and people who enjoy effortful thinking benefited more than others.

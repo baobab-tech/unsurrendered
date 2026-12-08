@@ -4,6 +4,9 @@ shortTitle: "Brainstorming diversity"
 authors: "Meincke, Nave & Terwiesch"
 institution: "University of Pennsylvania (Wharton)"
 year: 2025
+fieldwork: 2023-02
+models: ["ChatGPT"]
+ages: model
 url: "https://doi.org/10.1038/s41562-025-02173-x"
 design: "Reanalysis (Matters Arising, Nature Human Behaviour) of public data from five randomized experiments by Lee & Chung (2024)"
 sample: "Ideas from Lee & Chung's five experiments, one idea per participant; group sizes not restated in the paper"

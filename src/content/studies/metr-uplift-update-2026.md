@@ -4,6 +4,9 @@ shortTitle: "METR uplift follow-up"
 authors: "Becker et al. (METR)"
 institution: "METR"
 year: 2026
+fieldwork: "2025-08"
+models: []
+ages: model
 url: "https://metr.org/blog/2026-02-24-uplift-update/"
 design: "Follow-up randomized trial, tasks assigned AI-allowed vs. AI-disallowed, late 2025"
 sample: "57 experienced open-source developers, 143 repositories, 800+ tasks"
@@ -27,4 +30,4 @@ METR repeated its 2025 trial from August 2025 with 10 returning and 47 new devel
 
 ## What they found
 
-Returning developers were an estimated 18% faster with AI (95% CI −38% to +9%); new developers 4% faster (−15% to +9%). Neither is clearly different from zero. In surveys, 30% to 50% of developers said they withheld tasks they did not want to do without AI, and some declined to join for the same reason. Time tracking also broke down when developers ran several agents at once, so METR is redesigning the study.
+Returning developers were an estimated 18% faster with AI (CI −38% to +9%); new developers 4% faster (−15% to +9%). Neither is clearly different from zero. In surveys, 30% to 50% of developers said they withheld tasks they did not want to do without AI, and some declined to join for the same reason. Time tracking also broke down when developers ran several agents at once, so METR is redesigning the study.

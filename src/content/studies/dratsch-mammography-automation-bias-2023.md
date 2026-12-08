@@ -4,11 +4,13 @@ shortTitle: "Radiologists follow wrong AI"
 authors: "Dratsch et al."
 institution: "University Hospital Cologne"
 year: 2023
+models: []
+ages: person
 url: "https://doi.org/10.1148/radiol.222176"
 design: "Prospective reader experiment with a purported AI giving some deliberately wrong suggestions"
 sample: "27 radiologists (11 inexperienced, 11 moderately, 5 very experienced), 50 mammograms each"
 peerReviewed: true
-strength: moderate
+strength: preliminary
 theme: judgement
 stance: harm
 domain: [medicine, decisions]

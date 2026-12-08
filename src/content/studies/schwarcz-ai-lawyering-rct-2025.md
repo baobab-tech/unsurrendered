@@ -4,6 +4,9 @@ shortTitle: "AI and legal work quality"
 authors: "Schwarcz, Manning et al."
 institution: "University of Minnesota, University of Michigan, Centre for the Governance of AI"
 year: 2026
+fieldwork: 2024-10
+models: ["Vincent AI", "OpenAI o1-preview"]
+ages: model
 url: "https://doi.org/10.1177/2755323X261427048"
 design: "Randomized trial: six legal tasks with a legal RAG tool, OpenAI o1-preview, or no AI"
 sample: "127 upper-level law students at Minnesota and Michigan completed the study (153 enrolled), per the working paper"
@@ -14,6 +17,7 @@ stance: benefit
 domain: [work, writing]
 finding: "Both AI tools made law students' work faster and better on most tasks; the reasoning model also added some made-up citations."
 reviewed: false
+conflicts: "OpenAI and VLex (maker of Vincent AI) gave free access to their tools but no funding, per the working paper. A VLex vice president led the Vincent AI training for participants."
 notes:
   - kind: limitation
     text: "Sample and hallucination counts come from the 2025 working paper; the journal full text was blocked, so its final sample could not be checked. Volunteers may have been keener on AI than other students."

@@ -4,6 +4,9 @@ shortTitle: "Homogenised ideas"
 authors: "Anderson, Shah & Kreminski"
 institution: "Santa Clara University; independent researcher"
 year: 2024
+fieldworkBy: "2024-02"
+models: ["ChatGPT 3.5 (May 3, 2023 release)", "ChatGPT 3.5 (August 3, 2023 release)"]
+ages: model
 url: "https://doi.org/10.1145/3635636.3656204"
 design: "Within-subjects lab study, ChatGPT vs. Oblique Strategies cards (Creativity & Cognition 2024)"
 sample: "36 recruited, 33 analysed; 1,271 ideas"

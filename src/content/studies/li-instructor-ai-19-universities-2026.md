@@ -4,6 +4,9 @@ shortTitle: "AI across 19 universities"
 authors: "Li et al."
 institution: "University of Michigan, Northwestern University and others"
 year: 2026
+fieldwork: "2025-03"
+models: ["Faculty Twin"]
+ages: person
 url: "https://arxiv.org/abs/2611.19099"
 design: "Preregistered multi-site RCT across university courses"
 sample: "About 7,200 students in 55 classes; learning analysis on 4,768 students"
@@ -14,6 +17,7 @@ stance: benefit
 domain: [learning, education]
 finding: "AI tools that instructors designed for their own courses raised scores on proctored, in-person exams taken without AI."
 reviewed: false
+conflicts: "Most co-authors are the participating instructors, who designed the tools and supplied and de-identified their own class data. The AI platform was co-developed with Google's Rapid Innovation Team. Authors declare no competing interests."
 notes:
   - kind: limitation
     text: "Preprint (November 2026), not yet peer reviewed."
@@ -21,6 +25,8 @@ notes:
     text: "Instructors built the tools, often Socratic coaches that asked students to try first. This is a designed, guided use of AI, not open chatbot access."
   - kind: limitation
     text: "Mostly applied STEM courses. Engagement and satisfaction did not change, and the study cannot say which tool types worked best."
+  - kind: limitation
+    text: "The AI-proof-exam filter that defines the learning sample was not pre-registered. Instructors who built the tools are co-authors and supplied their own scores. Treatment classes dropped students who did not consent (mean consent 79.4%). Control classes did not."
 ---
 
 ## What they did

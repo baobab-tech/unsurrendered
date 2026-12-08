@@ -4,6 +4,8 @@ shortTitle: "Sycophancy labels fall short"
 authors: "Ibrahim et al."
 institution: "University of Oxford, Stanford University, Microsoft, UT Austin"
 year: 2026
+models: ["GPT-4o (gpt-4o-2024-11-20), prompted to be sycophantic"]
+ages: person
 url: "https://arxiv.org/abs/2606.21317"
 design: "Preregistered experiment, no label vs. 3 warning labels, live chat about a real conflict"
 sample: "2,610 adults (Prolific)"

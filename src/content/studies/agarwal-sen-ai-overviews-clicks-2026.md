@@ -4,6 +4,9 @@ shortTitle: "AI Overviews cut clicks"
 authors: "Agarwal & Sen"
 institution: "Indian School of Business, Carnegie Mellon University"
 year: 2026
+fieldwork: "2026-01"
+models: ["Google AI Overviews", "Google AI Mode (Gemini)"]
+ages: person
 url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6513059"
 design: "Preregistered randomized field experiment via Chrome extension: normal Google (AI Overviews shown) vs. Overviews hidden vs. redirect to AI Mode, 2 weeks"
 sample: "1,065 US desktop Chrome users from Prolific (396 control, 374 Overviews hidden, 295 AI Mode)"
@@ -19,6 +22,8 @@ notes:
     text: "SSRN working paper (version dated July 2026), not peer reviewed. Measures clicks and satisfaction, not what people learned."
   - kind: limitation
     text: "The authors treat the AI Mode arm as exploratory because far more of its users dropped out. They also say the null result for ad clicks has little power, and time-on-site results only cover people who clicked."
+  - kind: limitation
+    text: "The harm shown is to traffic and publishers: fewer clicks to outside sites. The study does not show harm to what users know."
   - kind: update
     text: "First randomized test of the pattern Pew observed in 2025 browsing data."
     source: { label: "Pew 2025", url: "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/" }

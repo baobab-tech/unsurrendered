@@ -22,6 +22,21 @@ const studies = defineCollection({
     stance: z.enum(['harm', 'mixed', 'benefit', 'null']), // direction of the main finding for human thinking
     conflicts: z.string().optional(),
     reviewed: z.boolean().default(false), // true once a human has checked against the source
+    // when the data was collected and on which AI, so readers can judge how current it is
+    fieldwork: z.string().regex(/^\d{4}-\d{2}$/).optional(), // YYYY-MM, start of data collection
+    // when fieldwork is not stated: the month of first public release, so the data is at least this old
+    fieldworkBy: z.string().regex(/^\d{4}-\d{2}$/).optional(),
+    models: z.array(z.string()).default([]), // e.g. ["GPT-4", "GitHub Copilot"]; empty if no AI or not stated
+    // what the finding is about: how people behave (ages slowly) or what the AI could do (ages fast)
+    ages: z.enum(['person', 'model']).optional(),
+    // how the claim changed across versions (preprint versions, then the published paper), newest first
+    versions: z.array(z.object({
+      label: z.string(), // e.g. "v4", "Journal", "Working paper"
+      date: z.string().regex(/^\d{4}-\d{2}$/), // YYYY-MM
+      sample: z.string().optional(),
+      claim: z.string(), // what this version said, one or two sentences
+      url: z.url(),
+    })).default([]),
     // margin notes: limits, published challenges, author responses, later updates
     notes: z.array(z.object({
       kind: z.enum(['limitation', 'challenge', 'response', 'update']),

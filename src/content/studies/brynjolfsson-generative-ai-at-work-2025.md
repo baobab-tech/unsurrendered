@@ -4,6 +4,9 @@ shortTitle: "AI in customer support"
 authors: "Brynjolfsson, Li & Raymond"
 institution: "Stanford, MIT"
 year: 2025
+fieldwork: "2019-09"
+models: ["GPT-based chat assistant (fine-tuned on customer-support conversations; GPT version not named)"]
+ages: model
 url: "https://doi.org/10.1093/qje/qjae044"
 design: "Natural experiment: staggered rollout of an AI chat assistant at one company"
 sample: "5,172 customer-support agents"

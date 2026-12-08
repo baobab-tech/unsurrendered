@@ -4,6 +4,9 @@ shortTitle: "Creativity up, diversity down"
 authors: "Doshi & Hauser"
 institution: "UCL School of Management; University of Exeter"
 year: 2024
+fieldwork: 2023-06
+models: ["GPT-4"]
+ages: model
 url: "https://doi.org/10.1126/sciadv.adn5290"
 design: "Preregistered online experiment"
 sample: "293 writers, 600 evaluators"

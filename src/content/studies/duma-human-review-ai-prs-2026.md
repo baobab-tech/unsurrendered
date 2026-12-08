@@ -4,6 +4,8 @@ shortTitle: "Who reviews agent PRs"
 authors: "Duma et al."
 institution: "Nicolaus Copernicus University in Toruń"
 year: 2026
+models: []
+ages: person
 url: "https://arxiv.org/abs/2605.02273"
 design: "Observational mining study of GitHub pull requests (AIDev dataset), agent vs. human authors in the same repositories"
 sample: "33,596 agent-authored PRs; 9,616 agent and 5,574 human PRs in shared repositories"
@@ -27,4 +29,4 @@ The team analysed review activity on agent-written pull requests on GitHub. They
 
 ## What they found
 
-61% of agent PRs had no recorded review. Of reviewed agent PRs, 59% were reviewed only by agents, 10% only by humans, and 31% by both. On agent PRs, 26% of human comments steered the agent rather than evaluating the code, compared with 2% on human PRs. The authors warn that review counts may overstate human oversight in agentic workflows.
+In repositories with 100+ stars, 61% of agent PRs had no recorded review. In repositories with both agent and human PRs, the figure was 29%. Of reviewed agent PRs, 59% were reviewed only by agents, 10% only by humans, and 31% by both. On agent PRs, 26% of human comments steered the agent rather than evaluating the code, compared with 2% on human PRs. The authors warn that review counts may overstate human oversight in agentic workflows.
