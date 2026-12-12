@@ -38,7 +38,7 @@ const practices = (await getCollection('practices')).filter((p) => p.data.eviden
       {d.ages && <><dt>about</dt><dd>{agesLabel[d.ages]}</dd></>}
       <dt>design</dt><dd>{d.design}</dd>
       <dt>sample</dt><dd>{d.sample}</dd>
-      <dt>reviewed</dt><dd>{d.peerReviewed ? 'yes' : 'no'}</dd>
+      <dt>peer reviewed</dt><dd>{d.peerReviewed ? 'yes' : 'no'}</dd>
       {d.conflicts && <><dt>conflicts</dt><dd>{d.conflicts}</dd></>}
     </dl>
     {d.versions.length > 1 && (
@@ -90,7 +90,7 @@ const practices = (await getCollection('practices')).filter((p) => p.data.eviden
   .stamps { display: flex; gap: 1rem; margin: 0 0 1rem; }
   h1 { font: 700 clamp(1.8rem, 5vw, 2.6rem)/1.15 var(--mono); }
   .lede { font-size: 1.7rem; line-height: 1.35; margin: 1.5rem 0 2rem; }
-  dl { display: grid; grid-template-columns: 6.5rem 1fr; gap: 0.35rem 1rem; border-block: 1px dashed var(--faded); padding: 1rem 0; }
+  dl { display: grid; grid-template-columns: 8rem 1fr; gap: 0.35rem 1rem; border-block: 1px dashed var(--faded); padding: 1rem 0; }
   dt { color: var(--faded); }
   dd { margin: 0; }
   .body :global(h2) { font: 400 0.85rem var(--mono); color: var(--faded); margin: 2.2rem 0 0.4rem; }

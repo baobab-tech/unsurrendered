@@ -134,7 +134,7 @@ Decisions not yet made:
 Gaps in the evidence (worth searching next):
 
 - Agents: no randomised trial yet on skill or comprehension effects of delegating whole tasks.
-- Ambient AI (summaries, autocomplete): effects on depth of knowledge, beyond click-through.
+- Ambient AI (summaries, autocomplete): effects on depth of knowledge, beyond click-through. One preprint (`marcoccia-ai-advice-dont-know-2026`) found an AI answer shown without asking cut "I don't know" as much as one people asked for.
 - Long-term effects: almost all studies measure days or weeks.
 - Non-English and Global South settings: few studies outside the US and Europe.
 - Older adults and children.
