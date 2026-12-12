@@ -6,7 +6,7 @@ import { themes } from '../../../data/themes';
 export async function getStaticPaths() {
   const all = await getCollection('studies');
   return themes
-    .map((t) => ({ t, studies: all.filter((s) => s.data.theme === t.id).sort((a, b) => b.data.year - a.data.year) }))
+    .map((t) => ({ t, studies: all.filter((s) => s.data.theme === t.id).sort((a, b) => Number(a.data.strength === 'argument') - Number(b.data.strength === 'argument') || b.data.year - a.data.year) }))
     .filter((x) => x.studies.length)
     .map(({ t, studies }) => ({ params: { theme: t.id }, props: { t, studies } }));
 }

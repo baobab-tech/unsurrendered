@@ -23,6 +23,7 @@ Ratings:
 | moderate | peer-reviewed single study, or controlled observational work |
 | preliminary | preprint or working paper, small sample, or self-report |
 | contested | later work failed to replicate it or points the other way |
+| argument | a reasoned case or new concept with no experiment or data of its own; not evidence |
 
 On the site, type wears down as evidence gets weaker. Results that cut against the site's view stay in.
 

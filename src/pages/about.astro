@@ -5,6 +5,7 @@ const grades = [
   ['moderate', 'Redaction 10', 'peer-reviewed single study'],
   ['preliminary', 'Redaction 20', 'preprint, small sample, or self-report'],
   ['contested', 'Redaction 50', 'later work disagrees'],
+  ['argument', 'Redaction', 'a reasoned case or a new idea, with no experiment or data of its own; worth testing, not evidence'],
 ];
 ---
 <Base title="about">
@@ -14,7 +15,7 @@ const grades = [
     <h2 id="method" class="sec">How evidence is shown</h2>
     <dl>
       {grades.map(([k, font, d]) => (
-        <><dt><span class={`stamp ${k}`}>{k}</span></dt><dd style={`font-family:'${font}'`}>{d}</dd></>
+        <><dt><span class={`stamp ${k}`}>{k}</span></dt><dd style={`font-family:'${font}'${k === 'argument' ? ';font-style:italic' : ''}`}>{d}</dd></>
       ))}
       <dt><span class="stamp dated">may be dated</span></dt><dd>the finding is about what the AI could do, and the data is more than a year old; look for newer work. Findings about how people behave are not marked.</dd>
       <dt><span class="stamp checked">AI-checked</span></dt><dd>checked field by field against the source by AI; a person decided every judgement call (<a href="#checking">how</a>)</dd>

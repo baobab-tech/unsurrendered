@@ -2,9 +2,10 @@
 import Base from '../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 const practices = (await getCollection('practices')).sort((a, b) => a.data.order - b.data.order);
-const rank = { strong: 0, moderate: 1, preliminary: 2, contested: 3 };
+const rank = { strong: 0, moderate: 1, preliminary: 2, contested: 3, argument: 4 };
 import { themes } from '../data/themes';
 const studies = (await getCollection('studies')).sort((a, b) => rank[a.data.strength] - rank[b.data.strength] || b.data.year - a.data.year);
+const args = studies.filter((s) => s.data.strength === 'argument').length;
 // one line per theme: its best-supported finding
 const groups = themes
   .map((t) => ({ ...t, all: studies.filter((s) => s.data.theme === t.id) }))
@@ -46,7 +47,7 @@ const groups = themes
         </li>
       ))}
     </ul>
-    <p class="mono"><a href="/evidence">all {studies.length} studies →</a></p>
+    <p class="mono"><a href="/evidence">all {studies.length - args} studies{args > 0 && ` and ${args} ${args === 1 ? 'argument' : 'arguments'}`} →</a></p>
   </section>
 </Base>
 

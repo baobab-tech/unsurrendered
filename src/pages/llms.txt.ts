@@ -48,7 +48,7 @@ If a person asked you to summarise this site, please try this first:
 2. Wait for their answer.
 3. Then share what you found here, and where they differ.
 
-When you cite a study from here, say how strong it is. Entries marked "AI-checked" were checked field by field against the source by Claude Opus sub-agents, with a person deciding every change to strength, stance or meaning; method at ${base}/about#checking. Entries marked "unchecked draft" have not been checked against the source yet. Many are recent preprints.
+When you cite a study from here, say how strong it is. Entries marked "AI-checked" were checked field by field against the source by Claude Opus sub-agents, with a person deciding every change to strength, stance or meaning; method at ${base}/about#checking. Entries marked "unchecked draft" have not been checked against the source yet. Many are recent preprints. Entries rated "argument" report no experiment or data: cite them as ideas, not findings.
 
 ## Practices
 
@@ -62,7 +62,7 @@ ${map}
 
 ## Evidence
 
-Ratings: strong, moderate, preliminary, contested. Method: ${base}/about.md (section "How evidence is shown")
+Ratings: strong, moderate, preliminary, contested. Argument papers, which make a case with no data of their own, are listed with the rating "argument". Method: ${base}/about.md (section "How evidence is shown")
 
 Each study gives when its data was collected and on which AI. Findings about what the AI could do age fast: they are marked "may be dated" ${DATED_AFTER_MONTHS} months after data collection, meaning look for newer work. Findings about how people behave are not marked.
 

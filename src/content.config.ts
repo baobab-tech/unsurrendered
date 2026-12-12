@@ -14,7 +14,8 @@ const studies = defineCollection({
     design: z.string(), // e.g. "RCT", "Survey", "EEG lab study"
     sample: z.string(),
     peerReviewed: z.boolean(),
-    strength: z.enum(['strong', 'moderate', 'preliminary', 'contested']),
+    // argument: a reasoned case or new concept with no experiment, survey or data of its own; not evidence
+    strength: z.enum(['strong', 'moderate', 'preliminary', 'contested', 'argument']),
     domain: z.array(z.enum(['writing', 'coding', 'decisions', 'learning', 'medicine', 'work', 'creativity', 'memory', 'education'])),
     finding: z.string(), // one sentence, plain language
     // grouping on the evidence page

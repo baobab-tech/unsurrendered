@@ -30,7 +30,7 @@ notes:
 
 The authors read their results through *epistemia*, a term from an earlier paper by two of them: accepting an AI answer because it sounds right, without checking it. A person can notice they don't know and hold back. A language model always produces an answer. Using one, people may lose the habit of holding back.
 
-Background: [Quattrociocchi, Capraro & Perc 2025, "Epistemological Fault Lines Between Human and Artificial Intelligence"](https://arxiv.org/abs/2512.19466), an argument paper with no new data.
+Background: [Epistemia](/evidence/quattrociocchi-epistemia-2025), an argument paper by Quattrociocchi, Capraro & Perc (2025) with no data of its own.
 
 ## What they did
 

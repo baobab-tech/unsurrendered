@@ -96,6 +96,8 @@ h1, h2, h3 { font-weight: 400; line-height: 1.05; margin: 0; }
 .g-moderate { font-family: 'Redaction 10', serif; }
 .g-preliminary { font-family: 'Redaction 20', serif; }
 .g-contested { font-family: 'Redaction 50', serif; }
+/* an argument has no evidence to wear down: set apart in italic, off the scale */
+.g-argument { font-family: 'Redaction', serif; font-style: italic; }
 
 /* rubber stamp */
 .stamp {
@@ -109,6 +111,7 @@ h1, h2, h3 { font-weight: 400; line-height: 1.05; margin: 0; }
 .stamp.moderate { color: var(--blue); }
 .stamp.preliminary { color: var(--amber); }
 .stamp.contested { color: var(--red); }
+.stamp.argument { color: var(--soft-ink); transform: rotate(-1deg); }
 .stamp.dated { color: var(--soft-ink); border-style: dotted; transform: rotate(2deg); }
 .stamp.checked { color: var(--blue); border-style: double; border-width: 3px; transform: rotate(-2deg); }
 .stamp.draft { color: var(--faded); border-style: dashed; transform: rotate(3deg); }

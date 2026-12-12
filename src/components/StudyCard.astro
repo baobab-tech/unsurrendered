@@ -15,7 +15,7 @@ const d = s.data;
     {isDated(s) && <span class="stamp dated">may be dated</span>}
     <CheckStamp study={s} compact />
   </div>
-  <p class="mono meta"><span class={`st ${d.stance}`}>{stanceLabel[d.stance]}</span> · {d.institution}, {d.year}{dataDate(s) && <> (data {d.fieldwork ? '' : 'by '}{dataDate(s)!.slice(0, 4)})</>} · {d.design} · {d.sample}</p>
+  <p class="mono meta"><span class={`st ${d.strength === 'argument' ? 'argues' : d.stance}`}>{d.strength === 'argument' ? 'argues, no data' : stanceLabel[d.stance]}</span> · {d.institution}, {d.year}{dataDate(s) && <> (data {d.fieldwork ? '' : 'by '}{dataDate(s)!.slice(0, 4)})</>} · {d.design} · {d.sample}</p>
   {d.notes.length > 0 && (
     <p class="mono meta pencil">✎ {d.notes.length} {d.notes.length === 1 ? 'note' : 'notes'}{d.notes.some((n) => n.kind === 'challenge') && <span class="ch"> · challenged</span>}</p>
   )}
