@@ -2,7 +2,7 @@
 
 This is the working method behind the evidence base, the timeline and the task map. Use it to add studies, check existing ones, or pick up the open questions at the end.
 
-State on 8 December 2026: 67 studies (none marked `reviewed: true`; all but 2 marked `aiChecked`), 32 timeline entries plus 8 before 2020, 21 task map entries, 7 practices.
+State on 12 December 2026: 68 studies (none marked `reviewed: true`; all but 3 marked `aiChecked`), 32 timeline entries plus 8 before 2020, 21 task map entries, 7 practices.
 
 ## Principles
 
@@ -22,7 +22,7 @@ Searches run per theme. Each study belongs to one (`theme` in the frontmatter):
 |---|---|---|
 | `offloading` | memory, offloading, search and AI summaries, ambient AI | 9 |
 | `judgement` | trust, automation bias, sycophancy, following wrong advice | 8 |
-| `metacognition` | knowing what you know, calibration, overconfidence | 4 |
+| `metacognition` | knowing what you know, calibration, overconfidence | 5 |
 | `learning` | students and novices, tutors with and without guardrails | 12 |
 | `creativity` | idea quality vs diversity, homogenisation | 7 |
 | `work` | productivity vs skill, deskilling, agents at work | 15 |
@@ -120,7 +120,13 @@ Partly checked: details came from abstracts, preprints or secondary sources beca
 - `sparrow-google-effects-memory-2011`: per-experiment samples are in the supplement.
 - `oneill-ai-education-meta-analyses-audit-2026`: abstract and record read; selection method not confirmed.
 
+Not yet AI-checked:
+
+- `marcoccia-ai-advice-dont-know-2026`: added 12 December 2026 from the full arXiv v1 PDF; needs a verification pass by a different agent.
+
 Decisions not yet made:
+
+- Whether argument papers with no new data belong anywhere on the site. Two seen in December 2026, not added as studies: Quattrociocchi, Capraro & Perc 2025, "Epistemological Fault Lines Between Human and Artificial Intelligence" ([arXiv:2512.19466](https://arxiv.org/abs/2512.19466), names *epistemia*; linked from the Marcoccia entry), and Capraro 2026, "LLMorphism: When humans come to see themselves as language models" ([arXiv:2605.05419](https://arxiv.org/abs/2605.05419); the author says there is no evidence yet on how common it is or what it does).
 
 - Whether to add a **wellbeing / emotional support** theme. Candidates found but not added: Fang et al. 2025 (MIT Media Lab and OpenAI, 4-week trial on chatbot use and loneliness, [arXiv:2503.17473](https://arxiv.org/abs/2503.17473)), Heinz et al. 2025 (Therabot trial, NEJM AI, [doi:10.1056/AIoa2400802](https://doi.org/10.1056/AIoa2400802)).
 - Whether to merge or split themes as they grow (`work` is the largest).

@@ -2,6 +2,7 @@
 // Add a line for changes a reader would notice (studies added or re-checked, new pages, practices revised).
 // Skip small fixes, styling and wording tweaks. `at` is the commit time (git log -1 --format=%cI <hash>).
 export const updates: { at: string; text: string }[] = [
+  { at: '2026-12-12T16:30:00-06:00', text: 'Added a study on AI advice and saying "I don\'t know"' },
   { at: '2026-12-08T14:39:43-06:00', text: 'Practices revised against the new evidence; one added for people new to a field' },
   { at: '2026-12-08T14:39:08-06:00', text: 'Task map re-checked against the evidence' },
   { at: '2026-12-08T13:40:22-06:00', text: 'Added 5 studies on how well AI checks sources' },
