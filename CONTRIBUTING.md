@@ -37,7 +37,7 @@ url: "https://doi.org/..."
 design: "e.g. Preregistered experiment, 2 conditions"
 sample: "e.g. 1,604 adults (Prolific, US)"
 peerReviewed: false
-strength: preliminary     # strong | moderate | preliminary | contested
+strength: preliminary     # strong | moderate | preliminary | contested | argument (no data of its own)
 theme: judgement          # offloading | judgement | metacognition | learning | creativity | work | what-helps
 stance: harm              # harm | mixed | benefit | "null"
 domain: [decisions]       # writing, coding, decisions, learning, medicine, work, creativity, memory, education

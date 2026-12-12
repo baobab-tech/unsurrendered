@@ -4,11 +4,12 @@ import { getCollection } from 'astro:content';
 
 const FIRST = 2020;
 const MAX_FINDINGS = 3;
-const rank = { strong: 0, moderate: 1, preliminary: 2, contested: 3 };
+const rank = { strong: 0, moderate: 1, preliminary: 2, contested: 3, argument: 4 };
 const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
 const nuggets = (await getCollection('timeline')).sort((a, b) => a.data.date.localeCompare(b.data.date));
-const studies = await getCollection('studies');
+// arguments report no findings, so they stay off the timeline
+const studies = (await getCollection('studies')).filter((s) => s.data.strength !== 'argument');
 const before = (await getCollection('before')).sort((a, b) => a.data.order - b.data.order);
 const last = Math.max(...nuggets.map((n) => Number(n.data.date.slice(0, 4))), ...studies.map((s) => s.data.year));
 

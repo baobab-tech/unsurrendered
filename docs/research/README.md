@@ -2,7 +2,7 @@
 
 This is the working method behind the evidence base, the timeline and the task map. Use it to add studies, check existing ones, or pick up the open questions at the end.
 
-State on 8 December 2026: 67 studies (none marked `reviewed: true`; all but 2 marked `aiChecked`), 32 timeline entries plus 8 before 2020, 21 task map entries, 7 practices.
+State on 12 December 2026: 68 studies and 2 argument papers (the 2 arguments marked `reviewed: true` by the editor; all but 1 study marked `aiChecked`), 32 timeline entries plus 8 before 2020, 21 task map entries, 7 practices.
 
 ## Principles
 
@@ -21,8 +21,8 @@ Searches run per theme. Each study belongs to one (`theme` in the frontmatter):
 | Theme | Covers | Studies now |
 |---|---|---|
 | `offloading` | memory, offloading, search and AI summaries, ambient AI | 9 |
-| `judgement` | trust, automation bias, sycophancy, following wrong advice | 8 |
-| `metacognition` | knowing what you know, calibration, overconfidence | 4 |
+| `judgement` | trust, automation bias, sycophancy, following wrong advice | 8 (+1 argument) |
+| `metacognition` | knowing what you know, calibration, overconfidence | 5 (+1 argument) |
 | `learning` | students and novices, tutors with and without guardrails | 12 |
 | `creativity` | idea quality vs diversity, homogenisation | 7 |
 | `work` | productivity vs skill, deskilling, agents at work | 15 |
@@ -77,6 +77,7 @@ Things that went wrong before and are worth checking every time:
 | `moderate` | peer-reviewed single study, or controlled observational work |
 | `preliminary` | preprint or working paper, small sample (under about 50 people, even if peer-reviewed; decided 8 December 2026), self-report only, or unreplicated |
 | `contested` | later work failed to replicate it or points the other way |
+| `argument` | a reasoned case or new concept with no experiment, survey or data of its own (decided 12 December 2026). Kept because the field is young and the ideas are worth testing. Sorted last, left off the timeline and out of the study count. Link each to the studies that later test it. |
 
 `fieldwork` (YYYY-MM, when data collection started), `models` (the AI tools tested) and `ages` say how current a finding is. `ages: model` means the finding depends on what the AI could do (productivity, output quality, accuracy, one model's behaviour); `ages: person` means it is about a human tendency likely to hold with better AI (automation bias, offloading, overconfidence). When the source does not state when data was collected, leave `fieldwork` out and, if known, set `fieldworkBy` to the month the study was first made public (the data is at least that old). Model findings are marked "may be dated" 12 months after fieldwork, which tells readers to look for newer work. The rule lives in `src/data/dated.ts`. Check the newly dated list at each monthly update.
 
@@ -120,7 +121,12 @@ Partly checked: details came from abstracts, preprints or secondary sources beca
 - `sparrow-google-effects-memory-2011`: per-experiment samples are in the supplement.
 - `oneill-ai-education-meta-analyses-audit-2026`: abstract and record read; selection method not confirmed.
 
+Not yet AI-checked:
+
+- `marcoccia-ai-advice-dont-know-2026`: added 12 December 2026 from the full arXiv v1 PDF; needs a verification pass by a different agent.
+
 Decisions not yet made:
+
 
 - Whether to add a **wellbeing / emotional support** theme. Candidates found but not added: Fang et al. 2025 (MIT Media Lab and OpenAI, 4-week trial on chatbot use and loneliness, [arXiv:2503.17473](https://arxiv.org/abs/2503.17473)), Heinz et al. 2025 (Therabot trial, NEJM AI, [doi:10.1056/AIoa2400802](https://doi.org/10.1056/AIoa2400802)).
 - Whether to merge or split themes as they grow (`work` is the largest).

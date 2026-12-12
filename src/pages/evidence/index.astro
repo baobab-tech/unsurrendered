@@ -2,17 +2,18 @@
 import Base from '../../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 import { themes } from '../../data/themes';
-const rank = { strong: 0, moderate: 1, preliminary: 2, contested: 3 };
+const rank = { strong: 0, moderate: 1, preliminary: 2, contested: 3, argument: 4 };
 const all = await getCollection('studies');
 const groups = themes
   .map((t) => ({ ...t, studies: all.filter((s) => s.data.theme === t.id).sort((a, b) => rank[a.data.strength] - rank[b.data.strength]) }))
   .filter((g) => g.studies.length);
 const moved = all.filter((s) => s.data.versions.length > 1);
+const args = all.filter((s) => s.data.strength === 'argument').length;
 ---
 <Base title="evidence">
   <div class="sheet head">
     <h1>The Research</h1>
-    <p class="mono note">{all.length} studies · <a href="/about#method">method</a></p>
+    <p class="mono note">{all.length - args} studies{args > 0 && <> · {args} {args === 1 ? 'argument' : 'arguments'}</>} · <a href="/about#method">method</a></p>
   </div>
   {groups.map((g) => (
     <section class="sheet group" id={g.id}>
