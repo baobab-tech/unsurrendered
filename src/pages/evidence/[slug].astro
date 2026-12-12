@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import CheckStamp from '../../components/CheckStamp.astro';
 import { getCollection, render } from 'astro:content';
-import { isDated, newerWork, capabilitiesSince, agesLabel, dataLabel } from '../../data/dated';
+import { isDated, newerWork, capabilitiesSince, agesLabel, dataMonth } from '../../data/dated';
 export async function getStaticPaths() {
   const studies = await getCollection('studies');
   return studies.map((s) => ({ params: { slug: s.id }, props: { study: s } }));
@@ -12,7 +12,7 @@ const { Content } = await render(study);
 const d = study.data;
 const all = await getCollection('studies');
 const dated = isDated(study);
-const dataFrom = dataLabel(study);
+const dataFrom = dataMonth(study);
 const newer = dated ? newerWork(study, all) : [];
 const since = dated ? capabilitiesSince(study, await getCollection('timeline')) : [];
 const practices = (await getCollection('practices')).filter((p) => p.data.evidence.some((e) => e.id === study.id));
@@ -27,7 +27,7 @@ const practices = (await getCollection('practices')).filter((p) => p.data.eviden
       <div class="dated mono">
         <p>Data from {dataFrom}{d.models.length > 0 && <> on {d.models.join(', ')}</>}. This finding is about what the AI could do then, and the AI has changed since.</p>
         {since.length > 0 && <p>Since then: {since.slice(-3).map((t, i) => <>{i > 0 && ' · '}<a href={`/timeline#${t.data.date.slice(0, 4)}`}>{t.data.text.split('. ')[0]}</a> ({t.data.date})</>)}{since.length > 3 && <> and {since.length - 3} more on the <a href="/timeline">timeline</a></>}.</p>}
-        <p>Look for newer work: {newer.map((o, i) => <>{i > 0 && ' · '}<a href={`/evidence/${o.id}`}>{o.data.shortTitle}</a> ({dataLabel(o)})</>)}{newer.length > 0 && ' · '}<a href={`/evidence/on/${d.theme}`}>all studies on this theme</a>.</p>
+        <p>Look for newer work: {newer.map((o, i) => <>{i > 0 && ' · '}<a href={`/evidence/${o.id}`}>{o.data.shortTitle}</a> ({dataMonth(o)})</>)}{newer.length > 0 && ' · '}<a href={`/evidence/on/${d.theme}`}>all studies on this theme</a>.</p>
       </div>
     )}
     <dl class="mono">
