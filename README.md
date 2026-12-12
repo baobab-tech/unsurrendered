@@ -6,7 +6,7 @@ A site about using AI without handing over your judgement. Not anti-AI: about wo
 
 It has four parts:
 
-- **[Practices](https://unsurrendered.org/practices)**: six habits, each tied to the studies behind it.
+- **[Practices](https://unsurrendered.org/practices)**: habits, each tied to the studies behind it.
 - **[Task map](https://unsurrendered.org/map)**: which tasks to hand to AI, which to check, which to keep.
 - **[Evidence](https://unsurrendered.org/evidence)**: 60+ studies on how AI use changes thinking, grouped by theme, with limits and critiques in the margin.
 - **[Timeline](https://unsurrendered.org/timeline)**: from Plato's worry about writing to AI agents, with capabilities, uses, research and public failures.
@@ -52,7 +52,7 @@ Pushes to `main` deploy to unsurrendered.org on Vercel.
 | Path | What |
 |---|---|
 | `src/content/studies/*.md` | the evidence base |
-| `src/content/practices/*.md` | the six habits |
+| `src/content/practices/*.md` | the habits |
 | `src/content/tasks.yaml` | task map entries |
 | `src/content/timeline.yaml`, `before.yaml` | timeline entries |
 | `src/content.config.ts` | schemas for all of the above |

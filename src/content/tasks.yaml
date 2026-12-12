@@ -33,9 +33,9 @@
   offload: "Asking the year of an event instead of recalling it."
   aiGood: "Well-known facts."
   aiWeak: "Recent, local or niche facts."
-  check: "A source, if you will rely on it."
+  check: "If you didn't know, notice that you didn't. A source, if you will rely on it."
   keep: "Facts you use daily are worth remembering: they are what you think with."
-  evidence: [sparrow-google-effects-memory-2011, fisher-internet-inflates-knowledge-2015]
+  evidence: [sparrow-google-effects-memory-2011, fisher-internet-inflates-knowledge-2015, marcoccia-ai-advice-dont-know-2026]
 - id: summarise
   name: Summarise a long document
   zone: hand-over-and-check
@@ -70,7 +70,7 @@
   aiGood: "A clear general explanation and the right questions to ask."
   aiWeak: "Your specifics, local rules, recent changes. Sounds equally sure when wrong."
   check: "Ask how sure it is and why. Then check with a professional or an official source before acting."
-  evidence: [qazi-physician-llm-automation-bias-2025, qazi-physician-nudges-automation-bias-2026, steyvers-llm-calibration-gap-2025]
+  evidence: [qazi-physician-llm-automation-bias-2025, qazi-physician-nudges-automation-bias-2026, steyvers-llm-calibration-gap-2025, marcoccia-ai-advice-dont-know-2026]
 - id: learn-code
   name: Code in a language you are learning
   zone: think-first
