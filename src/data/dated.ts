@@ -24,6 +24,12 @@ export const dataDate = (s: Study) => s.data.fieldwork ?? s.data.fieldworkBy;
 export const dataLabel = (s: Study) =>
   s.data.fieldwork ? s.data.fieldwork : s.data.fieldworkBy ? `by ${s.data.fieldworkBy}` : undefined;
 
+// The same for people: "Mar 2025", or "by Jul 2026" when only the release month is known.
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const monthYear = (ym: string) => `${MONTHS[Number(ym.slice(5, 7)) - 1]} ${ym.slice(0, 4)}`;
+export const dataMonth = (s: Study) =>
+  s.data.fieldwork ? monthYear(s.data.fieldwork) : s.data.fieldworkBy ? `by ${monthYear(s.data.fieldworkBy)}` : undefined;
+
 export const isDated = (s: Study) => {
   const d = dataDate(s);
   return s.data.ages === 'model' && !!d && now() - months(d) > DATED_AFTER_MONTHS;

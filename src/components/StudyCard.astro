@@ -1,7 +1,7 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 import { stanceLabel } from '../data/themes';
-import { isDated, dataDate } from '../data/dated';
+import { isDated, dataMonth } from '../data/dated';
 import CheckStamp from './CheckStamp.astro';
 interface Props { study: CollectionEntry<'studies'>; i?: number }
 const { study: s, i = 0 } = Astro.props;
@@ -15,8 +15,13 @@ const d = s.data;
     <CheckStamp study={s} compact />
   </div>
   <h3>{d.shortTitle}</h3>
+  {dataMonth(s) ? (
+    <p class="mono when"><strong>data {dataMonth(s)}</strong>{d.models.length > 0 && <> · {d.models.slice(0, 2).join(', ')}{d.models.length > 2 && ` +${d.models.length - 2}`}</>}</p>
+  ) : d.strength !== 'argument' && (
+    <p class="mono when unknown">data date not stated</p>
+  )}
   <p class={`f g-${d.strength}`} data-ink={d.strength}>{d.finding}</p>
-  <p class="mono meta"><span class={`st ${d.strength === 'argument' ? 'argues' : d.stance}`}>{d.strength === 'argument' ? 'argues, no data' : stanceLabel[d.stance]}</span> · {d.institution}, {d.year}{dataDate(s) && <> (data {d.fieldwork ? '' : 'by '}{dataDate(s)!.slice(0, 4)})</>} · {d.design} · {d.sample}</p>
+  <p class="mono meta"><span class={`st ${d.strength === 'argument' ? 'argues' : d.stance}`}>{d.strength === 'argument' ? 'argues, no data' : stanceLabel[d.stance]}</span> · {d.institution}, {d.year} · {d.design} · {d.sample}</p>
   {d.notes.length > 0 && (
     <p class="mono meta pencil">✎ {d.notes.length} {d.notes.length === 1 ? 'note' : 'notes'}{d.notes.some((n) => n.kind === 'challenge') && <span class="ch"> · challenged</span>}</p>
   )}
@@ -34,6 +39,10 @@ const d = s.data;
   .card:hover { transform: rotate(0) translateY(-3px); color: inherit; }
   h3 { font: 700 1.25rem/1.3 var(--mono); margin: 0 0 0.5rem; }
   .f { font-size: 1.25rem; line-height: 1.9rem; margin: 0; }
+  /* when the data was collected: the first thing to know about an AI finding */
+  .when { margin: -0.2rem 0 0.5rem; color: var(--soft-ink); }
+  .when strong { color: var(--ink); font-size: 0.95rem; }
+  .when.unknown { color: var(--faded); }
   .stamps { float: right; margin: -0.2rem -0.4rem 0.4rem 1.2rem; display: flex; flex-direction: column; align-items: flex-end; gap: 0.5rem; }
   .meta { color: var(--faded); margin: 0.8rem 0 0; font-size: 0.8rem; line-height: 1.4; }
   .pencil { margin-top: 0.4rem; }
